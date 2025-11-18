@@ -1,0 +1,102 @@
+{
+  "33000": {
+    "msg": {
+      "EN": "Error while fetching order details."
+    }
+  },
+  "33001": {
+    "msg": {
+      "EN": "Order does not exist, Please provide valid order id."
+    }
+  },
+  "33002": {
+    "msg": {
+      "EN": "Vendors can only accept normal orders."
+    }
+  },
+  "33003": {
+    "msg": {
+      "EN": "Order is not open."
+    }
+  },
+  "33004": {
+    "msg": {
+      "EN": "Vendor can only accept their own orders."
+    }
+  },
+  "33005": {
+    "msg": {
+      "EN": "Error while accepting order."
+    }
+  },
+  "33006": {
+    "msg": {
+      "EN": "Please provide valid order status value."
+    }
+  },
+  "33007": {
+    "msg": {
+      "EN": "Error while fetching order list."
+    }
+  },
+  "33008": {
+    "msg": {
+      "EN": "Error while fetching order details."
+    }
+  },
+  "33009": {
+    "msg": {
+      "EN": "To ready for pickup order status must be accepted by Vendor."
+    }
+  },
+  "33010": {
+    "msg": {
+      "EN": "Error while updating order status to ready for pickup."
+    }
+  },
+  "33011": {
+    "msg": {
+      "EN": "Error while fetching Vendor notifications list."
+    }
+  },
+  "33012": {
+    "msg": {
+      "EN": "Error while rejecting order."
+    }
+  },
+  "33013": {
+    "msg": {
+      "EN": "Order status must be open or accepted by Vendor for cancellation."
+    }
+  },
+  "33014": {
+    "msg": {
+      "EN": "Error while cancelling order."
+    }
+  },
+  "33015": {
+    "msg": {
+      "EN": "Your order is not been accepted by any rider yet."
+    }
+  },
+  "33016": {
+    "msg": {
+      "EN": "Your order is cancelled by user."
+    }
+  },
+  "33017": {
+    "msg": {
+      "EN": "Your order is cancelled by rider."
+    }
+  },
+  "33018": {
+    "msg": {
+      "EN": "Your order is timed out."
+    }
+  },
+  "33019": {
+    "msg": {
+      "EN": "Error occured in stripe transaction."
+    }
+  }
+}

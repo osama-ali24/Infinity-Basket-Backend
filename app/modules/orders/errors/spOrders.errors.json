@@ -1,0 +1,187 @@
+{
+  "32000": {
+    "msg": {
+      "EN": "Order status must be Open or Ready for acceptance."
+    }
+  },
+  "32001": {
+    "msg": {
+      "EN": "Driver can only accept their own order request."
+    }
+  },
+  "32002": {
+    "msg": {
+      "EN": "Error while fetching sp order notification details."
+    }
+  },
+  "32003": {
+    "msg": {
+      "EN": "No sp order notification found."
+    }
+  },
+  "32004": {
+    "msg": {
+      "EN": "Order timed out, be quick next time."
+    }
+  },
+  "32005": {
+    "msg": {
+      "EN": "Error while fetching orders."
+    }
+  },
+  "32006": {
+    "msg": {
+      "EN": "Please provide product id."
+    }
+  },
+  "32007": {
+    "msg": {
+      "EN": "Please provide availability value."
+    }
+  },
+  "32008": {
+    "msg": {
+      "EN": "You are not authorized to this order."
+    }
+  },
+  "32009": {
+    "msg": {
+      "EN": "Please provide product limited stock value."
+    }
+  },
+  "32010": {
+    "msg": {
+      "EN": "Product not found in provided order id."
+    }
+  },
+  "32011": {
+    "msg": {
+      "EN": "Please provide valid availability value."
+    }
+  },
+  "32012": {
+    "msg": {
+      "EN": "Error while updating order details."
+    }
+  },
+  "32013": {
+    "msg": {
+      "EN": "Limited stock value cannot be equal or greater than required quantity."
+    }
+  },
+  "32014": {
+    "msg": {
+      "EN": "Error while starting order delivery."
+    }
+  },
+  "32015": {
+    "msg": {
+      "EN": "To start order delivery, order status must be in progress."
+    }
+  },
+  "32016": {
+    "msg": {
+      "EN": "Order status must be in progress for reached."
+    }
+  },
+  "32017": {
+    "msg": {
+      "EN": "Error while setting order status to reached."
+    }
+  },
+  "32018": {
+    "msg": {
+      "EN": "Please upload receipt."
+    }
+  },
+  "32019": {
+    "msg": {
+      "EN": "Order status must be reached for delivery."
+    }
+  },
+  "32020": {
+    "msg": {
+      "EN": "Error while setting order status to delivered."
+    }
+  },
+  "32021": {
+    "msg": {
+      "EN": "Error while fetching reasons."
+    }
+  },
+  "32022": {
+    "msg": {
+      "EN": "Please select reason."
+    }
+  },
+  "32023": {
+    "msg": {
+      "EN": "Cannot cancel completed order."
+    }
+  },
+  "32024": {
+    "msg": {
+      "EN": "Error while canceling order."
+    }
+  },
+  "32025": {
+    "msg": {
+      "EN": "Please provide valid reasonId."
+    }
+  },
+  "32026": {
+    "msg": {
+      "EN": "Error while rejecting order sp."
+    }
+  },
+  "32027": {
+    "msg": {
+      "EN": "Error while fetching latest order request."
+    }
+  },
+  "32028": {
+    "msg": {
+      "EN": "Unable to fetch arrival time."
+    }
+  },
+  "32029": {
+    "msg": {
+      "EN": "Driver can only deliver maximum of five orders at a time."
+    }
+  },
+  "32030": {
+    "msg": {
+      "EN": "Please provide product index value."
+    }
+  },
+  "32031": {
+    "msg": {
+      "EN": "Unable to find route for delivery."
+    }
+  },
+  "32032": {
+    "msg": {
+      "EN": "Stripe transection error."
+    }
+  },
+  "32033": {
+    "msg": {
+      "EN": "Fetching order error."
+    }
+  },
+  "32034": {
+    "msg": {
+      "EN": "capture amount from user failed."
+    }
+  },
+  "32035": {
+    "msg": {
+      "EN": "Transaction  to Vendor failed."
+    }
+  },
+  "32036": {
+    "msg": {
+      "EN": "Order status must be reached for picked up."
+    }
+  }
+}

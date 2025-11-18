@@ -1,0 +1,82 @@
+{
+  "1900": {
+    "msg": {
+      "EN": "Please provide stripe token/paymentMethodId."
+    }
+  },
+  "1901": {
+    "msg": {
+      "EN": "There was some error in creating stripe customer."
+    }
+  },
+  "1902": {
+    "msg": {
+      "EN": "Error while creating stripe account. Please use new token."
+    }
+  },
+  "1903": {
+    "msg": {
+      "EN": "Error while updating stripe account."
+    }
+  },
+  "1904": {
+    "msg": {
+      "EN": "Error while fetching stripe account."
+    }
+  },
+  "1905": {
+    "msg": {
+      "EN": "Error while updating user account."
+    }
+  },
+  "1906": {
+    "msg": {
+      "EN": "Error while fetching user account token."
+    }
+  },
+  "1907": {
+    "msg": {
+      "EN": "User stripe account does not exist."
+    }
+  },
+  "1908": {
+    "msg": {
+      "EN": "Please provide valid cardId."
+    }
+  },
+  "1909": {
+    "msg": {
+      "EN": "You can not delete the default card."
+    }
+  },
+  "1911": {
+    "msg": {
+      "EN": "An error occurred during fetching user credit card info."
+    }
+  },
+  "1912": {
+    "msg": {
+      "EN": "An error occurred during fetching sp bank account info."
+    }
+  },
+  "1913": {
+    "msg": {
+      "EN": "An error occurred during amount transaction. Please contact admin."
+    }
+  },
+  "1914": {
+    "msg": {
+      "EN": "An error occurred in saving amount transaction."
+    }
+  },
+  "1915": {
+    "msg": {
+      "EN": "Please provide postal code."
+    }
+  },
+  "1916": {
+    "msg": {
+      "EN": "Please provide address."
+    }
+  }
+}

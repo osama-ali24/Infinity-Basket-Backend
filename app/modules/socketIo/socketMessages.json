@@ -1,0 +1,11 @@
+{
+  "jobCompleted": {
+    "EN": "Your order is completed by @spName."
+  },
+  "userDeal": {
+    "EN": "A new mission has been created by @business."
+  },
+  "postOrder": {
+    "EN": "@user has been placed an order on @dealName."
+  }
+}

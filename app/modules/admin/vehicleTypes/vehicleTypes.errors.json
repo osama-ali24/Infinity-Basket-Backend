@@ -1,0 +1,32 @@
+{
+  "5000": {
+    "msg": {
+      "EN": "Please provide vehicle type name."
+    }
+  },
+  "5001": {
+    "msg": {
+      "EN": "Vehicle type with same name already exists."
+    }
+  },
+  "5002": {
+    "msg": {
+      "EN": "Error while adding vehicle type."
+    }
+  },
+  "5003": {
+    "msg": {
+      "EN": "Please provide vehicleTypeId."
+    }
+  },
+  "5004": {
+    "msg": {
+      "EN": "Error while updating vehicle type."
+    }
+  },
+  "5005": {
+    "msg": {
+      "EN": "Error while fetching vehicle types list."
+    }
+  }
+}

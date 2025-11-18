@@ -1,0 +1,267 @@
+{
+  "11000": {
+    "msg": {
+      "EN": "Please enter category name."
+    }
+  },
+  "11001": {
+    "msg": {
+      "EN": "Category with same name already exists."
+    }
+  },
+  "11002": {
+    "msg": {
+      "EN": "Error while creating category."
+    }
+  },
+  "11003": {
+    "msg": {
+      "EN": "Please provide category id."
+    }
+  },
+  "11004": {
+    "msg": {
+      "EN": "Error while updating category."
+    }
+  },
+  "11005": {
+    "msg": {
+      "EN": "Error while fetching categories list."
+    }
+  },
+  "11006": {
+    "msg": {
+      "EN": "Please enter product name."
+    }
+  },
+  "11007": {
+    "msg": {
+      "EN": "Please upload product image."
+    }
+  },
+  "11008": {
+    "msg": {
+      "EN": "Please select unit."
+    }
+  },
+  "11009": {
+    "msg": {
+      "EN": "Please enter unit quantity."
+    }
+  },
+  "11010": {
+    "msg": {
+      "EN": "Please select category."
+    }
+  },
+  "11011": {
+    "msg": {
+      "EN": "Please enter available stock."
+    }
+  },
+  "11012": {
+    "msg": {
+      "EN": "Please enter product price."
+    }
+  },
+  "11013": {
+    "msg": {
+      "EN": "Product with same name already exists."
+    }
+  },
+  "11014": {
+    "msg": {
+      "EN": "Error while saving product details."
+    }
+  },
+  "11015": {
+    "msg": {
+      "EN": "Invalid side options data format provided."
+    }
+  },
+  "11016": {
+    "msg": {
+      "EN": "Invalid options data format provided."
+    }
+  },
+  "11017": {
+    "msg": {
+      "EN": "Error while uploading product image."
+    }
+  },
+  "11018": {
+    "msg": {
+      "EN": "Please enter side option title."
+    }
+  },
+  "11019": {
+    "msg": {
+      "EN": "Please select side option select value."
+    }
+  },
+  "11020": {
+    "msg": {
+      "EN": "Please provide side options option values."
+    }
+  },
+  "11021": {
+    "msg": {
+      "EN": "Please provide product id."
+    }
+  },
+  "11022": {
+    "msg": {
+      "EN": "Error while fetching product details."
+    }
+  },
+  "11023": {
+    "msg": {
+      "EN": "No product found."
+    }
+  },
+  "11024": {
+    "msg": {
+      "EN": "Error while deleting product."
+    }
+  },
+  "11025": {
+    "msg": {
+      "EN": "Product not found, cannot delete product."
+    }
+  },
+  "11026": {
+    "msg": {
+      "EN": "Error while fetching product list."
+    }
+  },
+  "11027": {
+    "msg": {
+      "EN": "Please provide valid category id."
+    }
+  },
+  "11028": {
+    "msg": {
+      "EN": "Discounted price must be less than actual price."
+    }
+  },
+  "11029": {
+    "msg": {
+      "EN": "Product not found, please provide valid productId."
+    }
+  },
+  "11030": {
+    "msg": {
+      "EN": "Please enter promotion label."
+    }
+  },
+  "11031": {
+    "msg": {
+      "EN": "Please upload promotion image."
+    }
+  },
+  "11032": {
+    "msg": {
+      "EN": "Please enter discount percentage."
+    }
+  },
+  "11033": {
+    "msg": {
+      "EN": "Please select promotion start date."
+    }
+  },
+  "11034": {
+    "msg": {
+      "EN": "Please select promotion end date."
+    }
+  },
+  "11035": {
+    "msg": {
+      "EN": "Discount percentage must be a number."
+    }
+  },
+  "11036": {
+    "msg": {
+      "EN": "Start and End date must be in numbers."
+    }
+  },
+  "11037": {
+    "msg": {
+      "EN": "Error while creating promotion."
+    }
+  },
+  "11038": {
+    "msg": {
+      "EN": "Promotion with same label already exists."
+    }
+  },
+  "11039": {
+    "msg": {
+      "EN": "Promotion not found with given promotion id."
+    }
+  },
+  "11040": {
+    "msg": {
+      "EN": "Error while deleting promotion."
+    }
+  },
+  "11041": {
+    "msg": {
+      "EN": "Error while fetching promotion list."
+    }
+  },
+  "11042": {
+    "msg": {
+      "EN": "Promotion with provided id does not exist."
+    }
+  },
+  "11043": {
+    "msg": {
+      "EN": "Error while fetching categories and promotions data."
+    }
+  },
+  "11044": {
+    "msg": {
+      "EN": "This promotion has expired."
+    }
+  },
+  "11045": {
+    "msg": {
+      "EN": "Banks not found."
+    }
+  },
+  "11046": {
+    "msg": {
+      "EN": "Bank Id is required."
+    }
+  },
+  "11047": {
+    "msg": {
+      "EN": "Account number is required."
+    }
+  },
+  "11048": {
+    "msg": {
+      "EN": "Account title is required."
+    }
+  },
+  "11049": {
+    "msg": {
+      "EN": "Vendor Id is required."
+    }
+  },
+  "11050": {
+    "msg": {
+      "EN": "Error while updating promotion status."
+    }
+  },
+  "11051": {
+    "msg": {
+      "EN": "Invalid promotion status provided."
+    }
+  },
+  "11052": {
+    "msg": {
+      "EN": "Error while fetching city and Vendor."
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "4000": {
+    "msg": {
+      "EN": "Please provide city name."
+    }
+  },
+  "4001": {
+    "msg": {
+      "EN": "City with same name already exists."
+    }
+  },
+  "4002": {
+    "msg": {
+      "EN": "Error while adding city."
+    }
+  },
+  "4003": {
+    "msg": {
+      "EN": "Please provide cityId."
+    }
+  },
+  "4004": {
+    "msg": {
+      "EN": "Error while updating city."
+    }
+  },
+  "4005": {
+    "msg": {
+      "EN": "Error while fetching cities list."
+    }
+  },
+  "4006": {
+    "msg": {
+      "EN": "Please provide country name."
+    }
+  },
+  "4007": {
+    "msg": {
+      "EN": "Error while requesting osm api."
+    }
+  },
+  "4008": {
+    "msg": {
+      "EN": "Please provide zero point coordinates."
+    }
+  },
+  "4009": {
+    "msg": {
+      "EN": "Please provide area coordinates."
+    }
+  },
+  "4010": {
+    "msg": {
+      "EN": "Error while fetching coordinates."
+    }
+  },
+  "4011": {
+    "msg": {
+      "EN": "Error while fetching city."
+    }
+  },
+  "4012": {
+    "msg": {
+      "EN": "Please provide polygon coordinates."
+    }
+  },
+  "4013": {
+    "msg": {
+      "EN": "Please provide either polygon or multipolygon coordinates."
+    }
+  }
+}

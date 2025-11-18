@@ -1,0 +1,132 @@
+{
+    "11200": {
+        "msg": {
+            "EN": "Error occurred while fetching banner."
+        }
+    },
+    "11201": {
+        "msg": {
+            "EN": "Error occurred while creating banner."
+        }
+    },
+    "11302": {
+        "msg": {
+            "EN": "Type is required."
+        }
+    },
+    "11203": {
+        "msg": {
+            "EN": "Valid type is required."
+        }
+    },
+    "11204": {
+        "msg": {
+            "EN": "Name is required."
+        }
+    },
+    "11205": {
+        "msg": {
+            "EN": "Redirect URL is required."
+        }
+    },
+    "11206": {
+        "msg": {
+            "EN": "Start Date is required."
+        }
+    },
+    "11207": {
+        "msg": {
+            "EN": "Valid Start Date is required."
+        }
+    },
+    "11208": {
+        "msg": {
+            "EN": "End Date is required."
+        }
+    },
+    "11209": {
+        "msg": {
+            "EN": "Valid End Date is required."
+        }
+    },
+    "11210": {
+        "msg": {
+            "EN": "Image is required."
+        }
+    },
+    "11211": {
+        "msg": {
+            "EN": "Duration is required."
+        }
+    },
+    "11212": {
+        "msg": {
+            "EN": "Valid Duration is required."
+        }
+    },
+    "11213": {
+        "msg": {
+            "EN": "City Ids is required."
+        }
+    },
+    "11214": {
+        "msg": {
+            "EN": "Valid city id is required."
+        }
+    },
+    "11215": {
+        "msg": {
+            "EN": "Screen type is required."
+        }
+    },
+    "11216": {
+        "msg": {
+            "EN": "Valid screen type is required."
+        }
+    },
+    "11217": {
+        "msg": {
+            "EN": "Full screen add options is required"
+        }
+    },
+    "11218": {
+        "msg": {
+            "EN": "Valid Full screen add options is required."
+        }
+    },
+    "11219": {
+        "msg": {
+            "EN": "Error occurred while validating city ids."
+        }
+    },
+    "11220": {
+        "msg": {
+            "EN": "banner Id is required."
+        }
+    },
+    "11221": {
+        "msg": {
+            "EN": "Error occurred while updating banner."
+        }
+    },
+    "11222": {
+        "msg": {
+            "EN": "Error occurred while deleting banner."
+        }
+    },
+    "11223": {
+        "msg": {
+            "EN": "Error occurred while fetching banner detail."
+        }
+    },
+    "11224": {
+        "msg": {
+            "EN": "Banner doesn't exist."
+        }
+    },
+    "11225": {
+        "msg": {
+            "EN": "Error occurred while uploading banner video."
+        }
+    }
+}

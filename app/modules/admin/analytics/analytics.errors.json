@@ -1,0 +1,47 @@
+{
+  "60001": {
+    "msg": {
+      "EN": "Error while fetching total users."
+    }
+  },
+  "60002": {
+    "msg": {
+      "EN": "Error while fetching total drivers."
+    }
+  },
+  "60003": {
+    "msg": {
+      "EN": "Error while fetching total Vendors."
+    }
+  },
+  "60004": {
+    "msg": {
+      "EN": "Error while fetching completed orders."
+    }
+  },
+  "60005": {
+    "msg": {
+      "EN": "Error while fetching total orders."
+    }
+  },
+  "60006": {
+    "msg": {
+      "EN": "Error while fetching total amount."
+    }
+  },
+  "60007": {
+    "msg": {
+      "EN": "Error while fetching App earnings."
+    }
+  },
+  "60008": {
+    "msg": {
+      "EN": "Error while fetching driver earnings."
+    }
+  },
+  "60009": {
+    "msg": {
+      "EN": "Error while fetching Vendor earnings."
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+    "10000": {
+        "msg": {
+            "EN": "Error while fetching Vendor signUp data."
+        }
+    },
+    "10001": {
+        "msg": {
+            "EN": "Please enter business name."
+        }
+    },
+    "10002": {
+        "msg": {
+            "EN": "Please select business type."
+        }
+    },
+    "10003": {
+        "msg": {
+            "EN": "Please select city."
+        }
+    },
+    "10004": {
+        "msg": {
+            "EN": "Please enter phone number."
+        }
+    },
+    "10005": {
+        "msg": {
+            "EN": "Please enter email."
+        }
+    },
+    "10006": {
+        "msg": {
+            "EN": "Please enter password."
+        }
+    },
+    "10007": {
+        "msg": {
+            "EN": "Vendor with this email or phone number already exists."
+        }
+    },
+    "10008": {
+        "msg": {
+            "EN": "Error while creating Vendor account."
+        }
+    },
+    "10009": {
+        "msg": {
+            "EN": "Please enter email."
+        }
+    },
+    "10010": {
+        "msg": {
+            "EN": "Account with this email does not exists."
+        }
+    },
+    "10011": {
+        "msg": {
+            "EN": "Please upload Vendor image."
+        }
+    },
+    "10012": {
+        "msg": {
+            "EN": "Invalid token provided."
+        }
+    },
+    "10013": {
+        "msg": {
+            "EN": "This url has been expired."
+        }
+    },
+    "10014": {
+        "msg": {
+            "EN": "Error while resetting Vendor password."
+        }
+    },
+    "10015": {
+        "msg": {
+            "EN": "Error while fetching Vendor account details."
+        }
+    },
+    "10016": {
+        "msg": {
+            "EN": "Error while saving password reset token."
+        }
+    },
+    "10017": {
+        "msg": {
+            "EN": "Error while sending forgot password email."
+        }
+    },
+    "10018": {
+        "msg": {
+            "EN": "Error while forgot password."
+        }
+    },
+    "10019": {
+        "msg": {
+            "EN": "Please provide token."
+        }
+    },
+    "10020": {
+        "msg": {
+            "EN": "Please provide password."
+        }
+    },
+    "10021": {
+        "msg": {
+            "EN": "Error while updating Vendor profile."
+        }
+    },
+    "10022": {
+        "msg": {
+            "EN": "Hours cannot be less than 0 and greater than 23."
+        }
+    },
+    "10023": {
+        "msg": {
+            "EN": "Minutes cannot be less than 0 and greater than 59."
+        }
+    },
+    "10024": {
+        "msg": {
+            "EN": "Error while fetching Vendor profile."
+        }
+    },
+    "10025": {
+        "msg": {
+            "EN": "Please enter current password."
+        }
+    },
+    "10026": {
+        "msg": {
+            "EN": "Please enter new password."
+        }
+    },
+    "10027": {
+        "msg": {
+            "EN": "Current password is invalid."
+        }
+    },
+    "10028": {
+        "msg": {
+            "EN": "Current and new password shall not be same."
+        }
+    },
+    "10029": {
+        "msg": {
+            "EN": "Error while changing Vendor password."
+        }
+    },
+    "10030": {
+        "msg": {
+            "EN": "Invalid Vendor type id provided."
+        }
+    },
+    "10031": {
+        "msg": {
+            "EN": "Invalid city id provided."
+        }
+    },
+    "10032": {
+        "msg": {
+            "EN": "Error while fetching Vendor monthly statement."
+        }
+    },
+    "10033": {
+        "msg": {
+            "EN": "Please add the address that belongs to your city."
+        }
+    },
+    "10034": {
+        "msg": {
+            "EN": "Please provide valid days array."
+        }
+    },
+    "10035": {
+        "msg": {
+            "EN": "Please provide valid day timings."
+        }
+    },
+    "10036": {
+        "msg": {
+            "EN": "Please provide valid opening timestamp."
+        }
+    },
+    "10037": {
+        "msg": {
+            "EN": "Please provide valid closing timestamp."
+        }
+    },
+    "10038": {
+        "msg": {
+            "EN": "Error occurred while fetching Vendor timings."
+        }
+    },
+    "10039": {
+        "msg": {
+            "EN": "Error occurred while updating Vendor timings."
+        }
+    },
+    "10040": {
+        "msg": {
+            "EN": "Already rider account exist with this email or phonenumber."
+        }
+    },
+    "10041": {
+        "msg": {
+            "EN": "Error occured while creating contact in mailchimp.please provide valid email."
+        }
+    },
+    "10042": {
+        "msg": {
+            "EN": "Some thing went wrong while fetching connected account."
+        }
+    },
+    "10043": {
+        "msg": {
+            "EN": "Please provide a valid phonenumber."
+        }
+    }
+}

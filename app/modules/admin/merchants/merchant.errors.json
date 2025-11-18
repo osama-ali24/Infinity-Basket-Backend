@@ -1,0 +1,102 @@
+{
+  "3300": {
+    "msg": {
+      "EN": "Please provide SP status value."
+    }
+  },
+  "3301": {
+    "msg": {
+      "EN": "Please provide valid status value."
+    }
+  },
+  "3302": {
+    "msg": {
+      "EN": "Please provide categoryId id."
+    }
+  },
+  "3303": {
+    "msg": {
+      "EN": "Please provide Image URL."
+    }
+  },
+  "3304": {
+    "msg": {
+      "EN": "Image is already uploaded on stripe."
+    }
+  },
+  "3305": {
+    "msg": {
+      "EN": "Error while fetching Service Providers."
+    }
+  },
+  "3306": {
+    "msg": {
+      "EN": "Please enter valid Vendor name."
+    }
+  },
+  "3307": {
+    "msg": {
+      "EN": "Please provide start date."
+    }
+  },
+  "3308": {
+    "msg": {
+      "EN": "Please provide end date."
+    }
+  },
+  "3309": {
+    "msg": {
+      "EN": "Start date must be less than end date."
+    }
+  },
+  "3310": {
+    "msg": {
+      "EN": "Status not updated."
+    }
+  },
+  "3311": {
+    "msg": {
+      "EN": "Error while send push notifications."
+    }
+  },
+  "3312": {
+    "msg": {
+      "EN": "Error while updating SP status."
+    }
+  },
+  "3313": {
+    "msg": {
+      "EN": "Please provide sp id."
+    }
+  },
+  "3314": {
+    "msg": {
+      "EN": "Error while fetching sp."
+    }
+  },
+  "3315": {
+    "msg": {
+      "EN": "Error while fetching sp details."
+    }
+  },
+  "3316": {
+    "msg": {
+      "EN": "Error while updating sp category."
+    }
+  },
+  "3317": {
+    "msg": {
+      "EN": "Already verified by stripe, cannot change the identity."
+    }
+  },
+  "3318": {
+    "msg": {
+      "EN": "Erro while uploading docs on stripe."
+    }
+  },
+  "3319": {
+    "msg": {
+      "EN": "Error while assigning job."
+    }
+  }
+}

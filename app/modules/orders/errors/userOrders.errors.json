@@ -1,0 +1,552 @@
+{
+    "31000": {
+        "msg": {
+            "EN": "Error while fetching package sizes."
+        }
+    },
+    "31001": {
+        "msg": {
+            "EN": "Please provide at least one pickup item."
+        }
+    },
+    "31002": {
+        "msg": {
+            "EN": "Please provide item name."
+        }
+    },
+    "31003": {
+        "msg": {
+            "EN": "Please provide item image."
+        }
+    },
+    "31004": {
+        "msg": {
+            "EN": "Please enter pickup address."
+        }
+    },
+    "31005": {
+        "msg": {
+            "EN": "Please provide pickup address lat."
+        }
+    },
+    "31006": {
+        "msg": {
+            "EN": "Please provide pickup address long."
+        }
+    },
+    "31007": {
+        "msg": {
+            "EN": "Pickup address lat must be in numbers."
+        }
+    },
+    "31008": {
+        "msg": {
+            "EN": "Pickup address long must be in numbers."
+        }
+    },
+    "31009": {
+        "msg": {
+            "EN": "Please provide delivery address."
+        }
+    },
+    "31010": {
+        "msg": {
+            "EN": "Please provide delivery address lat."
+        }
+    },
+    "31011": {
+        "msg": {
+            "EN": "Delivery address lat must be in numbers."
+        }
+    },
+    "31012": {
+        "msg": {
+            "EN": "Please provide delivery address long."
+        }
+    },
+    "31013": {
+        "msg": {
+            "EN": "Delivery address long must be in numbers."
+        }
+    },
+    "31014": {
+        "msg": {
+            "EN": "Please select package size."
+        }
+    },
+    "31015": {
+        "msg": {
+            "EN": "Please select item fragility."
+        }
+    },
+    "31016": {
+        "msg": {
+            "EN": "Please provide distance."
+        }
+    },
+    "31017": {
+        "msg": {
+            "EN": "Distance must be in kilometers(number)."
+        }
+    },
+    "31018": {
+        "msg": {
+            "EN": "IsFragile must be a boolean value."
+        }
+    },
+    "31019": {
+        "msg": {
+            "EN": "Pickup and delivery address distance must be greater than 0."
+        }
+    },
+    "31020": {
+        "msg": {
+            "EN": "Please provide valid type of packageSizeId."
+        }
+    },
+    "31021": {
+        "msg": {
+            "EN": "Error while creating custom pickup."
+        }
+    },
+    "31022": {
+        "msg": {
+            "EN": "Invalid packageSizeId provided."
+        }
+    },
+    "31023": {
+        "msg": {
+            "EN": "Settings object not found."
+        }
+    },
+    "31024": {
+        "msg": {
+            "EN": "Error while finding sps for order."
+        }
+    },
+    "31025": {
+        "msg": {
+            "EN": "Please provide valid product quantity."
+        }
+    },
+    "31026": {
+        "msg": {
+            "EN": "Please select any product to checkout."
+        }
+    },
+    "31027": {
+        "msg": {
+            "EN": "Please provide valid sideOptionId(s)."
+        }
+    },
+    "31028": {
+        "msg": {
+            "EN": "Please provide valid optionIds."
+        }
+    },
+    "31029": {
+        "msg": {
+            "EN": "Please select products of only one Vendor."
+        }
+    },
+    "31030": {
+        "msg": {
+            "EN": "Please provide unique productIds."
+        }
+    },
+    "31031": {
+        "msg": {
+            "EN": "Please provide unique sideOptionIds."
+        }
+    },
+    "31032": {
+        "msg": {
+            "EN": "Please provide unique optionIds."
+        }
+    },
+    "31033": {
+        "msg": {
+            "EN": "There was some error in fetching admin settings."
+        }
+    },
+    "31034": {
+        "msg": {
+            "EN": "There was some error in fetching default delivery address."
+        }
+    },
+    "31035": {
+        "msg": {
+            "EN": "There was some error in order checkout."
+        }
+    },
+    "31036": {
+        "msg": {
+            "EN": "You are not authorized to perform action on this order."
+        }
+    },
+    "31037": {
+        "msg": {
+            "EN": "There was some error in confirming order."
+        }
+    },
+    "31038": {
+        "msg": {
+            "EN": "This order is already confirmed."
+        }
+    },
+    "31039": {
+        "msg": {
+            "EN": "Please provide valid orderId."
+        }
+    },
+    "31040": {
+        "msg": {
+            "EN": "Please provide valid productId."
+        }
+    },
+    "31041": {
+        "msg": {
+            "EN": "There was some error in updating instructions."
+        }
+    },
+    "31042": {
+        "msg": {
+            "EN": "There was some error in removing product from order."
+        }
+    },
+    "31043": {
+        "msg": {
+            "EN": "There was some error in fetching order details."
+        }
+    },
+    "31044": {
+        "msg": {
+            "EN": "Please add some products to confirm order."
+        }
+    },
+    "31045": {
+        "msg": {
+            "EN": "There was some error in fetching instructions."
+        }
+    },
+    "31046": {
+        "msg": {
+            "EN": "Please provide valid addressId."
+        }
+    },
+    "31047": {
+        "msg": {
+            "EN": "There was some error in updating delivery address."
+        }
+    },
+    "31048": {
+        "msg": {
+            "EN": "There is no difference in previous delivery address."
+        }
+    },
+    "31049": {
+        "msg": {
+            "EN": "Error while saving order notification data."
+        }
+    },
+    "31050": {
+        "msg": {
+            "EN": "No such promotion found."
+        }
+    },
+    "31051": {
+        "msg": {
+            "EN": "Please provide valid rating."
+        }
+    },
+    "31052": {
+        "msg": {
+            "EN": "You can only rate completed job."
+        }
+    },
+    "31053": {
+        "msg": {
+            "EN": "This job is already rated."
+        }
+    },
+    "31054": {
+        "msg": {
+            "EN": "There was some error in rating Vendor."
+        }
+    },
+    "31055": {
+        "msg": {
+            "EN": "Error while fetching un rated order."
+        }
+    },
+    "31056": {
+        "msg": {
+            "EN": "Error while fetching Vendor timings."
+        }
+    },
+    "31057": {
+        "msg": {
+            "EN": "Vendor is not available at this time."
+        }
+    },
+    "31058": {
+        "msg": {
+            "EN": "Error while updating order reminder."
+        }
+    },
+    "31059": {
+        "msg": {
+            "EN": "Order must have at least one item."
+        }
+    },
+    "31060": {
+        "msg": {
+            "EN": "Sorry we are not operating in this area."
+        }
+    },
+    "31061": {
+        "msg": {
+            "EN": "Unable to find a route for delivery."
+        }
+    },
+    "31062": {
+        "msg": {
+            "EN": "Please add at-least one delivery address in profile."
+        }
+    },
+    "31063": {
+        "msg": {
+            "EN": "There was error in payment transation"
+        }
+    },
+    "31064": {
+        "msg": {
+            "EN": "There was error saving transaction data "
+        }
+    },
+    "31065": {
+        "msg": {
+            "EN": "There was some error with transaction server"
+        }
+    },
+    "31066": {
+        "msg": {
+            "EN": "Invalid card number entered, Please check Digit"
+        }
+    },
+    "31067": {
+        "msg": {
+            "EN": "TERM ID ERROR, Provide a correct Terminal ID"
+        }
+    },
+    "31068": {
+        "msg": {
+            "EN": "There was some error in transaction"
+        }
+    },
+    "31069": {
+        "msg": {
+            "EN": "Invalid Transaction type given"
+        }
+    },
+    "31070": {
+        "msg": {
+            "EN": "Please enter a correct ammount"
+        }
+    },
+    "31071": {
+        "msg": {
+            "EN": "Please enter a correct account number"
+        }
+    },
+    "31072": {
+        "msg": {
+            "EN": "Please re-enter transaction data"
+        }
+    },
+    "31073": {
+        "msg": {
+            "EN": "No action taken against your data"
+        }
+    },
+    "31074": {
+        "msg": {
+            "EN": "Un-able to locate the entered account"
+        }
+    },
+    "31075": {
+        "msg": {
+            "EN": "Entered no checking account"
+        }
+    },
+    "31076": {
+        "msg": {
+            "EN": "Entered no saving account"
+        }
+    },
+    "31077": {
+        "msg": {
+            "EN": "Transaction not allowed at terminal"
+        }
+    },
+    "31078": {
+        "msg": {
+            "EN": "Transaction declined, amount limit exceeded"
+        }
+    },
+    "31079": {
+        "msg": {
+            "EN": "There some error, no action taken on transaction"
+        }
+    },
+    "31080": {
+        "msg": {
+            "EN": "Your username is incorrect."
+        }
+    },
+    "31081": {
+        "msg": {
+            "EN": "Invalid Date, Please enter correct date"
+        }
+    },
+    "31082": {
+        "msg": {
+            "EN": "There was some error in standard support code"
+        }
+    },
+    "31083": {
+        "msg": {
+            "EN": "There was error in data format"
+        }
+    },
+    "31084": {
+        "msg": {
+            "EN": "Please send a correct expiry date"
+        }
+    },
+    "31085": {
+        "msg": {
+            "EN": "Delivery Type is required."
+        }
+    },
+    "31086": {
+        "msg": {
+            "EN": "Valid Delivery Type is required."
+        }
+    },
+    "31087": {
+        "msg": {
+            "EN": "Products is required."
+        }
+    },
+    "31088": {
+        "msg": {
+            "EN": "Valid Products is required."
+        }
+    },
+    "31089": {
+        "msg": {
+            "EN": "Some invalid product Ids provided in products."
+        }
+    },
+    "31090": {
+        "msg": {
+            "EN": "Error occurred while validating products."
+        }
+    },
+    "31091": {
+        "msg": {
+            "EN": "Error occurred while fetching user payment details."
+        }
+    },
+    "31092": {
+        "msg": {
+            "EN": "Please provide delivery address."
+        }
+    },
+    "31093": {
+        "msg": {
+            "EN": "Please provide payment information first."
+        }
+    },
+    "31094": {
+        "msg": {
+            "EN": "Error in user charging."
+        }
+    },
+    "31095": {
+        "msg": {
+            "EN": "Order cannot be active right know."
+        }
+    },
+    "31096": {
+        "msg": {
+            "EN": "Error occured in fetching address."
+        }
+    },
+    "31097": {
+        "msg": {
+            "EN": "Error occured in checking pre order."
+        }
+    },
+    "31098": {
+        "msg": {
+            "EN": "You are not allow to select multiple Vendors in pre-order."
+        }
+    },
+    "31099": {
+        "msg": {
+            "EN": "Sorry vendor is unable to deliver to your address. Please try another vendor."
+        }
+    },
+    "310100": {
+        "msg": {
+            "EN": "Promo discount should be less than your Infinity commission."
+        }
+    },
+    "310101": {
+        "msg": {
+            "EN": "Error in fetching stripe customer."
+        }
+    },
+    "310102": {
+        "msg": {
+            "EN": "Error in giving tip to driver."
+        }
+    },
+    "310103": {
+        "msg": {
+            "EN": "Please provide is tip offered."
+        }
+    },
+    "310104": {
+        "msg": {
+            "EN": "Error in managing stock availability."
+        }
+    },
+    "310105": {
+        "msg": {
+            "EN": "Error in fetching google response."
+        }
+    },
+    "310106": {
+        "msg": {
+            "EN": "Sorry your order distance exceeds the allowed limit."
+        }
+    },
+    "310107": {
+        "msg": {
+            "EN": "Order cannot be canceled now."
+        }
+    },
+    "310108": {
+        "msg": {
+            "EN": "There was error cancelling order."
+        }
+    },
+    "310109": {
+        "msg": {
+            "EN": "Order amout must be greater than Rs.150."
+        }
+    }
+}

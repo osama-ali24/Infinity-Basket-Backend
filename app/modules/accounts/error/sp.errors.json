@@ -1,0 +1,163 @@
+{
+  "40000": {
+    "msg": {
+      "EN": "Error while fetching vehicle types."
+    }
+  },
+  "40001": {
+    "msg": {
+      "EN": "Please select vehicle type."
+    }
+  },
+  "40002": {
+    "msg": {
+      "EN": "Please enter vehicle plate number."
+    }
+  },
+  "40003": {
+    "msg": {
+      "EN": "Invalid vehicle type id provided."
+    }
+  },
+  "40004": {
+    "msg": {
+      "EN": "Error while updating vehicle info."
+    }
+  },
+  "40005": {
+    "msg": {
+      "EN": "Error while fetching identity document types."
+    }
+  },
+  "40006": {
+    "msg": {
+      "EN": "Please select identity document type."
+    }
+  },
+  "40007": {
+    "msg": {
+      "EN": "Please upload identity document front image."
+    }
+  },
+  "40008": {
+    "msg": {
+      "EN": "Please upload driving license front image."
+    }
+  },
+  "40009": {
+    "msg": {
+      "EN": "Invalid identity document type id provided."
+    }
+  },
+  "40010": {
+    "msg": {
+      "EN": "Error while updating verification documents."
+    }
+  },
+  "40011": {
+    "msg": {
+      "EN": "Please provide isOnline value."
+    }
+  },
+  "40012": {
+    "msg": {
+      "EN": "Please provide isOnline boolean value."
+    }
+  },
+  "40013": {
+    "msg": {
+      "EN": "Error while updating online/offline status."
+    }
+  },
+  "40014": {
+    "msg": {
+      "EN": "This vehicle plate number is already registered by another service provider."
+    }
+  },
+  "40015": {
+    "msg": {
+      "EN": "You have already registered this vehicle plate number."
+    }
+  },
+  "40016": {
+    "msg": {
+      "EN": "Error while fetching verification documents."
+    }
+  },
+  "40017": {
+    "msg": {
+      "EN": "Error while fetching driver earnings."
+    }
+  },
+  "40018": {
+    "msg": {
+      "EN": "Error while fetching transaction details."
+    }
+  },
+  "40019": {
+    "msg": {
+      "EN": "No order found with this order id."
+    }
+  },
+  "40020": {
+    "msg": {
+      "EN": "Please provide lat value."
+    }
+  },
+  "40021": {
+    "msg": {
+      "EN": "Lat value must be a number."
+    }
+  },
+  "40022": {
+    "msg": {
+      "EN": "Please provide long value."
+    }
+  },
+  "40023": {
+    "msg": {
+      "EN": "Long must be a number."
+    }
+  },
+  "40024": {
+    "msg": {
+      "EN": "Error while updating sp location."
+    }
+  },
+  "40025": {
+    "msg": {
+      "EN": "Error while fetching Bank Info."
+    }
+  },
+  "40026": {
+    "msg": {
+      "EN": "Error while fetching Bank List."
+    }
+  },
+  "40027": {
+    "msg": {
+      "EN": "Driver id is required."
+    }
+  },
+  "40028": {
+    "msg": {
+      "EN": "Error while updating bank info."
+    }
+  },
+  "40029": {
+    "msg": {
+      "EN": "Bank id is required."
+    }
+  },
+  "40030": {
+    "msg": {
+      "EN": "Account Number is required."
+    }
+  },
+  "40031": {
+    "msg": {
+      "EN": "Account Title is required."
+    }
+  }
+
+}

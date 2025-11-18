@@ -1,0 +1,109 @@
+{
+    "appTitle": "infinity",
+    "PORT": 393,
+    "mongodb": {
+        "host": "mongodb://15.184.179.10:27017/",
+        "uri": "mongodb://15.184.179.10:27017/infinityStaging",
+        "db_name": "infinityStaging",
+        "credentials": {
+            "username": "infinity",
+            "password": "infinity-DB-Pass"
+        }
+    },
+    "redis": {
+        "host": "127.0.0.1",
+        "port": 6379
+    },
+    "session": {
+        "secret": "*&infinity&#"
+    },
+    "mailer": {
+        "options": {
+            "service": "sendgrid",
+            "api_key": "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"
+        },
+        "fromAddress": "app.infinitybasket@gmail.com"
+    },
+    "confirmationCodeLength": 4,
+    "forgetPassCodeExpiryMinutes": 4320,
+    "confirmAcctCodeExpiryMinutes": 4320,
+    "postedJobApplicantsIntervalInMinutes": 5,
+    "aws": {
+        "s3": {
+            "secretAccessKey": "Gm0lhChiP+pKOm+sof9yIylQZpNjb5JLZadjrbSZ",
+            "accessKeyId": "AKIASR7NDU3XHAKSK2IX",
+            "region": "me-south-1",
+            "bucket": "infinitystaging",
+            "merchantTypeSmallResizeDirectory": "merchantTypeImages/100X100/",
+            "merchantTypeMediumResizeDirectory": "merchantTypeImages/300X300/",
+            "merchantTypeLargeResizeDirectory": "merchantTypeImages/1000X1000/",
+            "merchantSmallResizeDirectory": "merchantImages/100X100/",
+            "merchantMediumResizeDirectory": "merchantImages/300X300/",
+            "merchantLargeResizeDirectory": "merchantImages/1000X1000/",
+            "productSmallResizeDirectory": "productImages/100X100/",
+            "productMediumResizeDirectory": "productImages/300X300/",
+            "productLargeResizeDirectory": "productImages/1000X1000/",
+            "profileImageSmallResizeDirectory": "profileImages/100X100/",
+            "profileImageMediumResizeDirectory": "profileImages/300X300/",
+            "profileImageLargeResizeDirectory": "profileImages/1000X1000/",
+            "verificationDocumentsSmallResizeDirectory": "verificationDocuments/100X100/",
+            "verificationDocumentsMediumResizeDirectory": "verificationDocuments/300X300/",
+            "verificationDocumentsLargeResizeDirectory": "verificationDocuments/1000X1000/",
+            "generalSmallResizeDirectory": "general/100X100/",
+            "generalMediumResizeDirectory": "general/300X300/",
+            "generalLargeResizeDirectory": "general/1000X1000/",
+            "receiptSmallResizeDirectory": "receipt/100X100/",
+            "receiptMediumResizeDirectory": "receipt/300X300/",
+            "receiptLargeResizeDirectory": "receipt/1000X1000/",
+            "CSVFiles": "CSVFiles",
+            "productCatalougeDirectory": "productCatalouge/",
+            "testBucket": "productimages2/1000X1000/",
+            "testBucket2": "productimages2/100X100/",
+            "testBucket1": "productimages2/300X300/",
+            "promoImageDirectory": "promoImages/1000X1000/",
+            "promoImageResizeDirectory": "promoImages/100X100/",
+            "promoImageMediumResizeDirectory": "promoImages/300X300/",
+            "promoMobileImageDirectory": "promoImages/370X140/",
+            "bannerDirectory": "bannerDirectory/"
+        }
+    },
+    "sns": {
+        "access": {
+            "secretAccessKey": "HHZ1PoAqdJ2x9g6fnBufZ1MQupDTzMYBMPKxGjvz",
+            "accessKeyId": "AKIASR7NDU3XGHVQGKVW",
+            "region": "ap-south-1"
+        }
+    },
+    "facebook": {
+        "clientId": "281456143136841",
+        "clientSecret": "1f97609211b26e443dc3ec4438559478",
+        "callback": ""
+    },
+    "platFormApplicationArn": {
+        "gcm": "arn:aws:sns:ap-south-1:176054052590:app/GCM/ANDROID-STAGING",
+        "apnUser": "arn:aws:sns:ap-south-1:176054052590:app/APNS/IOS-USER-LIVE",
+        "apnSP": "arn:aws:sns:ap-south-1:176054052590:app/APNS/IOS-DRIVER-Live"
+    },
+    "twilio": {
+        "account_sid": "AC8aee667d45358ab0db7b1d7e443d2715",
+        "auth_token": "12d4ed610a5d0664535e3411f693a539",
+        "phone_number": ""
+    },
+    "googleMapsAPI": "AIzaSyCn7mdVPaYzL1CAr9Nk9PxHXvQ-OV98bjM",
+    "getAddressApiKey": "SBOYuIFxoEmXx5tMF0M6Hg27229",
+    "stripe": {
+        "secretKey": "sk_test_51Kg9z9HsQM6ObKWCHKzXDwATjhTeekQziyFloSOOtL4Lh0hIGGXlZLGQAtt4s4nBbqVjIUdi5JscAEuZ34aXvd4E00ekJfOxid",
+        "publicKey": "pk_test_51Kg9z9HsQM6ObKWCquKNA5xrnteBvwaZWspioz8wuOLRefdOmWsIDy8TcMYDrXURNOqra8LhenWn8tZKoZ69lztz00tRIUrdQY"
+    },
+    "mailChimp": {
+        "api": "89a0f4e7ddb4e82d66261ae1d1ff5aed-us19",
+        "server": "us19",
+        "audiance": {
+            "testing": "e725bf253a",
+            "user": "e8b9620013",
+            "sp": "ffc6ed9a69",
+            "vendor": "09ca66f386"
+        }
+    },
+    "vendorURL": "http://115.167.75.117:3940"
+}

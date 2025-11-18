@@ -1,0 +1,87 @@
+{
+  "4400": {
+    "msg": {
+      "EN": "Please provide driver status value."
+    }
+  },
+  "4401": {
+    "msg": {
+      "EN": "Please provide valid status value."
+    }
+  },
+  "4402": {
+    "msg": {
+      "EN": "Please provide categoryId id."
+    }
+  },
+  "4403": {
+    "msg": {
+      "EN": "Please provide Image URL."
+    }
+  },
+  "4405": {
+    "msg": {
+      "EN": "Error while fetching driver."
+    }
+  },
+  "4406": {
+    "msg": {
+      "EN": "Please enter valid driver name."
+    }
+  },
+  "4407": {
+    "msg": {
+      "EN": "Please provide start date."
+    }
+  },
+  "4408": {
+    "msg": {
+      "EN": "Please provide end date."
+    }
+  },
+  "4409": {
+    "msg": {
+      "EN": "Start date must be less than end date."
+    }
+  },
+  "4410": {
+    "msg": {
+      "EN": "Status not updated."
+    }
+  },
+  "4411": {
+    "msg": {
+      "EN": "Error while send push notifications."
+    }
+  },
+  "4412": {
+    "msg": {
+      "EN": "Error while updating driver status."
+    }
+  },
+  "4413": {
+    "msg": {
+      "EN": "Please provide sp id."
+    }
+  },
+  "4414": {
+    "msg": {
+      "EN": "Error while fetching sp."
+    }
+  },
+  "4415": {
+    "msg": {
+      "EN": "Error while fetching driver details."
+    }
+  },
+  "4416": {
+    "msg": {
+      "EN": "Only Requested to Admin orders are assigned by admin."
+    }
+  },
+  "4417": {
+    "msg": {
+      "EN": "No order found with this orderId."
+    }
+  }
+}

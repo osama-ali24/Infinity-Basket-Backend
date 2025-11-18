@@ -1,0 +1,292 @@
+{
+    "20000": {
+        "msg": {
+            "EN": "Please provide first name."
+        }
+    },
+    "20001": {
+        "msg": {
+            "EN": "Please provide valid first name."
+        }
+    },
+    "20002": {
+        "msg": {
+            "EN": "Please provide last name."
+        }
+    },
+    "20003": {
+        "msg": {
+            "EN": "Please provide valid last name."
+        }
+    },
+    "20004": {
+        "msg": {
+            "EN": "Please provide phone number."
+        }
+    },
+    "20005": {
+        "msg": {
+            "EN": "Please provide valid phone number."
+        }
+    },
+    "20006": {
+        "msg": {
+            "EN": "Please provide email address."
+        }
+    },
+    "20007": {
+        "msg": {
+            "EN": "Please provide valid email address."
+        }
+    },
+    "20008": {
+        "msg": {
+            "EN": "Please provide password."
+        }
+    },
+    "20009": {
+        "msg": {
+            "EN": "Password must be at least 8 characters long."
+        }
+    },
+    "20010": {
+        "msg": {
+            "EN": "Please provide user type."
+        }
+    },
+    "20011": {
+        "msg": {
+            "EN": "Please provide valid user type."
+        }
+    },
+    "20012": {
+        "msg": {
+            "EN": "Please provide street address."
+        }
+    },
+    "20013": {
+        "msg": {
+            "EN": "Please provide city name."
+        }
+    },
+    "20014": {
+        "msg": {
+            "EN": "Please provide state name."
+        }
+    },
+    "20015": {
+        "msg": {
+            "EN": "Please provide country name."
+        }
+    },
+    "20016": {
+        "msg": {
+            "EN": "Account with the provided email already exists."
+        }
+    },
+    "20017": {
+        "msg": {
+            "EN": "Please provide verification code."
+        }
+    },
+    "20018": {
+        "msg": {
+            "EN": "Please provide valid device type."
+        }
+    },
+    "20019": {
+        "msg": {
+            "EN": "Please provide valid device token."
+        }
+    },
+    "20020": {
+        "msg": {
+            "EN": "Please provide valid verification code."
+        }
+    },
+    "20021": {
+        "msg": {
+            "EN": "Verification code is expired."
+        }
+    },
+    "20022": {
+        "msg": {
+            "EN": "There was some error in code verification."
+        }
+    },
+    "20023": {
+        "msg": {
+            "EN": "This account does not exist with provided userType."
+        }
+    },
+    "20024": {
+        "msg": {
+            "EN": "There was some error in account login."
+        }
+    },
+    "20025": {
+        "msg": {
+            "EN": "Please provide valid action type."
+        }
+    },
+    "20026": {
+        "msg": {
+            "EN": "Account with the provided phone number already exists."
+        }
+    },
+    "20027": {
+        "msg": {
+            "EN": "There was some error in sending verification code."
+        }
+    },
+    "20028": {
+        "msg": {
+            "EN": "There was some error in fetching account data."
+        }
+    },
+    "20029": {
+        "msg": {
+            "EN": "No account found with this phone number."
+        }
+    },
+    "20030": {
+        "msg": {
+            "EN": "There was some error in password reset code."
+        }
+    },
+    "20031": {
+        "msg": {
+            "EN": "Code is expired."
+        }
+    },
+    "20032": {
+        "msg": {
+            "EN": "There was some error in updating password."
+        }
+    },
+    "20033": {
+        "msg": {
+            "EN": "Please provide current password."
+        }
+    },
+    "20034": {
+        "msg": {
+            "EN": "Please provide new password."
+        }
+    },
+    "20035": {
+        "msg": {
+            "EN": "Current password doesn't match."
+        }
+    },
+    "20036": {
+        "msg": {
+            "EN": "There was some error in updating profile."
+        }
+    },
+    "20037": {
+        "msg": {
+            "EN": "There was some error in uploading image."
+        }
+    },
+    "20038": {
+        "msg": {
+            "EN": "There was some error in signup."
+        }
+    },
+    "20039": {
+        "msg": {
+            "EN": "Please provide valid image type."
+        }
+    },
+    "20040": {
+        "msg": {
+            "EN": "Email isn't registered as a user. Please sign up first."
+        }
+    },
+    "20041": {
+        "msg": {
+            "EN": "Email isn't registered as a service provider. Please sign up first."
+        }
+    },
+    "20042": {
+        "msg": {
+            "EN": "This email doesn't registered as a admin."
+        }
+    },
+    "20043": {
+        "msg": {
+            "EN": "Email isn't registered as a vendor. Please sign up first."
+        }
+    },
+    "20044": {
+        "msg": {
+            "EN": "There was some error in fetching app details."
+        }
+    },
+    "20045": {
+        "msg": {
+            "EN": "Please provide valid device type and role."
+        }
+    },
+    "20046": {
+        "msg": {
+            "EN": "Please provide valid device type."
+        }
+    },
+    "20047": {
+        "msg": {
+            "EN": "Please provide valid role."
+        }
+    },
+    "20048": {
+        "msg": {
+            "EN": "Please provide app version."
+        }
+    },
+    "20049": {
+        "msg": {
+            "EN": "Please provide postal code."
+        }
+    },
+    "20050": {
+        "msg": {
+            "EN": "Already vendor exist with this email."
+        }
+    },
+    "20051": {
+        "msg": {
+            "EN": "Error occured while sending email."
+        }
+    },
+    "20052": {
+        "msg": {
+            "EN": "Phone number must be in +44 format."
+        }
+    },
+    "20053": {
+        "msg": {
+            "EN": "Please provide dob."
+        }
+    },
+    "20054": {
+        "msg": {
+            "EN": "All fields are required."
+        }
+    },
+    "20055": {
+        "msg": {
+            "EN": "Provide Valid CSV File."
+        }
+    },
+    "20056": {
+        "msg": {
+            "EN": "Provide Valid Video File."
+        }
+    },
+    "20057": {
+        "msg": {
+            "EN": "Error occured while deleting user account."
+        }
+    }
+}

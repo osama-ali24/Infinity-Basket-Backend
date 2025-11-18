@@ -1,0 +1,47 @@
+{
+    "1800": {
+        "msg": {
+            "EN": "You have entered wrong postal code in your profile."
+        }
+    },
+    "1801": {
+        "msg": {
+            "EN": "There was some error in creating stripe connected account."
+        }
+    },
+    "1802": {
+        "msg": {
+            "EN": "You must be at least 13 years old to proceed further."
+        }
+    },
+    "1803": {
+        "msg": {
+            "EN": "Your stripe connected account is not found."
+        }
+    },
+    "1804": {
+        "msg": {
+            "EN": "The provided bank token is already used."
+        }
+    },
+    "1805": {
+        "msg": {
+            "EN": "There was some error in adding bank account. Please try later."
+        }
+    },
+    "1806": {
+        "msg": {
+            "EN": "No such bank token exists."
+        }
+    },
+    "1807": {
+        "msg": {
+            "EN": "Error occurred while uploading verification document on stripe."
+        }
+    },
+    "1808": {
+        "msg": {
+            "EN": "You have invalid phonenumber provided."
+        }
+    }
+}

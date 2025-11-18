@@ -1,0 +1,417 @@
+{
+    "11000": {
+        "msg": {
+            "EN": "Please enter category name."
+        }
+    },
+    "11001": {
+        "msg": {
+            "EN": "Category with same name already exists."
+        }
+    },
+    "11002": {
+        "msg": {
+            "EN": "Error while creating category."
+        }
+    },
+    "11003": {
+        "msg": {
+            "EN": "Please provide category id."
+        }
+    },
+    "11004": {
+        "msg": {
+            "EN": "Error while updating category."
+        }
+    },
+    "11005": {
+        "msg": {
+            "EN": "Error while fetching categories list."
+        }
+    },
+    "11006": {
+        "msg": {
+            "EN": "Please enter product name."
+        }
+    },
+    "11007": {
+        "msg": {
+            "EN": "Please upload product image."
+        }
+    },
+    "11008": {
+        "msg": {
+            "EN": "Please select unit."
+        }
+    },
+    "11009": {
+        "msg": {
+            "EN": "Please enter unit quantity."
+        }
+    },
+    "11010": {
+        "msg": {
+            "EN": "Please select category."
+        }
+    },
+    "11011": {
+        "msg": {
+            "EN": "Please enter available stock."
+        }
+    },
+    "11012": {
+        "msg": {
+            "EN": "Please enter product price."
+        }
+    },
+    "11013": {
+        "msg": {
+            "EN": "Product with same name already exists."
+        }
+    },
+    "11014": {
+        "msg": {
+            "EN": "Error while saving product details."
+        }
+    },
+    "11015": {
+        "msg": {
+            "EN": "Invalid side options data format provided."
+        }
+    },
+    "11016": {
+        "msg": {
+            "EN": "Invalid options data format provided."
+        }
+    },
+    "11017": {
+        "msg": {
+            "EN": "Error while uploading product image."
+        }
+    },
+    "11018": {
+        "msg": {
+            "EN": "Please enter side option title."
+        }
+    },
+    "11019": {
+        "msg": {
+            "EN": "Please select side option select value."
+        }
+    },
+    "11020": {
+        "msg": {
+            "EN": "Please provide side options option values."
+        }
+    },
+    "11021": {
+        "msg": {
+            "EN": "Please provide product id."
+        }
+    },
+    "11022": {
+        "msg": {
+            "EN": "Error while fetching product details."
+        }
+    },
+    "11023": {
+        "msg": {
+            "EN": "No product found."
+        }
+    },
+    "11024": {
+        "msg": {
+            "EN": "Error while deleting product."
+        }
+    },
+    "11025": {
+        "msg": {
+            "EN": "Product not found, cannot delete product."
+        }
+    },
+    "11026": {
+        "msg": {
+            "EN": "Error while fetching product list."
+        }
+    },
+    "11027": {
+        "msg": {
+            "EN": "Please provide valid category id."
+        }
+    },
+    "11028": {
+        "msg": {
+            "EN": "Discounted price must be less than actual price."
+        }
+    },
+    "11029": {
+        "msg": {
+            "EN": "Product not found, please provide valid productId."
+        }
+    },
+    "11030": {
+        "msg": {
+            "EN": "Please enter promotion label."
+        }
+    },
+    "11031": {
+        "msg": {
+            "EN": "Please upload promotion image."
+        }
+    },
+    "11032": {
+        "msg": {
+            "EN": "Please enter discount percentage."
+        }
+    },
+    "11033": {
+        "msg": {
+            "EN": "Please select promotion start date."
+        }
+    },
+    "11034": {
+        "msg": {
+            "EN": "Please select promotion end date."
+        }
+    },
+    "11035": {
+        "msg": {
+            "EN": "Discount percentage must be a number."
+        }
+    },
+    "11036": {
+        "msg": {
+            "EN": "Start and End date must be in numbers."
+        }
+    },
+    "11037": {
+        "msg": {
+            "EN": "Error while creating promotion."
+        }
+    },
+    "11038": {
+        "msg": {
+            "EN": "Promotion with same label already exists."
+        }
+    },
+    "11039": {
+        "msg": {
+            "EN": "Promotion not found with given promotion id."
+        }
+    },
+    "11040": {
+        "msg": {
+            "EN": "Error while deleting promotion."
+        }
+    },
+    "11041": {
+        "msg": {
+            "EN": "Error while fetching promotion list."
+        }
+    },
+    "11042": {
+        "msg": {
+            "EN": "Promotion with provided id does not exist."
+        }
+    },
+    "11043": {
+        "msg": {
+            "EN": "Error while fetching categories and promotions data."
+        }
+    },
+    "11044": {
+        "msg": {
+            "EN": "This promotion has expired."
+        }
+    },
+    "11045": {
+        "msg": {
+            "EN": "Banks not found."
+        }
+    },
+    "11046": {
+        "msg": {
+            "EN": "Bank Id is required."
+        }
+    },
+    "11047": {
+        "msg": {
+            "EN": "Account number is required."
+        }
+    },
+    "11048": {
+        "msg": {
+            "EN": "Account title is required."
+        }
+    },
+    "11049": {
+        "msg": {
+            "EN": "Vendor Id is required."
+        }
+    },
+    "11050": {
+        "msg": {
+            "EN": "Please provide category id."
+        }
+    },
+    "11051": {
+        "msg": {
+            "EN": "Please provide products to add."
+        }
+    },
+    "11052": {
+        "msg": {
+            "EN": "Category not found, please provide valid category id."
+        }
+    },
+    "11053": {
+        "msg": {
+            "EN": "Error while adding products."
+        }
+    },
+    "11054": {
+        "msg": {
+            "EN": "Invalid product data format provided."
+        }
+    },
+    "11055": {
+        "msg": {
+            "EN": "Duplicate products found in file."
+        }
+    },
+    "11056": {
+        "msg": {
+            "EN": "Product image is required."
+        }
+    },
+    "11057": {
+        "msg": {
+            "EN": "Product image array is required."
+        }
+    },
+    "11058": {
+        "msg": {
+            "EN": "Error in adding bank additional info."
+        }
+    },
+    "11059": {
+        "msg": {
+            "EN": "Please add bank account first."
+        }
+    },
+    "11060": {
+        "msg": {
+            "EN": "Please provide address line 1."
+        }
+    },
+    "11061": {
+        "msg": {
+            "EN": "Please provide address line 2."
+        }
+    },
+    "11062": {
+        "msg": {
+            "EN": "Please provide city."
+        }
+    },
+    "11063": {
+        "msg": {
+            "EN": "Please provide email."
+        }
+    },
+    "11064": {
+        "msg": {
+            "EN": "Please provide first name."
+        }
+    },
+    "11065": {
+        "msg": {
+            "EN": "Please provide job title."
+        }
+    },
+    "11066": {
+        "msg": {
+            "EN": "Please provide last name."
+        }
+    },
+    "11067": {
+        "msg": {
+            "EN": "Please provide postal code."
+        }
+    },
+    "11068": {
+        "msg": {
+            "EN": "Please provide back document."
+        }
+    },
+    "11069": {
+        "msg": {
+            "EN": "Please provide front document."
+        }
+    },
+    "11070": {
+        "msg": {
+            "EN": "Error occured while creating person."
+        }
+    },
+    "11071": {
+        "msg": {
+            "EN": "Error occured while updating connected account."
+        }
+    },
+    "11072": {
+        "msg": {
+            "EN": "Please enter valid UK postal code."
+        }
+    },
+    "11073": {
+        "msg": {
+            "EN": "Error occured in checking postal code."
+        }
+    },
+    "11074": {
+        "msg": {
+            "EN": "Error occured in bulk uploading."
+        }
+    },
+    "11075": {
+        "msg": {
+            "EN": "Please provide CRN number."
+        }
+    },
+    "11076": {
+        "msg": {
+            "EN": "Error in geocoding address."
+        }
+    },
+    "11077": {
+        "msg": {
+            "EN": "Error in fetching catalouge images."
+        }
+    },
+    "11078": {
+        "msg": {
+            "EN": "Please set your location first."
+        }
+    },
+    "11079": {
+        "msg": {
+            "EN": "Please provide a valid phone number."
+        }
+    },
+    "11080": {
+        "msg": {
+            "EN": "Please provide a hygiene first image."
+        }
+    },
+    "11081": {
+        "msg": {
+            "EN": "Please provide a hygiene secound image."
+        }
+    },
+    "11082": {
+        "msg": {
+            "EN": "Error in updating hygiene documents."
+        }
+    }
+}

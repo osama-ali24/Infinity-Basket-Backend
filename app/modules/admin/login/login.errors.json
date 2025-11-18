@@ -1,0 +1,42 @@
+{
+    "2000": {
+        "msg": {
+            "EN": "Please enter email address."
+        }
+    },
+    "2001": {
+        "msg": {
+            "EN": "Please provide password."
+        }
+    },
+    "2002": {
+        "msg": {
+            "EN": "Your user name is incorrect."
+        }
+    },
+    "2003": {
+        "msg": {
+            "EN": "Error while logging account."
+        }
+    },
+    "2004": {
+        "msg": {
+            "EN": "Error while creating Vendor push notification end point."
+        }
+    },
+    "2005": {
+        "msg": {
+            "EN": "Error while updating Vendor push notification end point."
+        }
+    },
+    "2006": {
+        "msg": {
+            "EN": "Error in logout."
+        }
+    },
+    "2007": {
+        "msg": {
+            "EN": "Error while removing same snsToken sessions."
+        }
+    }
+}

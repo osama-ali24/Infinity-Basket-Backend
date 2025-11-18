@@ -1,0 +1,242 @@
+{
+  "70001": {
+    "msg": {
+      "EN": "Error while updating general settings."
+    }
+  },
+  "70002": {
+    "msg": {
+      "EN": "Error while fetching general settings."
+    }
+  },
+  "70003": {
+    "msg": {
+      "EN": "Error while fetching identity docs."
+    }
+  },
+  "70004": {
+    "msg": {
+      "EN": "Error while updating identity docs."
+    }
+  },
+  "70005": {
+    "msg": {
+      "EN": "Settings Id is required."
+    }
+  },
+  "70006": {
+    "msg": {
+      "EN": "Delivery Charges per km is required."
+    }
+  },
+  "70007": {
+    "msg": {
+      "EN": "Helpline is required."
+    }
+  },
+  "70008": {
+    "msg": {
+      "EN": "Near by radius in km is required."
+    }
+  },
+  "70009": {
+    "msg": {
+      "EN": "Allow Order Radius in Km is required."
+    }
+  },
+  "70010": {
+    "msg": {
+      "EN": "Allow Order Time out in Seconds is required."
+    }
+  },
+  "70011": {
+    "msg": {
+      "EN": "Document id is required."
+    }
+  },
+  "70012": {
+    "msg": {
+      "EN": "Document name is required."
+    }
+  },
+  "70013": {
+    "msg": {
+      "EN": "Allow Order Time out in Minutes is required."
+    }
+  },
+  "70014": {
+    "msg": {
+      "EN": "First document name is required."
+    }
+  },
+  "70015": {
+    "msg": {
+      "EN": "Error while fetching reasons."
+    }
+  },
+  "70016": {
+    "msg": {
+      "EN": "Reason field is required."
+    }
+  },
+  "70017": {
+    "msg": {
+      "EN": "Order type is required."
+    }
+  },
+  "70018": {
+    "msg": {
+      "EN": "User Type is required."
+    }
+  },
+  "70019": {
+    "msg": {
+      "EN": "Reason id is required."
+    }
+  },
+  "70020": {
+    "msg": {
+      "EN": "Only four reasons can be added."
+    }
+  },
+  "70021": {
+    "msg": {
+      "EN": "Error while creating reason."
+    }
+  },
+  "70022": {
+    "msg": {
+      "EN": "Error while deleting reason."
+    }
+  },
+  "70023": {
+    "msg": {
+      "EN": "Error while updating reason."
+    }
+  },
+  "70024": {
+    "msg": {
+      "EN": "Setting Id not found."
+    }
+  },
+  "70025": {
+    "msg": {
+      "EN": "Error while creating type."
+    }
+  },
+  "70026": {
+    "msg": {
+      "EN": "Maximum documents type limit reached."
+    }
+  },
+  "70027": {
+    "msg": {
+      "EN": "Time out in Seconds should be at least 15."
+    }
+  },
+  "70028": {
+    "msg": {
+      "EN": "Time out in Minutes should be at least 5."
+    }
+  },
+  "70029": {
+    "msg": {
+      "EN": "Error while fetching packages."
+    }
+  },
+  "70030": {
+    "msg": {
+      "EN": "Package id is required."
+    }
+  },
+  "70031": {
+    "msg": {
+      "EN": "Package charges required."
+    }
+  },
+  "70032": {
+    "msg": {
+      "EN": "Error while updating charges."
+    }
+  },
+  "70033": {
+    "msg": {
+      "EN": "Error while fetching versions."
+    }
+  },
+  "70034": {
+    "msg": {
+      "EN": "Error while updating versions."
+    }
+  },
+  "70035": {
+    "msg": {
+      "EN": "Version id is required."
+    }
+  },
+  "70036": {
+    "msg": {
+      "EN": "Version link is required."
+    }
+  },
+  "70037": {
+    "msg": {
+      "EN": "Version is required."
+    }
+  },
+  "70038": {
+    "msg": {
+      "EN": "Error occurred while finding delivery charges."
+    }
+  },
+  "70039": {
+    "msg": {
+      "EN": "Error occurred while updating delivery charges."
+    }
+  },
+  "70040": {
+    "msg": {
+      "EN": "Error occurred while adding delivery charges."
+    }
+  },
+  "70041": {
+    "msg": {
+      "EN": "Delivery Charge Id is required."
+    }
+  },
+  "70042": {
+    "msg": {
+      "EN": "Start Range is required."
+    }
+  },
+  "70043": {
+    "msg": {
+      "EN": "End Range is required."
+    }
+  },
+  "70044": {
+    "msg": {
+      "EN": "Charges is required."
+    }
+  },
+  "70045": {
+    "msg": {
+      "EN": "Charge Type is required."
+    }
+  },
+  "70046": {
+    "msg": {
+      "EN": "Please provide user type."
+    }
+  },
+  "70047": {
+    "msg": {
+      "EN": "Please provide notification text."
+    }
+  },
+  "70048": {
+    "msg": {
+      "EN": "Error occured while sending admin notifications."
+    }
+  }
+}

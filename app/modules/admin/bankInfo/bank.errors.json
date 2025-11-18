@@ -1,0 +1,42 @@
+{
+  "80001": {
+    "msg": {
+      "EN": "Error while updating bank."
+    }
+  },
+  "80002": {
+    "msg": {
+      "EN": "Error while fetching banks."
+    }
+  },
+  "80003": {
+    "msg": {
+      "EN": "Error while creating bank."
+    }
+  },
+  "80004": {
+    "msg": {
+      "EN": "Error while deleting bank."
+    }
+  },
+  "80005": {
+    "msg": {
+      "EN": "Bank Id is required."
+    }
+  },
+  "80006": {
+    "msg": {
+      "EN": "Bank name is required."
+    }
+  },
+  "80007": {
+    "msg": {
+      "EN": "Bank country is required."
+    }
+  },
+  "80008": {
+    "msg": {
+      "EN": "Bank already exist."
+    }
+  }
+}

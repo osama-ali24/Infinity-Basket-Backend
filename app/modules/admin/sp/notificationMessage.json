@@ -1,0 +1,20 @@
+{
+  "spApproved": {
+    "en": "Your account is verified by admin."
+  },
+  "spRejected": {
+    "en": "Your account is rejected by admin"
+  },
+  "spBlocked": {
+    "en": "Your account has been blocked by admin"
+  },
+  "spUnBlocked": {
+    "en": "Your account has been unblocked by admin"
+  },
+  "spRegular": {
+    "en": "Admin updated you as a regular driver"
+  },
+  "spBackup": {
+    "en": "Admin updated you as a backup driver"
+  }
+}

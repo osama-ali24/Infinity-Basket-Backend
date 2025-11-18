@@ -1,0 +1,47 @@
+{
+  "3000": {
+    "msg": {
+      "EN": "Please provide image."
+    }
+  },
+  "3001": {
+    "msg": {
+      "EN": "Error while uploading image."
+    }
+  },
+  "3002": {
+    "msg": {
+      "EN": "Please enter Vendor-type name."
+    }
+  },
+  "3003": {
+    "msg": {
+      "EN": "Please provide Vendor-type image."
+    }
+  },
+  "3004": {
+    "msg": {
+      "EN": "Vendor-type with same name already exists."
+    }
+  },
+  "3005": {
+    "msg": {
+      "EN": "Error while adding Vendor-type."
+    }
+  },
+  "3006": {
+    "msg": {
+      "EN": "Error while updating Vendor-type."
+    }
+  },
+  "3007": {
+    "msg": {
+      "EN": "Error while fetching Vendor-type list."
+    }
+  },
+  "3008": {
+    "msg": {
+      "EN": "Please provide VendorTypeId."
+    }
+  }
+}

@@ -1,0 +1,3788 @@
+{
+    '0001': {
+        'msg': {
+            'EN': 'User does not exist.',
+        }
+    },
+    '0002': {
+        'msg': {
+            'EN': 'Incorrect password.',
+        }
+    },
+    '0003': {
+        'msg': {
+            'EN': 'User is not authenticated.',
+        }
+    },
+    '0004': {
+        'msg': {
+            'EN': 'User is not authorized to visit the api.',
+        }
+    },
+    '0005': {
+        'msg': {
+            'EN': 'Your account is blocked. Contact admin@Infinity.com for further details.',
+        }
+    },
+    "20000": {
+        "msg": {
+            "EN": "Please provide first name."
+        }
+    },
+    "20001": {
+        "msg": {
+            "EN": "Please provide valid first name."
+        }
+    },
+    "20002": {
+        "msg": {
+            "EN": "Please provide last name."
+        }
+    },
+    "20003": {
+        "msg": {
+            "EN": "Please provide valid last name."
+        }
+    },
+    "20004": {
+        "msg": {
+            "EN": "Please provide phone number."
+        }
+    },
+    "20005": {
+        "msg": {
+            "EN": "Please provide valid phone number."
+        }
+    },
+    "20006": {
+        "msg": {
+            "EN": "Please provide email address."
+        }
+    },
+    "20007": {
+        "msg": {
+            "EN": "Please provide valid email address."
+        }
+    },
+    "20008": {
+        "msg": {
+            "EN": "Please provide password."
+        }
+    },
+    "20009": {
+        "msg": {
+            "EN": "Password must be at least 8 characters long."
+        }
+    },
+    "20010": {
+        "msg": {
+            "EN": "Please provide user type."
+        }
+    },
+    "20011": {
+        "msg": {
+            "EN": "Please provide valid user type."
+        }
+    },
+    "20012": {
+        "msg": {
+            "EN": "Please provide street address."
+        }
+    },
+    "20013": {
+        "msg": {
+            "EN": "Please provide city name."
+        }
+    },
+    "20014": {
+        "msg": {
+            "EN": "Please provide state name."
+        }
+    },
+    "20015": {
+        "msg": {
+            "EN": "Please provide country name."
+        }
+    },
+    "20016": {
+        "msg": {
+            "EN": "Account with the provided email already exists."
+        }
+    },
+    "20017": {
+        "msg": {
+            "EN": "Please provide verification code."
+        }
+    },
+    "20018": {
+        "msg": {
+            "EN": "Please provide valid device type."
+        }
+    },
+    "20019": {
+        "msg": {
+            "EN": "Please provide valid device token."
+        }
+    },
+    "20020": {
+        "msg": {
+            "EN": "Please provide valid verification code."
+        }
+    },
+    "20021": {
+        "msg": {
+            "EN": "Verification code is expired."
+        }
+    },
+    "20022": {
+        "msg": {
+            "EN": "There was some error in code verification."
+        }
+    },
+    "20023": {
+        "msg": {
+            "EN": "This account does not exist with provided userType."
+        }
+    },
+    "20024": {
+        "msg": {
+            "EN": "There was some error in account login."
+        }
+    },
+    "20025": {
+        "msg": {
+            "EN": "Please provide valid action type."
+        }
+    },
+    "20026": {
+        "msg": {
+            "EN": "Account with the provided phone number already exists."
+        }
+    },
+    "20027": {
+        "msg": {
+            "EN": "There was some error in sending verification code."
+        }
+    },
+    "20028": {
+        "msg": {
+            "EN": "There was some error in fetching account data."
+        }
+    },
+    "20029": {
+        "msg": {
+            "EN": "No account found with this phone number."
+        }
+    },
+    "20030": {
+        "msg": {
+            "EN": "There was some error in password reset code."
+        }
+    },
+    "20031": {
+        "msg": {
+            "EN": "Code is expired."
+        }
+    },
+    "20032": {
+        "msg": {
+            "EN": "There was some error in updating password."
+        }
+    },
+    "20033": {
+        "msg": {
+            "EN": "Please provide current password."
+        }
+    },
+    "20034": {
+        "msg": {
+            "EN": "Please provide new password."
+        }
+    },
+    "20035": {
+        "msg": {
+            "EN": "Current password doesn't match."
+        }
+    },
+    "20036": {
+        "msg": {
+            "EN": "There was some error in updating profile."
+        }
+    },
+    "20037": {
+        "msg": {
+            "EN": "There was some error in uploading image."
+        }
+    },
+    "20038": {
+        "msg": {
+            "EN": "There was some error in signup."
+        }
+    },
+    "20039": {
+        "msg": {
+            "EN": "Please provide valid image type."
+        }
+    },
+    "20040": {
+        "msg": {
+            "EN": "Email isn't registered as a user. Please sign up first."
+        }
+    },
+    "20041": {
+        "msg": {
+            "EN": "Email isn't registered as a service provider. Please sign up first."
+        }
+    },
+    "20042": {
+        "msg": {
+            "EN": "This email doesn't registered as a admin."
+        }
+    },
+    "20043": {
+        "msg": {
+            "EN": "Email isn't registered as a vendor. Please sign up first."
+        }
+    },
+    "20044": {
+        "msg": {
+            "EN": "There was some error in fetching app details."
+        }
+    },
+    "20045": {
+        "msg": {
+            "EN": "Please provide valid device type and role."
+        }
+    },
+    "20046": {
+        "msg": {
+            "EN": "Please provide valid device type."
+        }
+    },
+    "20047": {
+        "msg": {
+            "EN": "Please provide valid role."
+        }
+    },
+    "20048": {
+        "msg": {
+            "EN": "Please provide app version."
+        }
+    },
+    "20049": {
+        "msg": {
+            "EN": "Please provide postal code."
+        }
+    },
+    "20050": {
+        "msg": {
+            "EN": "Already vendor exist with this email."
+        }
+    },
+    "20051": {
+        "msg": {
+            "EN": "Error occured while sending email."
+        }
+    },
+    "20052": {
+        "msg": {
+            "EN": "Phone number must be in +44 format."
+        }
+    },
+    "20053": {
+        "msg": {
+            "EN": "Please provide dob."
+        }
+    },
+    "20054": {
+        "msg": {
+            "EN": "All fields are required."
+        }
+    },
+    "20055": {
+        "msg": {
+            "EN": "Provide Valid CSV File."
+        }
+    },
+    "20056": {
+        "msg": {
+            "EN": "Provide Valid Video File."
+        }
+    },
+    "10000": {
+        "msg": {
+            "EN": "Error while fetching Vendor signUp data."
+        }
+    },
+    "10001": {
+        "msg": {
+            "EN": "Please enter business name."
+        }
+    },
+    "10002": {
+        "msg": {
+            "EN": "Please select business type."
+        }
+    },
+    "10003": {
+        "msg": {
+            "EN": "Please select city."
+        }
+    },
+    "10004": {
+        "msg": {
+            "EN": "Please enter phone number."
+        }
+    },
+    "10005": {
+        "msg": {
+            "EN": "Please enter email."
+        }
+    },
+    "10006": {
+        "msg": {
+            "EN": "Please enter password."
+        }
+    },
+    "10007": {
+        "msg": {
+            "EN": "Vendor with this email or phone number already exists."
+        }
+    },
+    "10008": {
+        "msg": {
+            "EN": "Error while creating Vendor account."
+        }
+    },
+    "10009": {
+        "msg": {
+            "EN": "Please enter email."
+        }
+    },
+    "10010": {
+        "msg": {
+            "EN": "Account with this email does not exists."
+        }
+    },
+    "10011": {
+        "msg": {
+            "EN": "Please upload Vendor image."
+        }
+    },
+    "10012": {
+        "msg": {
+            "EN": "Invalid token provided."
+        }
+    },
+    "10013": {
+        "msg": {
+            "EN": "This url has been expired."
+        }
+    },
+    "10014": {
+        "msg": {
+            "EN": "Error while resetting Vendor password."
+        }
+    },
+    "10015": {
+        "msg": {
+            "EN": "Error while fetching Vendor account details."
+        }
+    },
+    "10016": {
+        "msg": {
+            "EN": "Error while saving password reset token."
+        }
+    },
+    "10017": {
+        "msg": {
+            "EN": "Error while sending forgot password email."
+        }
+    },
+    "10018": {
+        "msg": {
+            "EN": "Error while forgot password."
+        }
+    },
+    "10019": {
+        "msg": {
+            "EN": "Please provide token."
+        }
+    },
+    "10020": {
+        "msg": {
+            "EN": "Please provide password."
+        }
+    },
+    "10021": {
+        "msg": {
+            "EN": "Error while updating Vendor profile."
+        }
+    },
+    "10022": {
+        "msg": {
+            "EN": "Hours cannot be less than 0 and greater than 23."
+        }
+    },
+    "10023": {
+        "msg": {
+            "EN": "Minutes cannot be less than 0 and greater than 59."
+        }
+    },
+    "10024": {
+        "msg": {
+            "EN": "Error while fetching Vendor profile."
+        }
+    },
+    "10025": {
+        "msg": {
+            "EN": "Please enter current password."
+        }
+    },
+    "10026": {
+        "msg": {
+            "EN": "Please enter new password."
+        }
+    },
+    "10027": {
+        "msg": {
+            "EN": "Current password is invalid."
+        }
+    },
+    "10028": {
+        "msg": {
+            "EN": "Current and new password shall not be same."
+        }
+    },
+    "10029": {
+        "msg": {
+            "EN": "Error while changing Vendor password."
+        }
+    },
+    "10030": {
+        "msg": {
+            "EN": "Invalid Vendor type id provided."
+        }
+    },
+    "10031": {
+        "msg": {
+            "EN": "Invalid city id provided."
+        }
+    },
+    "10032": {
+        "msg": {
+            "EN": "Error while fetching Vendor monthly statement."
+        }
+    },
+    "10033": {
+        "msg": {
+            "EN": "Please add the address that belongs to your city."
+        }
+    },
+    "10034": {
+        "msg": {
+            "EN": "Please provide valid days array."
+        }
+    },
+    "10035": {
+        "msg": {
+            "EN": "Please provide valid day timings."
+        }
+    },
+    "10036": {
+        "msg": {
+            "EN": "Please provide valid opening timestamp."
+        }
+    },
+    "10037": {
+        "msg": {
+            "EN": "Please provide valid closing timestamp."
+        }
+    },
+    "10038": {
+        "msg": {
+            "EN": "Error occurred while fetching Vendor timings."
+        }
+    },
+    "10039": {
+        "msg": {
+            "EN": "Error occurred while updating Vendor timings."
+        }
+    },
+    "10040": {
+        "msg": {
+            "EN": "Already rider account exist with this email or phonenumber."
+        }
+    },
+    "10041": {
+        "msg": {
+            "EN": "Error occured while creating contact in mailchimp.please provide valid email."
+        }
+    },
+    "10042": {
+        "msg": {
+            "EN": "Some thing went wrong while fetching connected account."
+        }
+    },
+    "10043": {
+        "msg": {
+            "EN": "Please provide a valid phonenumber."
+        }
+    },
+    "40000": {
+        "msg": {
+            "EN": "Error while fetching vehicle types."
+        }
+    },
+    "40001": {
+        "msg": {
+            "EN": "Please select vehicle type."
+        }
+    },
+    "40002": {
+        "msg": {
+            "EN": "Please enter vehicle plate number."
+        }
+    },
+    "40003": {
+        "msg": {
+            "EN": "Invalid vehicle type id provided."
+        }
+    },
+    "40004": {
+        "msg": {
+            "EN": "Error while updating vehicle info."
+        }
+    },
+    "40005": {
+        "msg": {
+            "EN": "Error while fetching identity document types."
+        }
+    },
+    "40006": {
+        "msg": {
+            "EN": "Please select identity document type."
+        }
+    },
+    "40007": {
+        "msg": {
+            "EN": "Please upload identity document front image."
+        }
+    },
+    "40008": {
+        "msg": {
+            "EN": "Please upload driving license front image."
+        }
+    },
+    "40009": {
+        "msg": {
+            "EN": "Invalid identity document type id provided."
+        }
+    },
+    "40010": {
+        "msg": {
+            "EN": "Error while updating verification documents."
+        }
+    },
+    "40011": {
+        "msg": {
+            "EN": "Please provide isOnline value."
+        }
+    },
+    "40012": {
+        "msg": {
+            "EN": "Please provide isOnline boolean value."
+        }
+    },
+    "40013": {
+        "msg": {
+            "EN": "Error while updating online/offline status."
+        }
+    },
+    "40014": {
+        "msg": {
+            "EN": "This vehicle plate number is already registered by another service provider."
+        }
+    },
+    "40015": {
+        "msg": {
+            "EN": "You have already registered this vehicle plate number."
+        }
+    },
+    "40016": {
+        "msg": {
+            "EN": "Error while fetching verification documents."
+        }
+    },
+    "40017": {
+        "msg": {
+            "EN": "Error while fetching driver earnings."
+        }
+    },
+    "40018": {
+        "msg": {
+            "EN": "Error while fetching transaction details."
+        }
+    },
+    "40019": {
+        "msg": {
+            "EN": "No order found with this order id."
+        }
+    },
+    "40020": {
+        "msg": {
+            "EN": "Please provide lat value."
+        }
+    },
+    "40021": {
+        "msg": {
+            "EN": "Lat value must be a number."
+        }
+    },
+    "40022": {
+        "msg": {
+            "EN": "Please provide long value."
+        }
+    },
+    "40023": {
+        "msg": {
+            "EN": "Long must be a number."
+        }
+    },
+    "40024": {
+        "msg": {
+            "EN": "Error while updating sp location."
+        }
+    },
+    "40025": {
+        "msg": {
+            "EN": "Error while fetching Bank Info."
+        }
+    },
+    "40026": {
+        "msg": {
+            "EN": "Error while fetching Bank List."
+        }
+    },
+    "40027": {
+        "msg": {
+            "EN": "Driver id is required."
+        }
+    },
+    "40028": {
+        "msg": {
+            "EN": "Error while updating bank info."
+        }
+    },
+    "40029": {
+        "msg": {
+            "EN": "Bank id is required."
+        }
+    },
+    "40030": {
+        "msg": {
+            "EN": "Account Number is required."
+        }
+    },
+    "40031": {
+        "msg": {
+            "EN": "Account Title is required."
+        }
+    },
+    "30000": {
+        "msg": {
+            "EN": "Please provide latitude."
+        }
+    },
+    "30001": {
+        "msg": {
+            "EN": "Please provide longitude."
+        }
+    },
+    "30002": {
+        "msg": {
+            "EN": "Please provide address description."
+        }
+    },
+    "30003": {
+        "msg": {
+            "EN": "Please provide postal code."
+        }
+    },
+    "30004": {
+        "msg": {
+            "EN": "Maximum number of addresses are already added."
+        }
+    },
+    "30005": {
+        "msg": {
+            "EN": "There was some error in adding address."
+        }
+    },
+    "30006": {
+        "msg": {
+            "EN": "This address already exists."
+        }
+    },
+    "30007": {
+        "msg": {
+            "EN": "Please provide valid addressId."
+        }
+    },
+    "30008": {
+        "msg": {
+            "EN": "There was some error in editing address."
+        }
+    },
+    "30009": {
+        "msg": {
+            "EN": "There was some error in deleting address."
+        }
+    },
+    "30010": {
+        "msg": {
+            "EN": "Please provide valid facebook access token."
+        }
+    },
+    "30011": {
+        "msg": {
+            "EN": "There was some error in facebook login."
+        }
+    },
+    "30012": {
+        "msg": {
+            "EN": "Currently this feature is only available for user."
+        }
+    },
+    "30013": {
+        "msg": {
+            "EN": "You are not allowed to update email/password."
+        }
+    },
+    "30014": {
+        "msg": {
+            "EN": "This address does not exists."
+        }
+    },
+    "30015": {
+        "msg": {
+            "EN": "This facebookId does not exists."
+        }
+    },
+    "30016": {
+        "msg": {
+            "EN": "There was some error in updating email/password."
+        }
+    },
+    "30017": {
+        "msg": {
+            "EN": "There was some error in fetching cities list."
+        }
+    },
+    "30018": {
+        "msg": {
+            "EN": "There was some error in fetching Vendor types list."
+        }
+    },
+    "30019": {
+        "msg": {
+            "EN": "We currently donot operate in your city."
+        }
+    },
+    "30020": {
+        "msg": {
+            "EN": "Please provide valid Vendor type."
+        }
+    },
+    "30021": {
+        "msg": {
+            "EN": "There was some error in fetching Vendors list."
+        }
+    },
+    "30022": {
+        "msg": {
+            "EN": "Please provide valid VendorId."
+        }
+    },
+    "30023": {
+        "msg": {
+            "EN": "There was some error in fetching Vendor details."
+        }
+    },
+    "30024": {
+        "msg": {
+            "EN": "There was some error in fetching products list."
+        }
+    },
+    "30025": {
+        "msg": {
+            "EN": "Please provide valid categoryId."
+        }
+    },
+    "30026": {
+        "msg": {
+            "EN": "Please provide valid productId(s)."
+        }
+    },
+    "30027": {
+        "msg": {
+            "EN": "There was some error in fetching product details."
+        }
+    },
+    "30028": {
+        "msg": {
+            "EN": "No such promotion found."
+        }
+    },
+    "30029": {
+        "msg": {
+            "EN": "There was some error in fetching promition products."
+        }
+    },
+    "30030": {
+        "msg": {
+            "EN": "Password must be at least 8 characters long"
+        }
+    },
+    "30031": {
+        "msg": {
+            "EN": "New password and confirm password do not match."
+        }
+    },
+    "30032": {
+        "msg": {
+            "EN": "New password is required."
+        }
+    },
+    "30033": {
+        "msg": {
+            "EN": "Current password is required."
+        }
+    },
+    "30034": {
+        "msg": {
+            "EN": "Confirm New password is required."
+        }
+    },
+    "30035": {
+        "msg": {
+            "EN": "Error while finding city."
+        }
+    },
+    "30036": {
+        "msg": {
+            "EN": "Sorry we are not operating in this area."
+        }
+    },
+    "30037": {
+        "msg": {
+            "EN": "Please provide date of birth."
+        }
+    },
+    "30038": {
+        "msg": {
+            "EN": "Error while updating date of birth."
+        }
+    },
+    "30039": {
+        "msg": {
+            "EN": "Sorry, Your age is less than our defined restricted age."
+        }
+    },
+    "30040": {
+        "msg": {
+            "EN": "Error while updated date of birth document."
+        }
+    },
+    "30041": {
+        "msg": {
+            "EN": "Error occurred while fetching promocodes listing."
+        }
+    },
+    "30042": {
+        "msg": {
+            "EN": "Error occurred while validating promocode."
+        }
+    },
+    "30043": {
+        "msg": {
+            "EN": "Promocode does't exist."
+        }
+    },
+    "30044": {
+        "msg": {
+            "EN": "Promocode is required."
+        }
+    },
+    "30045": {
+        "msg": {
+            "EN": "You can't use Promo code before its start date."
+        }
+    },
+    "30046": {
+        "msg": {
+            "EN": "Promo code is expired."
+        }
+    },
+    "30047": {
+        "msg": {
+            "EN": "You are not authorized to avail this Promo code."
+        }
+    },
+    "30048": {
+        "msg": {
+            "EN": "Promo code is already used."
+        }
+    },
+    "30049": {
+        "msg": {
+            "EN": "This promoCode valid only for new users."
+        }
+    },
+    "30050": {
+        "msg": {
+            "EN": "You are not authoroized to use inactive promo code."
+        }
+    },
+    "30051": {
+        "msg": {
+            "EN": "Error occurred while adding promo code."
+        }
+    },
+    "30052": {
+        "msg": {
+            "EN": "Please provide country."
+        }
+    },
+    "30053": {
+        "msg": {
+            "EN": "Please provide address ID."
+        }
+    },
+    "30054": {
+        "msg": {
+            "EN": "Error occured in address default."
+        }
+    },
+    "30055": {
+        "msg": {
+            "EN": "Apple Id is required."
+        }
+    },
+    "30056": {
+        "msg": {
+            "EN": "Error occured while fetching merchants."
+        }
+    },
+    "11200": {
+        "msg": {
+            "EN": "Error occurred while fetching advertisements."
+        }
+    },
+    "11201": {
+        "msg": {
+            "EN": "Error occurred while creating advertisement."
+        }
+    },
+    "11302": {
+        "msg": {
+            "EN": "Type is required."
+        }
+    },
+    "11203": {
+        "msg": {
+            "EN": "Valid type is required."
+        }
+    },
+    "11204": {
+        "msg": {
+            "EN": "Name is required."
+        }
+    },
+    "11205": {
+        "msg": {
+            "EN": "Redirect URL is required."
+        }
+    },
+    "11206": {
+        "msg": {
+            "EN": "Start Date is required."
+        }
+    },
+    "11207": {
+        "msg": {
+            "EN": "Valid Start Date is required."
+        }
+    },
+    "11208": {
+        "msg": {
+            "EN": "End Date is required."
+        }
+    },
+    "11209": {
+        "msg": {
+            "EN": "Valid End Date is required."
+        }
+    },
+    "11210": {
+        "msg": {
+            "EN": "Image is required."
+        }
+    },
+    "11211": {
+        "msg": {
+            "EN": "Duration is required."
+        }
+    },
+    "11212": {
+        "msg": {
+            "EN": "Valid Duration is required."
+        }
+    },
+    "11213": {
+        "msg": {
+            "EN": "City Ids is required."
+        }
+    },
+    "11214": {
+        "msg": {
+            "EN": "Valid city id is required."
+        }
+    },
+    "11215": {
+        "msg": {
+            "EN": "Screen type is required."
+        }
+    },
+    "11216": {
+        "msg": {
+            "EN": "Valid screen type is required."
+        }
+    },
+    "11217": {
+        "msg": {
+            "EN": "Full screen add options is required"
+        }
+    },
+    "11218": {
+        "msg": {
+            "EN": "Valid Full screen add options is required."
+        }
+    },
+    "11219": {
+        "msg": {
+            "EN": "Error occurred while validating city ids."
+        }
+    },
+    "11220": {
+        "msg": {
+            "EN": "Advertisement Id isrequired."
+        }
+    },
+    "11221": {
+        "msg": {
+            "EN": "Error occurred while updating advertisment."
+        }
+    },
+    "11222": {
+        "msg": {
+            "EN": "Error occurred while deleting advertisment."
+        }
+    },
+    "11223": {
+        "msg": {
+            "EN": "Error occurred while fetching advertisment detail."
+        }
+    },
+    "11224": {
+        "msg": {
+            "EN": "Advertisment doesn't exist."
+        }
+    },
+    "60001": {
+        "msg": {
+            "EN": "Error while fetching total users."
+        }
+    },
+    "60002": {
+        "msg": {
+            "EN": "Error while fetching total drivers."
+        }
+    },
+    "60003": {
+        "msg": {
+            "EN": "Error while fetching total Vendors."
+        }
+    },
+    "60004": {
+        "msg": {
+            "EN": "Error while fetching completed orders."
+        }
+    },
+    "60005": {
+        "msg": {
+            "EN": "Error while fetching total orders."
+        }
+    },
+    "60006": {
+        "msg": {
+            "EN": "Error while fetching total amount."
+        }
+    },
+    "60007": {
+        "msg": {
+            "EN": "Error while fetching App earnings."
+        }
+    },
+    "60008": {
+        "msg": {
+            "EN": "Error while fetching driver earnings."
+        }
+    },
+    "60009": {
+        "msg": {
+            "EN": "Error while fetching Vendor earnings."
+        }
+    },
+    "80001": {
+        "msg": {
+            "EN": "Error while updating bank."
+        }
+    },
+    "80002": {
+        "msg": {
+            "EN": "Error while fetching banks."
+        }
+    },
+    "80003": {
+        "msg": {
+            "EN": "Error while creating bank."
+        }
+    },
+    "80004": {
+        "msg": {
+            "EN": "Error while deleting bank."
+        }
+    },
+    "80005": {
+        "msg": {
+            "EN": "Bank Id is required."
+        }
+    },
+    "80006": {
+        "msg": {
+            "EN": "Bank name is required."
+        }
+    },
+    "80007": {
+        "msg": {
+            "EN": "Bank country is required."
+        }
+    },
+    "80008": {
+        "msg": {
+            "EN": "Bank already exist."
+        }
+    },
+    "4000": {
+        "msg": {
+            "EN": "Please provide city name."
+        }
+    },
+    "4001": {
+        "msg": {
+            "EN": "City with same name already exists."
+        }
+    },
+    "4002": {
+        "msg": {
+            "EN": "Error while adding city."
+        }
+    },
+    "4003": {
+        "msg": {
+            "EN": "Please provide cityId."
+        }
+    },
+    "4004": {
+        "msg": {
+            "EN": "Error while updating city."
+        }
+    },
+    "4005": {
+        "msg": {
+            "EN": "Error while fetching cities list."
+        }
+    },
+    "4006": {
+        "msg": {
+            "EN": "Please provide country name."
+        }
+    },
+    "4007": {
+        "msg": {
+            "EN": "Error while requesting osm api."
+        }
+    },
+    "4008": {
+        "msg": {
+            "EN": "Please provide zero point coordinates."
+        }
+    },
+    "4009": {
+        "msg": {
+            "EN": "Please provide area coordinates."
+        }
+    },
+    "4010": {
+        "msg": {
+            "EN": "Error while fetching coordinates."
+        }
+    },
+    "4011": {
+        "msg": {
+            "EN": "Error while fetching city."
+        }
+    },
+    "4012": {
+        "msg": {
+            "EN": "Please provide polygon coordinates."
+        }
+    },
+    "4013": {
+        "msg": {
+            "EN": "Please provide either polygon or multipolygon coordinates."
+        }
+    },
+    "70001": {
+        "msg": {
+            "EN": "Error while updating general settings."
+        }
+    },
+    "70002": {
+        "msg": {
+            "EN": "Error while fetching general settings."
+        }
+    },
+    "70003": {
+        "msg": {
+            "EN": "Error while fetching identity docs."
+        }
+    },
+    "70004": {
+        "msg": {
+            "EN": "Error while updating identity docs."
+        }
+    },
+    "70005": {
+        "msg": {
+            "EN": "Settings Id is required."
+        }
+    },
+    "70006": {
+        "msg": {
+            "EN": "Delivery Charges per km is required."
+        }
+    },
+    "70007": {
+        "msg": {
+            "EN": "Helpline is required."
+        }
+    },
+    "70008": {
+        "msg": {
+            "EN": "Near by radius in km is required."
+        }
+    },
+    "70009": {
+        "msg": {
+            "EN": "Allow Order Radius in Km is required."
+        }
+    },
+    "70010": {
+        "msg": {
+            "EN": "Allow Order Time out in Seconds is required."
+        }
+    },
+    "70011": {
+        "msg": {
+            "EN": "Document id is required."
+        }
+    },
+    "70012": {
+        "msg": {
+            "EN": "Document name is required."
+        }
+    },
+    "70013": {
+        "msg": {
+            "EN": "Allow Order Time out in Minutes is required."
+        }
+    },
+    "70014": {
+        "msg": {
+            "EN": "First document name is required."
+        }
+    },
+    "70015": {
+        "msg": {
+            "EN": "Error while fetching reasons."
+        }
+    },
+    "70016": {
+        "msg": {
+            "EN": "Reason field is required."
+        }
+    },
+    "70017": {
+        "msg": {
+            "EN": "Order type is required."
+        }
+    },
+    "70018": {
+        "msg": {
+            "EN": "User Type is required."
+        }
+    },
+    "70019": {
+        "msg": {
+            "EN": "Reason id is required."
+        }
+    },
+    "70020": {
+        "msg": {
+            "EN": "Only four reasons can be added."
+        }
+    },
+    "70021": {
+        "msg": {
+            "EN": "Error while creating reason."
+        }
+    },
+    "70022": {
+        "msg": {
+            "EN": "Error while deleting reason."
+        }
+    },
+    "70023": {
+        "msg": {
+            "EN": "Error while updating reason."
+        }
+    },
+    "70024": {
+        "msg": {
+            "EN": "Setting Id not found."
+        }
+    },
+    "70025": {
+        "msg": {
+            "EN": "Error while creating type."
+        }
+    },
+    "70026": {
+        "msg": {
+            "EN": "Maximum documents type limit reached."
+        }
+    },
+    "70027": {
+        "msg": {
+            "EN": "Time out in Seconds should be at least 15."
+        }
+    },
+    "70028": {
+        "msg": {
+            "EN": "Time out in Minutes should be at least 5."
+        }
+    },
+    "70029": {
+        "msg": {
+            "EN": "Error while fetching packages."
+        }
+    },
+    "70030": {
+        "msg": {
+            "EN": "Package id is required."
+        }
+    },
+    "70031": {
+        "msg": {
+            "EN": "Package charges required."
+        }
+    },
+    "70032": {
+        "msg": {
+            "EN": "Error while updating charges."
+        }
+    },
+    "70033": {
+        "msg": {
+            "EN": "Error while fetching versions."
+        }
+    },
+    "70034": {
+        "msg": {
+            "EN": "Error while updating versions."
+        }
+    },
+    "70035": {
+        "msg": {
+            "EN": "Version id is required."
+        }
+    },
+    "70036": {
+        "msg": {
+            "EN": "Version link is required."
+        }
+    },
+    "70037": {
+        "msg": {
+            "EN": "Version is required."
+        }
+    },
+    "70038": {
+        "msg": {
+            "EN": "Error occurred while finding delivery charges."
+        }
+    },
+    "70039": {
+        "msg": {
+            "EN": "Error occurred while updating delivery charges."
+        }
+    },
+    "70040": {
+        "msg": {
+            "EN": "Error occurred while adding delivery charges."
+        }
+    },
+    "70041": {
+        "msg": {
+            "EN": "Delivery Charge Id is required."
+        }
+    },
+    "70042": {
+        "msg": {
+            "EN": "Start Range is required."
+        }
+    },
+    "70043": {
+        "msg": {
+            "EN": "End Range is required."
+        }
+    },
+    "70044": {
+        "msg": {
+            "EN": "Charges is required."
+        }
+    },
+    "70045": {
+        "msg": {
+            "EN": "Charge Type is required."
+        }
+    },
+    "70046": {
+        "msg": {
+            "EN": "Please provide user type."
+        }
+    },
+    "70047": {
+        "msg": {
+            "EN": "Please provide notification text."
+        }
+    },
+    "70048": {
+        "msg": {
+            "EN": "Error occured while sending admin notifications."
+        }
+    },
+    "2000": {
+        "msg": {
+            "EN": "Please enter email address."
+        }
+    },
+    "2001": {
+        "msg": {
+            "EN": "Please provide password."
+        }
+    },
+    "2002": {
+        "msg": {
+            "EN": "No account found with this email."
+        }
+    },
+    "2003": {
+        "msg": {
+            "EN": "Error while logging account."
+        }
+    },
+    "2004": {
+        "msg": {
+            "EN": "Error while creating Vendor push notification end point."
+        }
+    },
+    "2005": {
+        "msg": {
+            "EN": "Error while updating Vendor push notification end point."
+        }
+    },
+    "2006": {
+        "msg": {
+            "EN": "Error in logout."
+        }
+    },
+    "2007": {
+        "msg": {
+            "EN": "Error while removing same snsToken sessions."
+        }
+    },
+    "3300": {
+        "msg": {
+            "EN": "Please provide SP status value."
+        }
+    },
+    "3301": {
+        "msg": {
+            "EN": "Please provide valid status value."
+        }
+    },
+    "3302": {
+        "msg": {
+            "EN": "Please provide categoryId id."
+        }
+    },
+    "3303": {
+        "msg": {
+            "EN": "Please provide Image URL."
+        }
+    },
+    "3304": {
+        "msg": {
+            "EN": "Image is already uploaded on stripe."
+        }
+    },
+    "3305": {
+        "msg": {
+            "EN": "Error while fetching Service Providers."
+        }
+    },
+    "3306": {
+        "msg": {
+            "EN": "Please enter valid Vendor name."
+        }
+    },
+    "3307": {
+        "msg": {
+            "EN": "Please provide start date."
+        }
+    },
+    "3308": {
+        "msg": {
+            "EN": "Please provide end date."
+        }
+    },
+    "3309": {
+        "msg": {
+            "EN": "Start date must be less than end date."
+        }
+    },
+    "3310": {
+        "msg": {
+            "EN": "Status not updated."
+        }
+    },
+    "3311": {
+        "msg": {
+            "EN": "Error while send push notifications."
+        }
+    },
+    "3312": {
+        "msg": {
+            "EN": "Error while updating SP status."
+        }
+    },
+    "3313": {
+        "msg": {
+            "EN": "Please provide sp id."
+        }
+    },
+    "3314": {
+        "msg": {
+            "EN": "Error while fetching sp."
+        }
+    },
+    "3315": {
+        "msg": {
+            "EN": "Error while fetching sp details."
+        }
+    },
+    "3316": {
+        "msg": {
+            "EN": "Error while updating sp category."
+        }
+    },
+    "3317": {
+        "msg": {
+            "EN": "Already verified by stripe, cannot change the identity."
+        }
+    },
+    "3318": {
+        "msg": {
+            "EN": "Erro while uploading docs on stripe."
+        }
+    },
+    "3319": {
+        "msg": {
+            "EN": "Error while assigning job."
+        }
+    },
+    "3000": {
+        "msg": {
+            "EN": "Please provide image."
+        }
+    },
+    "3001": {
+        "msg": {
+            "EN": "Error while uploading image."
+        }
+    },
+    "3002": {
+        "msg": {
+            "EN": "Please enter Vendor-type name."
+        }
+    },
+    "3003": {
+        "msg": {
+            "EN": "Please provide Vendor-type image."
+        }
+    },
+    "3004": {
+        "msg": {
+            "EN": "Vendor-type with same name already exists."
+        }
+    },
+    "3005": {
+        "msg": {
+            "EN": "Error while adding Vendor-type."
+        }
+    },
+    "3006": {
+        "msg": {
+            "EN": "Error while updating Vendor-type."
+        }
+    },
+    "3007": {
+        "msg": {
+            "EN": "Error while fetching Vendor-type list."
+        }
+    },
+    "3008": {
+        "msg": {
+            "EN": "Please provide VendorTypeId."
+        }
+    },
+    "11111": {
+        "msg": {
+            "EN": "Please provide week number value."
+        }
+    },
+    "11112": {
+        "msg": {
+            "EN": "Please provide Vendor id."
+        }
+    },
+    "11113": {
+        "msg": {
+            "EN": "Please provide week number."
+        }
+    },
+    "11114": {
+        "msg": {
+            "EN": "Please provide year."
+        }
+    },
+    "11115": {
+        "msg": {
+            "EN": "Please provide transaction date."
+        }
+    },
+    "11116": {
+        "msg": {
+            "EN": "Weeks not found."
+        }
+    },
+    "11117": {
+        "msg": {
+            "EN": "Payout type is required."
+        }
+    },
+    "11118": {
+        "msg": {
+            "EN": "Error while fetching payouts."
+        }
+    },
+    "11119": {
+        "msg": {
+            "EN": "order id is required."
+        }
+    },
+    "11120": {
+        "msg": {
+            "EN": "No payout found."
+        }
+    },
+    "11121": {
+        "msg": {
+            "EN": "Week is required."
+        }
+    },
+    "11122": {
+        "msg": {
+            "EN": "User type is required."
+        }
+    },
+    "11123": {
+        "msg": {
+            "EN": "Bank id is required."
+        }
+    },
+    "11124": {
+        "msg": {
+            "EN": "Error while updating payouts."
+        }
+    },
+    "8000": {
+        "msg": {
+            "EN": "Error occurred while fetching promo codes."
+        }
+    },
+    "8001": {
+        "msg": {
+            "EN": "Please provide promo code."
+        }
+    },
+    "8002": {
+        "msg": {
+            "EN": "Please provide promo name."
+        }
+    },
+    "8003": {
+        "msg": {
+            "EN": "Please provide promo start date."
+        }
+    },
+    "8004": {
+        "msg": {
+            "EN": "Invalid promo start date."
+        }
+    },
+    "8005": {
+        "msg": {
+            "EN": "Please provide promo end date."
+        }
+    },
+    "8006": {
+        "msg": {
+            "EN": "Invalid promo end date."
+        }
+    },
+    "8007": {
+        "msg": {
+            "EN": "Please provide promo discount."
+        }
+    },
+    "8008": {
+        "msg": {
+            "EN": "Invalid promo discount."
+        }
+    },
+    "8009": {
+        "msg": {
+            "EN": "Please provide promo type."
+        }
+    },
+    "8010": {
+        "msg": {
+            "EN": "Invalid promo type."
+        }
+    },
+    "8011": {
+        "msg": {
+            "EN": "Please provide applicant type."
+        }
+    },
+    "8012": {
+        "msg": {
+            "EN": "Invalid applicant type."
+        }
+    },
+    "8013": {
+        "msg": {
+            "EN": "Please provide maximum number of applications."
+        }
+    },
+    "8014": {
+        "msg": {
+            "EN": "Invalid maximum number of applications."
+        }
+    },
+    "8015": {
+        "msg": {
+            "EN": "Please provide promo text."
+        }
+    },
+    "8016": {
+        "msg": {
+            "EN": "Please provide percentage."
+        }
+    },
+    "8017": {
+        "msg": {
+            "EN": "Invalid percentage."
+        }
+    },
+    "8018": {
+        "msg": {
+            "EN": "Promo start and end date should be in future."
+        }
+    },
+    "8019": {
+        "msg": {
+            "EN": "Error occurred while adding promo code."
+        }
+    },
+    "8020": {
+        "msg": {
+            "EN": "Please provide spent amount of last order."
+        }
+    },
+    "8021": {
+        "msg": {
+            "EN": "Invalid spent amount of last order."
+        }
+    },
+    "8022": {
+        "msg": {
+            "EN": "Promo end time should be at least 6 hours in future of start time."
+        }
+    },
+    "8023": {
+        "msg": {
+            "EN": "Promo code already exists."
+        }
+    },
+    "8024": {
+        "msg": {
+            "EN": "Please select promo code."
+        }
+    },
+    "8025": {
+        "msg": {
+            "EN": "Invalid promo code."
+        }
+    },
+    "8026": {
+        "msg": {
+            "EN": "Expired promo codes cannot be updated."
+        }
+    },
+    "8027": {
+        "msg": {
+            "EN": "Please provide promo code status."
+        }
+    },
+    "8028": {
+        "msg": {
+            "EN": "Invalid promo code status."
+        }
+    },
+    "8029": {
+        "msg": {
+            "EN": "Error in fetching promo details."
+        }
+    },
+    "8030": {
+        "msg": {
+            "EN": "Error in deleting promo code."
+        }
+    },
+    "8031": {
+        "msg": {
+            "EN": "Please specify user type for promo code."
+        }
+    },
+    "8032": {
+        "msg": {
+            "EN": "Invalid user type selected for promo code."
+        }
+    },
+    "8033": {
+        "msg": {
+            "EN": "Error occurred while updating promocode."
+        }
+    },
+    "8034": {
+        "msg": {
+            "EN": "Error occurred while uploading promocode image."
+        }
+    },
+    "8035": {
+        "msg": {
+            "EN": "Product Array should be in array."
+        }
+    },
+    "8036": {
+        "msg": {
+            "EN": "Product Array should not br empty."
+        }
+    },
+    "8037": {
+        "msg": {
+            "EN": "Error occured while adding products in catalouge."
+        }
+    },
+    "8038": {
+        "msg": {
+            "EN": "Error occured fetching product listing."
+        }
+    },
+    "8039": {
+        "msg": {
+            "EN": "Error occured while updating product status."
+        }
+    },
+    "8040": {
+        "msg": {
+            "EN": "Please provide product name."
+        }
+    },
+    "8041": {
+        "msg": {
+            "EN": "Please provide vendot type."
+        }
+    },
+    "8042": {
+        "msg": {
+            "EN": "Please provide image url."
+        }
+    },
+    "8043": {
+        "msg": {
+            "EN": "Please provide product id to update."
+
+        }
+    },
+    "8044": {
+        "msg": {
+            "EN": "Error occurred while creating Products CSV import path."
+        }
+    },
+    "8045": {
+        "msg": {
+            "EN": "Please provide product id."
+        }
+    },
+    "8046": {
+        "msg": {
+            "EN": "Error occurred while uploading Products CSV."
+        }
+    },
+    "8047": {
+        "msg": {
+            "EN": "Error occurred while fetching Products CSV listing."
+        }
+    },
+    "11000": {
+        "msg": {
+            "EN": "Please enter category name."
+        }
+    },
+    "11001": {
+        "msg": {
+            "EN": "Category with same name already exists."
+        }
+    },
+    "11002": {
+        "msg": {
+            "EN": "Error while creating category."
+        }
+    },
+    "11003": {
+        "msg": {
+            "EN": "Please provide category id."
+        }
+    },
+    "11004": {
+        "msg": {
+            "EN": "Error while updating category."
+        }
+    },
+    "11005": {
+        "msg": {
+            "EN": "Error while fetching categories list."
+        }
+    },
+    "11006": {
+        "msg": {
+            "EN": "Please enter product name."
+        }
+    },
+    "11007": {
+        "msg": {
+            "EN": "Please upload product image."
+        }
+    },
+    "11008": {
+        "msg": {
+            "EN": "Please select unit."
+        }
+    },
+    "11009": {
+        "msg": {
+            "EN": "Please enter unit quantity."
+        }
+    },
+    "11010": {
+        "msg": {
+            "EN": "Please select category."
+        }
+    },
+    "11011": {
+        "msg": {
+            "EN": "Please enter available stock."
+        }
+    },
+    "11012": {
+        "msg": {
+            "EN": "Please enter product price."
+        }
+    },
+    "11013": {
+        "msg": {
+            "EN": "Product with same name already exists."
+        }
+    },
+    "11014": {
+        "msg": {
+            "EN": "Error while saving product details."
+        }
+    },
+    "11015": {
+        "msg": {
+            "EN": "Invalid side options data format provided."
+        }
+    },
+    "11016": {
+        "msg": {
+            "EN": "Invalid options data format provided."
+        }
+    },
+    "11017": {
+        "msg": {
+            "EN": "Error while uploading product image."
+        }
+    },
+    "11018": {
+        "msg": {
+            "EN": "Please enter side option title."
+        }
+    },
+    "11019": {
+        "msg": {
+            "EN": "Please select side option select value."
+        }
+    },
+    "11020": {
+        "msg": {
+            "EN": "Please provide side options option values."
+        }
+    },
+    "11021": {
+        "msg": {
+            "EN": "Please provide product id."
+        }
+    },
+    "11022": {
+        "msg": {
+            "EN": "Error while fetching product details."
+        }
+    },
+    "11023": {
+        "msg": {
+            "EN": "No product found."
+        }
+    },
+    "11024": {
+        "msg": {
+            "EN": "Error while deleting product."
+        }
+    },
+    "11025": {
+        "msg": {
+            "EN": "Product not found, cannot delete product."
+        }
+    },
+    "11026": {
+        "msg": {
+            "EN": "Error while fetching product list."
+        }
+    },
+    "11027": {
+        "msg": {
+            "EN": "Please provide valid category id."
+        }
+    },
+    "11028": {
+        "msg": {
+            "EN": "Discounted price must be less than actual price."
+        }
+    },
+    "11029": {
+        "msg": {
+            "EN": "Product not found, please provide valid productId."
+        }
+    },
+    "11030": {
+        "msg": {
+            "EN": "Please enter promotion label."
+        }
+    },
+    "11031": {
+        "msg": {
+            "EN": "Please upload promotion image."
+        }
+    },
+    "11032": {
+        "msg": {
+            "EN": "Please enter discount percentage."
+        }
+    },
+    "11033": {
+        "msg": {
+            "EN": "Please select promotion start date."
+        }
+    },
+    "11034": {
+        "msg": {
+            "EN": "Please select promotion end date."
+        }
+    },
+    "11035": {
+        "msg": {
+            "EN": "Discount percentage must be a number."
+        }
+    },
+    "11036": {
+        "msg": {
+            "EN": "Start and End date must be in numbers."
+        }
+    },
+    "11037": {
+        "msg": {
+            "EN": "Error while creating promotion."
+        }
+    },
+    "11038": {
+        "msg": {
+            "EN": "Promotion with same label already exists."
+        }
+    },
+    "11039": {
+        "msg": {
+            "EN": "Promotion not found with given promotion id."
+        }
+    },
+    "11040": {
+        "msg": {
+            "EN": "Error while deleting promotion."
+        }
+    },
+    "11041": {
+        "msg": {
+            "EN": "Error while fetching promotion list."
+        }
+    },
+    "11042": {
+        "msg": {
+            "EN": "Promotion with provided id does not exist."
+        }
+    },
+    "11043": {
+        "msg": {
+            "EN": "Error while fetching categories and promotions data."
+        }
+    },
+    "11044": {
+        "msg": {
+            "EN": "This promotion has expired."
+        }
+    },
+    "11045": {
+        "msg": {
+            "EN": "Banks not found."
+        }
+    },
+    "11046": {
+        "msg": {
+            "EN": "Bank Id is required."
+        }
+    },
+    "11047": {
+        "msg": {
+            "EN": "Account number is required."
+        }
+    },
+    "11048": {
+        "msg": {
+            "EN": "Account title is required."
+        }
+    },
+    "11049": {
+        "msg": {
+            "EN": "Vendor Id is required."
+        }
+    },
+    "11050": {
+        "msg": {
+            "EN": "Error while updating promotion status."
+        }
+    },
+    "11051": {
+        "msg": {
+            "EN": "Invalid promotion status provided."
+        }
+    },
+    "11052": {
+        "msg": {
+            "EN": "Error while fetching city and Vendor."
+        }
+    },
+    "4400": {
+        "msg": {
+            "EN": "Please provide driver status value."
+        }
+    },
+    "4401": {
+        "msg": {
+            "EN": "Please provide valid status value."
+        }
+    },
+    "4402": {
+        "msg": {
+            "EN": "Please provide categoryId id."
+        }
+    },
+    "4403": {
+        "msg": {
+            "EN": "Please provide Image URL."
+        }
+    },
+    "4405": {
+        "msg": {
+            "EN": "Error while fetching driver."
+        }
+    },
+    "4406": {
+        "msg": {
+            "EN": "Please enter valid driver name."
+        }
+    },
+    "4407": {
+        "msg": {
+            "EN": "Please provide start date."
+        }
+    },
+    "4408": {
+        "msg": {
+            "EN": "Please provide end date."
+        }
+    },
+    "4409": {
+        "msg": {
+            "EN": "Start date must be less than end date."
+        }
+    },
+    "4410": {
+        "msg": {
+            "EN": "Status not updated."
+        }
+    },
+    "4411": {
+        "msg": {
+            "EN": "Error while send push notifications."
+        }
+    },
+    "4412": {
+        "msg": {
+            "EN": "Error while updating driver status."
+        }
+    },
+    "4413": {
+        "msg": {
+            "EN": "Please provide sp id."
+        }
+    },
+    "4414": {
+        "msg": {
+            "EN": "Error while fetching sp."
+        }
+    },
+    "4415": {
+        "msg": {
+            "EN": "Error while fetching driver details."
+        }
+    },
+    "4416": {
+        "msg": {
+            "EN": "Only Requested to Admin orders are assigned by admin."
+        }
+    },
+    "4417": {
+        "msg": {
+            "EN": "No order found with this orderId."
+        }
+    },
+    "90001": {
+        "msg": {
+            "EN": "Please provide valid status value."
+        }
+    },
+    "90002": {
+        "msg": {
+            "EN": "Please provide user status value."
+        }
+    },
+    "90003": {
+        "msg": {
+            "EN": "Please provide user id."
+        }
+    },
+    "90004": {
+        "msg": {
+            "EN": "Error while updating Status."
+        }
+    },
+    "90005": {
+        "msg": {
+            "EN": "Error while fetching users."
+        }
+    },
+    "90006": {
+        "msg": {
+            "EN": "Error while fetching users details."
+        }
+    },
+    "90007": {
+        "msg": {
+            "EN": "Error while updating user."
+        }
+    },
+    "90008": {
+        "msg": {
+            "EN": "Error while updating password."
+        }
+    },
+    "5000": {
+        "msg": {
+            "EN": "Please provide vehicle type name."
+        }
+    },
+    "5001": {
+        "msg": {
+            "EN": "Vehicle type with same name already exists."
+        }
+    },
+    "5002": {
+        "msg": {
+            "EN": "Error while adding vehicle type."
+        }
+    },
+    "5003": {
+        "msg": {
+            "EN": "Please provide vehicleTypeId."
+        }
+    },
+    "5004": {
+        "msg": {
+            "EN": "Error while updating vehicle type."
+        }
+    },
+    "5005": {
+        "msg": {
+            "EN": "Error while fetching vehicle types list."
+        }
+    },
+    "11200": {
+        "msg": {
+            "EN": "Error occurred while fetching banner."
+        }
+    },
+    "11201": {
+        "msg": {
+            "EN": "Error occurred while creating banner."
+        }
+    },
+    "11302": {
+        "msg": {
+            "EN": "Type is required."
+        }
+    },
+    "11203": {
+        "msg": {
+            "EN": "Valid type is required."
+        }
+    },
+    "11204": {
+        "msg": {
+            "EN": "Name is required."
+        }
+    },
+    "11205": {
+        "msg": {
+            "EN": "Redirect URL is required."
+        }
+    },
+    "11206": {
+        "msg": {
+            "EN": "Start Date is required."
+        }
+    },
+    "11207": {
+        "msg": {
+            "EN": "Valid Start Date is required."
+        }
+    },
+    "11208": {
+        "msg": {
+            "EN": "End Date is required."
+        }
+    },
+    "11209": {
+        "msg": {
+            "EN": "Valid End Date is required."
+        }
+    },
+    "11210": {
+        "msg": {
+            "EN": "Image is required."
+        }
+    },
+    "11211": {
+        "msg": {
+            "EN": "Duration is required."
+        }
+    },
+    "11212": {
+        "msg": {
+            "EN": "Valid Duration is required."
+        }
+    },
+    "11213": {
+        "msg": {
+            "EN": "City Ids is required."
+        }
+    },
+    "11214": {
+        "msg": {
+            "EN": "Valid city id is required."
+        }
+    },
+    "11215": {
+        "msg": {
+            "EN": "Screen type is required."
+        }
+    },
+    "11216": {
+        "msg": {
+            "EN": "Valid screen type is required."
+        }
+    },
+    "11217": {
+        "msg": {
+            "EN": "Full screen add options is required"
+        }
+    },
+    "11218": {
+        "msg": {
+            "EN": "Valid Full screen add options is required."
+        }
+    },
+    "11219": {
+        "msg": {
+            "EN": "Error occurred while validating city ids."
+        }
+    },
+    "11220": {
+        "msg": {
+            "EN": "banner Id is required."
+        }
+    },
+    "11221": {
+        "msg": {
+            "EN": "Error occurred while updating banner."
+        }
+    },
+    "11222": {
+        "msg": {
+            "EN": "Error occurred while deleting banner."
+        }
+    },
+    "11223": {
+        "msg": {
+            "EN": "Error occurred while fetching banner detail."
+        }
+    },
+    "11224": {
+        "msg": {
+            "EN": "Banner doesn't exist."
+        }
+    },
+    "11225": {
+        "msg": {
+            "EN": "Error occurred while uploading banner video."
+        }
+    },
+    "11000": {
+        "msg": {
+            "EN": "Please enter category name."
+        }
+    },
+    "11001": {
+        "msg": {
+            "EN": "Category with same name already exists."
+        }
+    },
+    "11002": {
+        "msg": {
+            "EN": "Error while creating category."
+        }
+    },
+    "11003": {
+        "msg": {
+            "EN": "Please provide category id."
+        }
+    },
+    "11004": {
+        "msg": {
+            "EN": "Error while updating category."
+        }
+    },
+    "11005": {
+        "msg": {
+            "EN": "Error while fetching categories list."
+        }
+    },
+    "11006": {
+        "msg": {
+            "EN": "Please enter product name."
+        }
+    },
+    "11007": {
+        "msg": {
+            "EN": "Please upload product image."
+        }
+    },
+    "11008": {
+        "msg": {
+            "EN": "Please select unit."
+        }
+    },
+    "11009": {
+        "msg": {
+            "EN": "Please enter unit quantity."
+        }
+    },
+    "11010": {
+        "msg": {
+            "EN": "Please select category."
+        }
+    },
+    "11011": {
+        "msg": {
+            "EN": "Please enter available stock."
+        }
+    },
+    "11012": {
+        "msg": {
+            "EN": "Please enter product price."
+        }
+    },
+    "11013": {
+        "msg": {
+            "EN": "Product with same name already exists."
+        }
+    },
+    "11014": {
+        "msg": {
+            "EN": "Error while saving product details."
+        }
+    },
+    "11015": {
+        "msg": {
+            "EN": "Invalid side options data format provided."
+        }
+    },
+    "11016": {
+        "msg": {
+            "EN": "Invalid options data format provided."
+        }
+    },
+    "11017": {
+        "msg": {
+            "EN": "Error while uploading product image."
+        }
+    },
+    "11018": {
+        "msg": {
+            "EN": "Please enter side option title."
+        }
+    },
+    "11019": {
+        "msg": {
+            "EN": "Please select side option select value."
+        }
+    },
+    "11020": {
+        "msg": {
+            "EN": "Please provide side options option values."
+        }
+    },
+    "11021": {
+        "msg": {
+            "EN": "Please provide product id."
+        }
+    },
+    "11022": {
+        "msg": {
+            "EN": "Error while fetching product details."
+        }
+    },
+    "11023": {
+        "msg": {
+            "EN": "No product found."
+        }
+    },
+    "11024": {
+        "msg": {
+            "EN": "Error while deleting product."
+        }
+    },
+    "11025": {
+        "msg": {
+            "EN": "Product not found, cannot delete product."
+        }
+    },
+    "11026": {
+        "msg": {
+            "EN": "Error while fetching product list."
+        }
+    },
+    "11027": {
+        "msg": {
+            "EN": "Please provide valid category id."
+        }
+    },
+    "11028": {
+        "msg": {
+            "EN": "Discounted price must be less than actual price."
+        }
+    },
+    "11029": {
+        "msg": {
+            "EN": "Product not found, please provide valid productId."
+        }
+    },
+    "11030": {
+        "msg": {
+            "EN": "Please enter promotion label."
+        }
+    },
+    "11031": {
+        "msg": {
+            "EN": "Please upload promotion image."
+        }
+    },
+    "11032": {
+        "msg": {
+            "EN": "Please enter discount percentage."
+        }
+    },
+    "11033": {
+        "msg": {
+            "EN": "Please select promotion start date."
+        }
+    },
+    "11034": {
+        "msg": {
+            "EN": "Please select promotion end date."
+        }
+    },
+    "11035": {
+        "msg": {
+            "EN": "Discount percentage must be a number."
+        }
+    },
+    "11036": {
+        "msg": {
+            "EN": "Start and End date must be in numbers."
+        }
+    },
+    "11037": {
+        "msg": {
+            "EN": "Error while creating promotion."
+        }
+    },
+    "11038": {
+        "msg": {
+            "EN": "Promotion with same label already exists."
+        }
+    },
+    "11039": {
+        "msg": {
+            "EN": "Promotion not found with given promotion id."
+        }
+    },
+    "11040": {
+        "msg": {
+            "EN": "Error while deleting promotion."
+        }
+    },
+    "11041": {
+        "msg": {
+            "EN": "Error while fetching promotion list."
+        }
+    },
+    "11042": {
+        "msg": {
+            "EN": "Promotion with provided id does not exist."
+        }
+    },
+    "11043": {
+        "msg": {
+            "EN": "Error while fetching categories and promotions data."
+        }
+    },
+    "11044": {
+        "msg": {
+            "EN": "This promotion has expired."
+        }
+    },
+    "11045": {
+        "msg": {
+            "EN": "Banks not found."
+        }
+    },
+    "11046": {
+        "msg": {
+            "EN": "Bank Id is required."
+        }
+    },
+    "11047": {
+        "msg": {
+            "EN": "Account number is required."
+        }
+    },
+    "11048": {
+        "msg": {
+            "EN": "Account title is required."
+        }
+    },
+    "11049": {
+        "msg": {
+            "EN": "Vendor Id is required."
+        }
+    },
+    "11050": {
+        "msg": {
+            "EN": "Please provide category id."
+        }
+    },
+    "11051": {
+        "msg": {
+            "EN": "Please provide products to add."
+        }
+    },
+    "11052": {
+        "msg": {
+            "EN": "Category not found, please provide valid category id."
+        }
+    },
+    "11053": {
+        "msg": {
+            "EN": "Error while adding products."
+        }
+    },
+    "11054": {
+        "msg": {
+            "EN": "Invalid product data format provided."
+        }
+    },
+    "11055": {
+        "msg": {
+            "EN": "Duplicate products found in file."
+        }
+    },
+    "11056": {
+        "msg": {
+            "EN": "Product image is required."
+        }
+    },
+    "11057": {
+        "msg": {
+            "EN": "Product image array is required."
+        }
+    },
+    "11058": {
+        "msg": {
+            "EN": "Error in adding bank additional info."
+        }
+    },
+    "11059": {
+        "msg": {
+            "EN": "Please add bank account first."
+        }
+    },
+    "11060": {
+        "msg": {
+            "EN": "Please provide address line 1."
+        }
+    },
+    "11061": {
+        "msg": {
+            "EN": "Please provide address line 2."
+        }
+    },
+    "11062": {
+        "msg": {
+            "EN": "Please provide city."
+        }
+    },
+    "11063": {
+        "msg": {
+            "EN": "Please provide email."
+        }
+    },
+    "11064": {
+        "msg": {
+            "EN": "Please provide first name."
+        }
+    },
+    "11065": {
+        "msg": {
+            "EN": "Please provide job title."
+        }
+    },
+    "11066": {
+        "msg": {
+            "EN": "Please provide last name."
+        }
+    },
+    "11067": {
+        "msg": {
+            "EN": "Please provide postal code."
+        }
+    },
+    "11068": {
+        "msg": {
+            "EN": "Please provide back document."
+        }
+    },
+    "11069": {
+        "msg": {
+            "EN": "Please provide front document."
+        }
+    },
+    "11070": {
+        "msg": {
+            "EN": "Error occured while creating person."
+        }
+    },
+    "11071": {
+        "msg": {
+            "EN": "Error occured while updating connected account."
+        }
+    },
+    "11072": {
+        "msg": {
+            "EN": "Please enter valid UK postal code."
+        }
+    },
+    "11073": {
+        "msg": {
+            "EN": "Error occured in checking postal code."
+        }
+    },
+    "11074": {
+        "msg": {
+            "EN": "Error occured in bulk uploading."
+        }
+    },
+    "11075": {
+        "msg": {
+            "EN": "Please provide CRN number."
+        }
+    },
+    "11076": {
+        "msg": {
+            "EN": "Error in geocoding address."
+        }
+    },
+    "11077": {
+        "msg": {
+            "EN": "Error in fetching catalouge images."
+        }
+    },
+    "11078": {
+        "msg": {
+            "EN": "Please set your location first."
+        }
+    },
+    "11079": {
+        "msg": {
+            "EN": "Please provide a valid phone number."
+        }
+    },
+    "11080": {
+        "msg": {
+            "EN": "Please provide a hygiene first image."
+        }
+    },
+    "11081": {
+        "msg": {
+            "EN": "Please provide a hygiene secound image."
+        }
+    },
+    "11082": {
+        "msg": {
+            "EN": "Error in updating hygiene documents."
+        }
+    },
+    "33000": {
+        "msg": {
+            "EN": "Error while fetching order details."
+        }
+    },
+    "33001": {
+        "msg": {
+            "EN": "Order does not exist, Please provide valid order id."
+        }
+    },
+    "33002": {
+        "msg": {
+            "EN": "Vendors can only accept normal orders."
+        }
+    },
+    "33003": {
+        "msg": {
+            "EN": "Order is not open."
+        }
+    },
+    "33004": {
+        "msg": {
+            "EN": "Vendor can only accept their own orders."
+        }
+    },
+    "33005": {
+        "msg": {
+            "EN": "Error while accepting order."
+        }
+    },
+    "33006": {
+        "msg": {
+            "EN": "Please provide valid order status value."
+        }
+    },
+    "33007": {
+        "msg": {
+            "EN": "Error while fetching order list."
+        }
+    },
+    "33008": {
+        "msg": {
+            "EN": "Error while fetching order details."
+        }
+    },
+    "33009": {
+        "msg": {
+            "EN": "To ready for pickup order status must be accepted by Vendor."
+        }
+    },
+    "33010": {
+        "msg": {
+            "EN": "Error while updating order status to ready for pickup."
+        }
+    },
+    "33011": {
+        "msg": {
+            "EN": "Error while fetching Vendor notifications list."
+        }
+    },
+    "33012": {
+        "msg": {
+            "EN": "Error while rejecting order."
+        }
+    },
+    "33013": {
+        "msg": {
+            "EN": "Order status must be open or accepted by Vendor for cancellation."
+        }
+    },
+    "33014": {
+        "msg": {
+            "EN": "Error while cancelling order."
+        }
+    },
+    "33015": {
+        "msg": {
+            "EN": "Your order is not been accepted by any rider yet."
+        }
+    },
+    "33016": {
+        "msg": {
+            "EN": "Your order is cancelled by user."
+        }
+    },
+    "33017": {
+        "msg": {
+            "EN": "Your order is cancelled by rider."
+        }
+    },
+    "33018": {
+        "msg": {
+            "EN": "Your order is timed out."
+        }
+    },
+    "33019": {
+        "msg": {
+            "EN": "Error occured in stripe transaction."
+        }
+    },
+    "32000": {
+        "msg": {
+            "EN": "Order status must be Open or Ready for acceptance."
+        }
+    },
+    "32001": {
+        "msg": {
+            "EN": "Driver can only accept their own order request."
+        }
+    },
+    "32002": {
+        "msg": {
+            "EN": "Error while fetching sp order notification details."
+        }
+    },
+    "32003": {
+        "msg": {
+            "EN": "No sp order notification found."
+        }
+    },
+    "32004": {
+        "msg": {
+            "EN": "Order timed out, be quick next time."
+        }
+    },
+    "32005": {
+        "msg": {
+            "EN": "Error while fetching orders."
+        }
+    },
+    "32006": {
+        "msg": {
+            "EN": "Please provide product id."
+        }
+    },
+    "32007": {
+        "msg": {
+            "EN": "Please provide availability value."
+        }
+    },
+    "32008": {
+        "msg": {
+            "EN": "You are not authorized to this order."
+        }
+    },
+    "32009": {
+        "msg": {
+            "EN": "Please provide product limited stock value."
+        }
+    },
+    "32010": {
+        "msg": {
+            "EN": "Product not found in provided order id."
+        }
+    },
+    "32011": {
+        "msg": {
+            "EN": "Please provide valid availability value."
+        }
+    },
+    "32012": {
+        "msg": {
+            "EN": "Error while updating order details."
+        }
+    },
+    "32013": {
+        "msg": {
+            "EN": "Limited stock value cannot be equal or greater than required quantity."
+        }
+    },
+    "32014": {
+        "msg": {
+            "EN": "Error while starting order delivery."
+        }
+    },
+    "32015": {
+        "msg": {
+            "EN": "To start order delivery, order status must be in progress."
+        }
+    },
+    "32016": {
+        "msg": {
+            "EN": "Order status must be in progress for reached."
+        }
+    },
+    "32017": {
+        "msg": {
+            "EN": "Error while setting order status to reached."
+        }
+    },
+    "32018": {
+        "msg": {
+            "EN": "Please upload receipt."
+        }
+    },
+    "32019": {
+        "msg": {
+            "EN": "Order status must be reached for delivery."
+        }
+    },
+    "32020": {
+        "msg": {
+            "EN": "Error while setting order status to delivered."
+        }
+    },
+    "32021": {
+        "msg": {
+            "EN": "Error while fetching reasons."
+        }
+    },
+    "32022": {
+        "msg": {
+            "EN": "Please select reason."
+        }
+    },
+    "32023": {
+        "msg": {
+            "EN": "Cannot cancel completed order."
+        }
+    },
+    "32024": {
+        "msg": {
+            "EN": "Error while canceling order."
+        }
+    },
+    "32025": {
+        "msg": {
+            "EN": "Please provide valid reasonId."
+        }
+    },
+    "32026": {
+        "msg": {
+            "EN": "Error while rejecting order sp."
+        }
+    },
+    "32027": {
+        "msg": {
+            "EN": "Error while fetching latest order request."
+        }
+    },
+    "32028": {
+        "msg": {
+            "EN": "Unable to fetch arrival time."
+        }
+    },
+    "32029": {
+        "msg": {
+            "EN": "Driver can only deliver maximum of five orders at a time."
+        }
+    },
+    "32030": {
+        "msg": {
+            "EN": "Please provide product index value."
+        }
+    },
+    "32031": {
+        "msg": {
+            "EN": "Unable to find route for delivery."
+        }
+    },
+    "32032": {
+        "msg": {
+            "EN": "Stripe transection error."
+        }
+    },
+    "32033": {
+        "msg": {
+            "EN": "Fetching order error."
+        }
+    },
+    "32034": {
+        "msg": {
+            "EN": "capture amount from user failed."
+        }
+    },
+    "32035": {
+        "msg": {
+            "EN": "Transaction  to Vendor failed."
+        }
+    },
+    "32036": {
+        "msg": {
+            "EN": "Order status must be reached for picked up."
+        }
+    },
+    "31000": {
+        "msg": {
+            "EN": "Error while fetching package sizes."
+        }
+    },
+    "31001": {
+        "msg": {
+            "EN": "Please provide at least one pickup item."
+        }
+    },
+    "31002": {
+        "msg": {
+            "EN": "Please provide item name."
+        }
+    },
+    "31003": {
+        "msg": {
+            "EN": "Please provide item image."
+        }
+    },
+    "31004": {
+        "msg": {
+            "EN": "Please enter pickup address."
+        }
+    },
+    "31005": {
+        "msg": {
+            "EN": "Please provide pickup address lat."
+        }
+    },
+    "31006": {
+        "msg": {
+            "EN": "Please provide pickup address long."
+        }
+    },
+    "31007": {
+        "msg": {
+            "EN": "Pickup address lat must be in numbers."
+        }
+    },
+    "31008": {
+        "msg": {
+            "EN": "Pickup address long must be in numbers."
+        }
+    },
+    "31009": {
+        "msg": {
+            "EN": "Please provide delivery address."
+        }
+    },
+    "31010": {
+        "msg": {
+            "EN": "Please provide delivery address lat."
+        }
+    },
+    "31011": {
+        "msg": {
+            "EN": "Delivery address lat must be in numbers."
+        }
+    },
+    "31012": {
+        "msg": {
+            "EN": "Please provide delivery address long."
+        }
+    },
+    "31013": {
+        "msg": {
+            "EN": "Delivery address long must be in numbers."
+        }
+    },
+    "31014": {
+        "msg": {
+            "EN": "Please select package size."
+        }
+    },
+    "31015": {
+        "msg": {
+            "EN": "Please select item fragility."
+        }
+    },
+    "31016": {
+        "msg": {
+            "EN": "Please provide distance."
+        }
+    },
+    "31017": {
+        "msg": {
+            "EN": "Distance must be in kilometers(number)."
+        }
+    },
+    "31018": {
+        "msg": {
+            "EN": "IsFragile must be a boolean value."
+        }
+    },
+    "31019": {
+        "msg": {
+            "EN": "Pickup and delivery address distance must be greater than 0."
+        }
+    },
+    "31020": {
+        "msg": {
+            "EN": "Please provide valid type of packageSizeId."
+        }
+    },
+    "31021": {
+        "msg": {
+            "EN": "Error while creating custom pickup."
+        }
+    },
+    "31022": {
+        "msg": {
+            "EN": "Invalid packageSizeId provided."
+        }
+    },
+    "31023": {
+        "msg": {
+            "EN": "Settings object not found."
+        }
+    },
+    "31024": {
+        "msg": {
+            "EN": "Error while finding sps for order."
+        }
+    },
+    "31025": {
+        "msg": {
+            "EN": "Please provide valid product quantity."
+        }
+    },
+    "31026": {
+        "msg": {
+            "EN": "Please select any product to checkout."
+        }
+    },
+    "31027": {
+        "msg": {
+            "EN": "Please provide valid sideOptionId(s)."
+        }
+    },
+    "31028": {
+        "msg": {
+            "EN": "Please provide valid optionIds."
+        }
+    },
+    "31029": {
+        "msg": {
+            "EN": "Please select products of only one Vendor."
+        }
+    },
+    "31030": {
+        "msg": {
+            "EN": "Please provide unique productIds."
+        }
+    },
+    "31031": {
+        "msg": {
+            "EN": "Please provide unique sideOptionIds."
+        }
+    },
+    "31032": {
+        "msg": {
+            "EN": "Please provide unique optionIds."
+        }
+    },
+    "31033": {
+        "msg": {
+            "EN": "There was some error in fetching admin settings."
+        }
+    },
+    "31034": {
+        "msg": {
+            "EN": "There was some error in fetching default delivery address."
+        }
+    },
+    "31035": {
+        "msg": {
+            "EN": "There was some error in order checkout."
+        }
+    },
+    "31036": {
+        "msg": {
+            "EN": "You are not authorized to perform action on this order."
+        }
+    },
+    "31037": {
+        "msg": {
+            "EN": "There was some error in confirming order."
+        }
+    },
+    "31038": {
+        "msg": {
+            "EN": "This order is already confirmed."
+        }
+    },
+    "31039": {
+        "msg": {
+            "EN": "Please provide valid orderId."
+        }
+    },
+    "31040": {
+        "msg": {
+            "EN": "Please provide valid productId."
+        }
+    },
+    "31041": {
+        "msg": {
+            "EN": "There was some error in updating instructions."
+        }
+    },
+    "31042": {
+        "msg": {
+            "EN": "There was some error in removing product from order."
+        }
+    },
+    "31043": {
+        "msg": {
+            "EN": "There was some error in fetching order details."
+        }
+    },
+    "31044": {
+        "msg": {
+            "EN": "Please add some products to confirm order."
+        }
+    },
+    "31045": {
+        "msg": {
+            "EN": "There was some error in fetching instructions."
+        }
+    },
+    "31046": {
+        "msg": {
+            "EN": "Please provide valid addressId."
+        }
+    },
+    "31047": {
+        "msg": {
+            "EN": "There was some error in updating delivery address."
+        }
+    },
+    "31048": {
+        "msg": {
+            "EN": "There is no difference in previous delivery address."
+        }
+    },
+    "31049": {
+        "msg": {
+            "EN": "Error while saving order notification data."
+        }
+    },
+    "31050": {
+        "msg": {
+            "EN": "No such promotion found."
+        }
+    },
+    "31051": {
+        "msg": {
+            "EN": "Please provide valid rating."
+        }
+    },
+    "31052": {
+        "msg": {
+            "EN": "You can only rate completed job."
+        }
+    },
+    "31053": {
+        "msg": {
+            "EN": "This job is already rated."
+        }
+    },
+    "31054": {
+        "msg": {
+            "EN": "There was some error in rating Vendor."
+        }
+    },
+    "31055": {
+        "msg": {
+            "EN": "Error while fetching un rated order."
+        }
+    },
+    "31056": {
+        "msg": {
+            "EN": "Error while fetching Vendor timings."
+        }
+    },
+    "31057": {
+        "msg": {
+            "EN": "Vendor is not available at this time."
+        }
+    },
+    "31058": {
+        "msg": {
+            "EN": "Error while updating order reminder."
+        }
+    },
+    "31059": {
+        "msg": {
+            "EN": "Order must have at least one item."
+        }
+    },
+    "31060": {
+        "msg": {
+            "EN": "Sorry we are not operating in this area."
+        }
+    },
+    "31061": {
+        "msg": {
+            "EN": "Unable to find a route for delivery."
+        }
+    },
+    "31062": {
+        "msg": {
+            "EN": "Please add at-least one delivery address in profile."
+        }
+    },
+    "31063": {
+        "msg": {
+            "EN": "There was error in payment transation"
+        }
+    },
+    "31064": {
+        "msg": {
+            "EN": "There was error saving transaction data "
+        }
+    },
+    "31065": {
+        "msg": {
+            "EN": "There was some error with transaction server"
+        }
+    },
+    "31066": {
+        "msg": {
+            "EN": "Invalid card number entered, Please check Digit"
+        }
+    },
+    "31067": {
+        "msg": {
+            "EN": "TERM ID ERROR, Provide a correct Terminal ID"
+        }
+    },
+    "31068": {
+        "msg": {
+            "EN": "There was some error in transaction"
+        }
+    },
+    "31069": {
+        "msg": {
+            "EN": "Invalid Transaction type given"
+        }
+    },
+    "31070": {
+        "msg": {
+            "EN": "Please enter a correct ammount"
+        }
+    },
+    "31071": {
+        "msg": {
+            "EN": "Please enter a correct account number"
+        }
+    },
+    "31072": {
+        "msg": {
+            "EN": "Please re-enter transaction data"
+        }
+    },
+    "31073": {
+        "msg": {
+            "EN": "No action taken against your data"
+        }
+    },
+    "31074": {
+        "msg": {
+            "EN": "Un-able to locate the entered account"
+        }
+    },
+    "31075": {
+        "msg": {
+            "EN": "Entered no checking account"
+        }
+    },
+    "31076": {
+        "msg": {
+            "EN": "Entered no saving account"
+        }
+    },
+    "31077": {
+        "msg": {
+            "EN": "Transaction not allowed at terminal"
+        }
+    },
+    "31078": {
+        "msg": {
+            "EN": "Transaction declined, amount limit exceeded"
+        }
+    },
+    "31079": {
+        "msg": {
+            "EN": "There some error, no action taken on transaction"
+        }
+    },
+    "31080": {
+        "msg": {
+            "EN": "User account not found"
+        }
+    },
+    "31081": {
+        "msg": {
+            "EN": "Invalid Date, Please enter correct date"
+        }
+    },
+    "31082": {
+        "msg": {
+            "EN": "There was some error in standard support code"
+        }
+    },
+    "31083": {
+        "msg": {
+            "EN": "There was error in data format"
+        }
+    },
+    "31084": {
+        "msg": {
+            "EN": "Please send a correct expiry date"
+        }
+    },
+    "31085": {
+        "msg": {
+            "EN": "Delivery Type is required."
+        }
+    },
+    "31086": {
+        "msg": {
+            "EN": "Valid Delivery Type is required."
+        }
+    },
+    "31087": {
+        "msg": {
+            "EN": "Products is required."
+        }
+    },
+    "31088": {
+        "msg": {
+            "EN": "Valid Products is required."
+        }
+    },
+    "31089": {
+        "msg": {
+            "EN": "Some invalid product Ids provided in products."
+        }
+    },
+    "31090": {
+        "msg": {
+            "EN": "Error occurred while validating products."
+        }
+    },
+    "31091": {
+        "msg": {
+            "EN": "Error occurred while fetching user payment details."
+        }
+    },
+    "31092": {
+        "msg": {
+            "EN": "Please provide delivery address."
+        }
+    },
+    "31093": {
+        "msg": {
+            "EN": "Please provide payment information first."
+        }
+    },
+    "31094": {
+        "msg": {
+            "EN": "Error in user charging."
+        }
+    },
+    "31095": {
+        "msg": {
+            "EN": "Order cannot be active right know."
+        }
+    },
+    "31096": {
+        "msg": {
+            "EN": "Error occured in fetching address."
+        }
+    },
+    "31097": {
+        "msg": {
+            "EN": "Error occured in checking pre order."
+        }
+    },
+    "31098": {
+        "msg": {
+            "EN": "You are not allow to select multiple Vendors in pre-order."
+        }
+    },
+    "31099": {
+        "msg": {
+            "EN": "Sorry vendor is unable to deliver to your address. Please try another vendor."
+        }
+    },
+    "310100": {
+        "msg": {
+            "EN": "Promo discount should be less than your Infinity commission."
+        }
+    },
+    "310101": {
+        "msg": {
+            "EN": "Error in fetching stripe customer."
+        }
+    },
+    "310102": {
+        "msg": {
+            "EN": "Error in giving tip to driver."
+        }
+    },
+    "310103": {
+        "msg": {
+            "EN": "Please provide is tip offered."
+        }
+    },
+    "310104": {
+        "msg": {
+            "EN": "Error in managing stock availability."
+        }
+    },
+    "310105": {
+        "msg": {
+            "EN": "Error in fetching google response."
+        }
+    },
+    "310106": {
+        "msg": {
+            "EN": "Sorry your order distance exceeds the allowed limit."
+        }
+    },
+    "310107": {
+        "msg": {
+            "EN": "Order cannot be canceled now."
+        }
+    },
+    "310108": {
+        "msg": {
+            "EN": "There was error cancelling order."
+        }
+    }
+}

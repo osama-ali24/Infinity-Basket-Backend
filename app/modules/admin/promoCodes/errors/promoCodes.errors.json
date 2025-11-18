@@ -1,0 +1,243 @@
+{
+    "8000": {
+        "msg": {
+            "EN": "Error occurred while fetching promo codes."
+        }
+    },
+    "8001": {
+        "msg": {
+            "EN": "Please provide promo code."
+        }
+    },
+    "8002": {
+        "msg": {
+            "EN": "Please provide promo name."
+        }
+    },
+    "8003": {
+        "msg": {
+            "EN": "Please provide promo start date."
+        }
+    },
+    "8004": {
+        "msg": {
+            "EN": "Invalid promo start date."
+        }
+    },
+    "8005": {
+        "msg": {
+            "EN": "Please provide promo end date."
+        }
+    },
+    "8006": {
+        "msg": {
+            "EN": "Invalid promo end date."
+        }
+    },
+    "8007": {
+        "msg": {
+            "EN": "Please provide promo discount."
+        }
+    },
+    "8008": {
+        "msg": {
+            "EN": "Invalid promo discount."
+        }
+    },
+    "8009": {
+        "msg": {
+            "EN": "Please provide promo type."
+        }
+    },
+    "8010": {
+        "msg": {
+            "EN": "Invalid promo type."
+        }
+    },
+    "8011": {
+        "msg": {
+            "EN": "Please provide applicant type."
+        }
+    },
+    "8012": {
+        "msg": {
+            "EN": "Invalid applicant type."
+        }
+    },
+    "8013": {
+        "msg": {
+            "EN": "Please provide maximum number of applications."
+        }
+    },
+    "8014": {
+        "msg": {
+            "EN": "Invalid maximum number of applications."
+        }
+    },
+    "8015": {
+        "msg": {
+            "EN": "Please provide promo text."
+        }
+    },
+    "8016": {
+        "msg": {
+            "EN": "Please provide percentage."
+        }
+    },
+    "8017": {
+        "msg": {
+            "EN": "Invalid percentage."
+        }
+    },
+    "8018": {
+        "msg": {
+            "EN": "Promo start and end date should be in future."
+        }
+    },
+    "8019": {
+        "msg": {
+            "EN": "Error occurred while adding promo code."
+        }
+    },
+    "8020": {
+        "msg": {
+            "EN": "Please provide spent amount of last order."
+        }
+    },
+    "8021": {
+        "msg": {
+            "EN": "Invalid spent amount of last order."
+        }
+    },
+    "8022": {
+        "msg": {
+            "EN": "Promo end time should be at least 6 hours in future of start time."
+        }
+    },
+    "8023": {
+        "msg": {
+            "EN": "Promo code already exists."
+        }
+    },
+    "8024": {
+        "msg": {
+            "EN": "Please select promo code."
+        }
+    },
+    "8025": {
+        "msg": {
+            "EN": "Invalid promo code."
+        }
+    },
+    "8026": {
+        "msg": {
+            "EN": "Expired promo codes cannot be updated."
+        }
+    },
+    "8027": {
+        "msg": {
+            "EN": "Please provide promo code status."
+        }
+    },
+    "8028": {
+        "msg": {
+            "EN": "Invalid promo code status."
+        }
+    },
+    "8029": {
+        "msg": {
+            "EN": "Error in fetching promo details."
+        }
+    },
+    "8030": {
+        "msg": {
+            "EN": "Error in deleting promo code."
+        }
+    },
+    "8031": {
+        "msg": {
+            "EN": "Please specify user type for promo code."
+        }
+    },
+    "8032": {
+        "msg": {
+            "EN": "Invalid user type selected for promo code."
+        }
+    },
+    "8033": {
+        "msg": {
+            "EN": "Error occurred while updating promocode."
+        }
+    },
+    "8034": {
+        "msg": {
+            "EN": "Error occurred while uploading promocode image."
+        }
+    },
+    "8035": {
+        "msg": {
+            "EN": "Product Array should be in array."
+        }
+    },
+    "8036": {
+        "msg": {
+            "EN": "Product Array should not br empty."
+        }
+    },
+    "8037": {
+        "msg": {
+            "EN": "Error occured while adding products in catalouge."
+        }
+    },
+    "8038": {
+        "msg": {
+            "EN": "Error occured fetching product listing."
+        }
+    },
+    "8039": {
+        "msg": {
+            "EN": "Error occured while updating product status."
+        }
+    },
+    "8040": {
+        "msg": {
+            "EN": "Please provide product name."
+        }
+    },
+    "8041": {
+        "msg": {
+            "EN": "Please provide vendot type."
+        }
+    },
+    "8042": {
+        "msg": {
+            "EN": "Please provide image url."
+        }
+    },
+    "8043": {
+        "msg": {
+            "EN": "Please provide product id to update."
+
+        }
+    },
+    "8044": {
+        "msg": {
+            "EN": "Error occurred while creating Products CSV import path."
+        }
+    },
+    "8045": {
+        "msg": {
+            "EN": "Please provide product id."
+        }
+    },
+    "8046": {
+        "msg": {
+            "EN": "Error occurred while uploading Products CSV."
+        }
+    },
+    "8047": {
+        "msg": {
+            "EN": "Error occurred while fetching Products CSV listing."
+        }
+    }
+}

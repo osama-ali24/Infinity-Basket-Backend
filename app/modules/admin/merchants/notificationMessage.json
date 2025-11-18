@@ -1,0 +1,14 @@
+{
+  "merchantApproved": {
+    "en": "Your account is verified by admin."
+  },
+  "merchantRejected": {
+    "en": "Your account is verified by admin"
+  },
+  "merchantBlocked": {
+    "en": "Your account has been blocked by admin"
+  },
+  "merchantUnBlocked": {
+    "en": "Your account has been unblocked by admin"
+  }
+}

@@ -1,0 +1,287 @@
+{
+    "30000": {
+        "msg": {
+            "EN": "Please provide latitude."
+        }
+    },
+    "30001": {
+        "msg": {
+            "EN": "Please provide longitude."
+        }
+    },
+    "30002": {
+        "msg": {
+            "EN": "Please provide address description."
+        }
+    },
+    "30003": {
+        "msg": {
+            "EN": "Please provide postal code."
+        }
+    },
+    "30004": {
+        "msg": {
+            "EN": "Maximum number of addresses are already added."
+        }
+    },
+    "30005": {
+        "msg": {
+            "EN": "There was some error in adding address."
+        }
+    },
+    "30006": {
+        "msg": {
+            "EN": "This address already exists."
+        }
+    },
+    "30007": {
+        "msg": {
+            "EN": "Please provide valid addressId."
+        }
+    },
+    "30008": {
+        "msg": {
+            "EN": "There was some error in editing address."
+        }
+    },
+    "30009": {
+        "msg": {
+            "EN": "There was some error in deleting address."
+        }
+    },
+    "30010": {
+        "msg": {
+            "EN": "Please provide valid facebook access token."
+        }
+    },
+    "30011": {
+        "msg": {
+            "EN": "There was some error in facebook login."
+        }
+    },
+    "30012": {
+        "msg": {
+            "EN": "Currently this feature is only available for user."
+        }
+    },
+    "30013": {
+        "msg": {
+            "EN": "You are not allowed to update email/password."
+        }
+    },
+    "30014": {
+        "msg": {
+            "EN": "This address does not exists."
+        }
+    },
+    "30015": {
+        "msg": {
+            "EN": "This facebookId does not exists."
+        }
+    },
+    "30016": {
+        "msg": {
+            "EN": "There was some error in updating email/password."
+        }
+    },
+    "30017": {
+        "msg": {
+            "EN": "There was some error in fetching cities list."
+        }
+    },
+    "30018": {
+        "msg": {
+            "EN": "There was some error in fetching Vendor types list."
+        }
+    },
+    "30019": {
+        "msg": {
+            "EN": "We currently donot operate in your city."
+        }
+    },
+    "30020": {
+        "msg": {
+            "EN": "Please provide valid Vendor type."
+        }
+    },
+    "30021": {
+        "msg": {
+            "EN": "There was some error in fetching Vendors list."
+        }
+    },
+    "30022": {
+        "msg": {
+            "EN": "Please provide valid VendorId."
+        }
+    },
+    "30023": {
+        "msg": {
+            "EN": "There was some error in fetching Vendor details."
+        }
+    },
+    "30024": {
+        "msg": {
+            "EN": "There was some error in fetching products list."
+        }
+    },
+    "30025": {
+        "msg": {
+            "EN": "Please provide valid categoryId."
+        }
+    },
+    "30026": {
+        "msg": {
+            "EN": "Please provide valid productId(s)."
+        }
+    },
+    "30027": {
+        "msg": {
+            "EN": "There was some error in fetching product details."
+        }
+    },
+    "30028": {
+        "msg": {
+            "EN": "No such promotion found."
+        }
+    },
+    "30029": {
+        "msg": {
+            "EN": "There was some error in fetching promition products."
+        }
+    },
+    "30030": {
+        "msg": {
+            "EN": "Password must be at least 8 characters long"
+        }
+    },
+    "30031": {
+        "msg": {
+            "EN": "New password and confirm password do not match."
+        }
+    },
+    "30032": {
+        "msg": {
+            "EN": "New password is required."
+        }
+    },
+    "30033": {
+        "msg": {
+            "EN": "Current password is required."
+        }
+    },
+    "30034": {
+        "msg": {
+            "EN": "Confirm New password is required."
+        }
+    },
+    "30035": {
+        "msg": {
+            "EN": "Error while finding city."
+        }
+    },
+    "30036": {
+        "msg": {
+            "EN": "Sorry we are not operating in this area."
+        }
+    },
+    "30037": {
+        "msg": {
+            "EN": "Please provide date of birth."
+        }
+    },
+    "30038": {
+        "msg": {
+            "EN": "Error while updating date of birth."
+        }
+    },
+    "30039": {
+        "msg": {
+            "EN": "Sorry, Your age is less than our defined restricted age."
+        }
+    },
+    "30040": {
+        "msg": {
+            "EN": "Error while updated date of birth document."
+        }
+    },
+    "30041": {
+        "msg": {
+            "EN": "Error occurred while fetching promocodes listing."
+        }
+    },
+    "30042": {
+        "msg": {
+            "EN": "Error occurred while validating promocode."
+        }
+    },
+    "30043": {
+        "msg": {
+            "EN": "Promocode does't exist."
+        }
+    },
+    "30044": {
+        "msg": {
+            "EN": "Promocode is required."
+        }
+    },
+    "30045": {
+        "msg": {
+            "EN": "You can't use Promo code before its start date."
+        }
+    },
+    "30046": {
+        "msg": {
+            "EN": "Promo code is expired."
+        }
+    },
+    "30047": {
+        "msg": {
+            "EN": "You are not authorized to avail this Promo code."
+        }
+    },
+    "30048": {
+        "msg": {
+            "EN": "Promo code is already used."
+        }
+    },
+    "30049": {
+        "msg": {
+            "EN": "This promoCode valid only for new users."
+        }
+    },
+    "30050": {
+        "msg": {
+            "EN": "You are not authoroized to use inactive promo code."
+        }
+    },
+    "30051": {
+        "msg": {
+            "EN": "Error occurred while adding promo code."
+        }
+    },
+    "30052": {
+        "msg": {
+            "EN": "Please provide country."
+        }
+    },
+    "30053": {
+        "msg": {
+            "EN": "Please provide address ID."
+        }
+    },
+    "30054": {
+        "msg": {
+            "EN": "Error occured in address default."
+        }
+    },
+    "30055": {
+        "msg": {
+            "EN": "Apple Id is required."
+        }
+    },
+    "30056": {
+        "msg": {
+            "EN": "Error occured while fetching merchants."
+        }
+    }
+}

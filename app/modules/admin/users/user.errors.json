@@ -1,0 +1,43 @@
+{
+
+  "90001": {
+    "msg": {
+      "EN": "Please provide valid status value."
+    }
+  },
+  "90002": {
+    "msg": {
+      "EN": "Please provide user status value."
+    }
+  },
+  "90003": {
+    "msg": {
+      "EN": "Please provide user id."
+    }
+  },
+  "90004": {
+    "msg": {
+      "EN": "Error while updating Status."
+    }
+  },
+  "90005": {
+    "msg": {
+      "EN": "Error while fetching users."
+    }
+  },
+  "90006": {
+    "msg": {
+      "EN": "Error while fetching users details."
+    }
+  },
+  "90007": {
+    "msg": {
+      "EN": "Error while updating user."
+    }
+  },
+  "90008": {
+    "msg": {
+      "EN": "Error while updating password."
+    }
+  }
+}

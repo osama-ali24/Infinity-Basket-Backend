@@ -1,0 +1,8 @@
+{
+  "userBlocked": {
+  "en": "Your account has been blocked by admin"
+},
+  "userUnBlocked": {
+    "en": "Your account has been unblocked by admin"
+  }
+}

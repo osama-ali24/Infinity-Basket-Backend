@@ -1,0 +1,151 @@
+{
+	"info": {
+		"_postman_id": "333a03b7-c9f6-4ffe-bdbf-4e582e5a12a3",
+		"name": "infinity_basket_staging",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "17330294"
+	},
+	"item": [
+		{
+			"name": "nearest-merchant",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "connect.sid=s:47n7sTM63gYbE5qxO7Yya0d0zEpGK6gY.dahbnGSrCpxeb+bfMLiDeO9FihpFUNgTKQnMaFrc/QA",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"lat\": 33.68,\r\n  \"long\": 73.04\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://stagingapi.myinfinitybasket.com/api/v1/en/user/fetch/nearest-merchant?isPriceFilterApplied=0&minPrice=1&maxPrice=10000&weekDay=Wednesday&timeZone=Asia/Karachi",
+					"protocol": "https",
+					"host": [
+						"stagingapi",
+						"myinfinitybasket",
+						"com"
+					],
+					"path": [
+						"api",
+						"v1",
+						"en",
+						"user",
+						"fetch",
+						"nearest-merchant"
+					],
+					"query": [
+						{
+							"key": "isPriceFilterApplied",
+							"value": "0"
+						},
+						{
+							"key": "minPrice",
+							"value": "1"
+						},
+						{
+							"key": "maxPrice",
+							"value": "10000"
+						},
+						{
+							"key": "weekDay",
+							"value": "Wednesday"
+						},
+						{
+							"key": "timeZone",
+							"value": "Asia/Karachi"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "fetch/merchant/web",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "connect.sid=s:47n7sTM63gYbE5qxO7Yya0d0zEpGK6gY.dahbnGSrCpxeb+bfMLiDeO9FihpFUNgTKQnMaFrc/QA",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://stagingapi.myinfinitybasket.com/api/v1/en/user/fetch/merchant/6268e2dc04888152e3899709/details?categoryId=&weekDay=Wednesday&timeZone=Asia/Karachi&merchantId=6268e2dc04888152e3899709&limit=1000",
+					"protocol": "https",
+					"host": [
+						"stagingapi",
+						"myinfinitybasket",
+						"com"
+					],
+					"path": [
+						"api",
+						"v1",
+						"en",
+						"user",
+						"fetch",
+						"merchant",
+						"6268e2dc04888152e3899709",
+						"details"
+					],
+					"query": [
+						{
+							"key": "categoryId",
+							"value": ""
+						},
+						{
+							"key": "weekDay",
+							"value": "Wednesday"
+						},
+						{
+							"key": "timeZone",
+							"value": "Asia/Karachi"
+						},
+						{
+							"key": "merchantId",
+							"value": "6268e2dc04888152e3899709"
+						},
+						{
+							"key": "limit",
+							"value": "1000"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "category/products",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "fetch/merchant",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "nearest-merchant-web",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

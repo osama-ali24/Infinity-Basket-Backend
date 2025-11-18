@@ -1,0 +1,72 @@
+{
+  "11111": {
+    "msg": {
+      "EN": "Please provide week number value."
+    }
+  },
+  "11112": {
+    "msg": {
+      "EN": "Please provide Vendor id."
+    }
+  },
+  "11113": {
+    "msg": {
+      "EN": "Please provide week number."
+    }
+  },
+  "11114": {
+    "msg": {
+      "EN": "Please provide year."
+    }
+  },
+  "11115": {
+    "msg": {
+      "EN": "Please provide transaction date."
+    }
+  },
+  "11116": {
+    "msg": {
+      "EN": "Weeks not found."
+    }
+  },
+  "11117": {
+    "msg": {
+      "EN": "Payout type is required."
+    }
+  },
+  "11118": {
+    "msg": {
+      "EN": "Error while fetching payouts."
+    }
+  },
+  "11119": {
+    "msg": {
+      "EN": "order id is required."
+    }
+  },
+  "11120": {
+    "msg": {
+      "EN": "No payout found."
+    }
+  },
+  "11121": {
+    "msg": {
+      "EN": "Week is required."
+    }
+  },
+  "11122": {
+    "msg": {
+      "EN": "User type is required."
+    }
+  },
+  "11123": {
+    "msg": {
+      "EN": "Bank id is required."
+    }
+  },
+  "11124": {
+    "msg": {
+      "EN": "Error while updating payouts."
+    }
+  }
+}
