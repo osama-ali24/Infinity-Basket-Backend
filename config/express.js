@@ -253,6 +253,12 @@ require('./config')(err => {
             port: config.redis.port, // Your Redis Port
             host: config.redis.host, // Your hostanme or IP address,
         });
+        global.redisClient.on('connect', () => {
+    console.log('Redis connected successfully!');
+});
+global.redisClient.on('error', (err) => {
+    console.error('Redis connection error:', err);
+});
 
         global.redisClient.on('error', (err) => { winston.error(err); });
 
@@ -293,7 +299,8 @@ require('./config')(err => {
                 title: "Infinity Basket APIs",
                 description: ""
             },
-            host: "api.myinfinitybasket.com",
+            // host: "api.myinfinitybasket.com",
+           host:"https://localhost:3930",
             basePath: "/api/v1/en/",
             schemes: ['http', 'https'],
             consumes: ['application/json'],

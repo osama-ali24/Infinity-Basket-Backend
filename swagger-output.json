@@ -5,7 +5,7 @@
     "title": "Infinity Basket APIs",
     "description": ""
   },
-  "host": "api.myinfinitybasket.com",
+  "host": "http://localhost:3930",
   "basePath": "/api/v1/en/",
   "schemes": [
     "http",

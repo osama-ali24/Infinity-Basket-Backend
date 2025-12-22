@@ -45,6 +45,17 @@ module.exports = (app, version) => {
         userController.forgetPassword
     );
 
+    // aman added these line to check the flow of login. this line is added after asking the chatgpt but not saved and run yet
+//     app.post(
+//     version + merchantModule + '/login',
+//     globalLib.fetchIPAdress,
+//     (req, res, next) => {
+//         passport.authenticateAccount(req, res, next, 'merchant');
+//     },
+//     userController.loginSuccessResponse
+// );
+
+
     app.post(
         version + merchantModule + '/reset/password',
         userMiddleWare.resetPasswordValidate,

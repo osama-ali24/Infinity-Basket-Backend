@@ -478,16 +478,41 @@ let validationResponse = (message, req, next) => {
     });
 };
 
+// let generateAlias = (alias) => {
+
+//     alias = alias.toLowerCase();
+
+//     alias = alias.trim();
+
+//     alias = alias.replace(/ /g, "_");
+
+//     return `${alias}_${Date.now()}`;
+// }
+
+//this function is created to prevent app crash. the above one was the old version which was crashing the app
 let generateAlias = (alias) => {
+    try {
+        // Handle null / undefined / non-string values
+        if (!alias || typeof alias !== 'string') {
+            winston.warn('generateAlias called with invalid alias', { alias });
+            return `alias_${Date.now()}`;
+        }
 
-    alias = alias.toLowerCase();
+        alias = alias.toLowerCase().trim();
 
-    alias = alias.trim();
+        // Replace spaces with underscore
+        alias = alias.replace(/\s+/g, "_");
 
-    alias = alias.replace(/ /g, "_");
+        // Remove special characters (recommended)
+        alias = alias.replace(/[^a-z0-9_]/g, "");
 
-    return `${alias}_${Date.now()}`;
-}
+        return `${alias}_${Date.now()}`;
+    } catch (err) {
+        winston.error('generateAlias error', err);
+        return `alias_${Date.now()}`;
+    }
+};
+
 
 let timeConvert = (n) => {
     if (n || n == 0) {

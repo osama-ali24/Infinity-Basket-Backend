@@ -241,6 +241,53 @@ let loginSuccessResponse = (req, res, next) => {
     });
 };
 
+// i replaced the above fucntion with below ====>by aman
+// let loginSuccessResponse = async (req, res, next) => {
+//     try {
+//         const user = req.user;
+//         const sessionId = req.sessionID;
+
+//         if (!user || !user.merchantData) {
+//             return next({ msgCode: '0004' });
+//         }
+
+//         // ✅ Ensure sessions array exists
+//         if (!Array.isArray(user.merchantData.sessions)) {
+//             user.merchantData.sessions = [];
+//         }
+
+//         // ✅ Create session object safely
+//         const currentSession = {
+//             sessionId: sessionId,
+//             deviceToken: req.body.deviceToken || '',
+//             deviceType: req.body.deviceType || '',
+//             loginAt: new Date()
+//         };
+
+//         // ✅ Avoid duplicate sessions
+//         const exists = user.merchantData.sessions.find(
+//             s => s.sessionId === sessionId
+//         );
+
+//         if (!exists) {
+//             user.merchantData.sessions.push(currentSession);
+//             await user.save(); // 🔥 THIS WAS MISSING
+//         }
+
+//         return responseModule.successResponse(res, {
+//             success: 1,
+//             message: 'Login successful.',
+//             data: {
+//                 account: globalLib.generateAccountResponse(user, 'merchant')
+//             }
+//         });
+
+//     } catch (err) {
+//         return next({ msgCode: '0004' });
+//     }
+// };
+
+
 let forgetPassword = (req, res, next) => {
     let resetPasswordToken = crypto.randomBytes(20).toString('hex');
 
