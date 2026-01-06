@@ -983,7 +983,7 @@ let updatedFields = (firstName, lastName, userType, phoneNumber, phoneNumberCode
         }
     }).then(() => {
         let code = '';
-        if (codeObject !== {} && codeObject.code) {
+        if (codeObject != {} && codeObject.code) {
             code = codeObject.code;
         }
         return cb(null, {

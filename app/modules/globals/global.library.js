@@ -4,6 +4,8 @@
     This file will be used as common file for all routes of PamperMoi
 */
 
+const { Account } = require('aws-sdk');
+
 const asyncLib = require('async'),
     bcrypt = require('bcryptjs'),
     moment = require('moment'),
@@ -385,15 +387,22 @@ let generateAccountResponse = (user, userType) => {
 };
 
 let authenticateAccount = (req, res, next, userType) => {
+    console.log(userType)
     passport.authenticate(userType, (err, acct, info) => {
+        console.log("error 0:",acct, err, info)
         if (err) {
+
+            console.log("error1 ", err)
             return next(err);
+            
         }
         if (!acct) {
+            console.log("error2 ")
             return next(info);
         }
         req.logIn(acct, (err) => {
             if (err) {
+                console.log("error3 ", err)
                 return next(err);
             }
             req.acct = acct;

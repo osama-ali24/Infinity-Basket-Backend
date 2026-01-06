@@ -28,11 +28,14 @@ let adminLogInAccount = (req, res, next) => {
 };
 
 let merchantLogInAccount = (req, res, next) => {
+    console.log("merchantloginaccount")
     const email = _.trim(req.body.email);
 
     return accounts.count({ isMerchant: true, email: email }).then(merchantFound => {
         if (merchantFound) {
+            
             req.userType = 'merchant';
+            console.log("merchantFoundabove");
             return globalLib.authenticateAccount(req, res, next, req.userType);
         } else {
             throw { msgCode: 2002 };
@@ -45,6 +48,7 @@ let merchantLogInAccount = (req, res, next) => {
 };
 
 let loginSuccessResponse = (req, res, next) => {
+    console.log("loginsuccessresponse")
     if (req.userType == 'merchant') {
         if (!(req.user.merchantData.sessions.find(o => o.deviceToken === req.currentSession.deviceToken))) {
             req.user.merchantData.sessions.push(req.currentSession);
@@ -116,11 +120,13 @@ let getCurrentAccount = (req, res, next) => {
 };
 
 let registerForPushNotification = (req, res, next) => {
+    console.log("registerforpushnotification")
     if (req.userType === 'merchant') {
         return pushNotification.generateEndPoint(req).then(endPoint => {
             /* if (!endPoint) {
                 throw { msgCode: 2004 };
             }*/
+           
             let filter = { _id: req.user._id },
                 updatedObj = {};
             req.currentSession = {

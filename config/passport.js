@@ -296,6 +296,82 @@ passport.use(new FacebookTokenStrategy({
     }
 }));
 
+// passport.use(new FacebookTokenStrategy({
+//     clientID: config.facebook.clientId,
+//     clientSecret: config.facebook.clientSecret,
+//     profileFields: ['emails', 'name', 'id', 'photos'],
+//     passReqToCallback: true
+// }, async (req, token, refreshToken, profile, done) => {
+//     try {
+//         if (!profile || !profile.id) {
+//             return done(null, false, { msgCode: 30010 });
+//         }
+
+//         const email = profile.emails?.[0]?.value?.toLowerCase();
+//         const facebookId = profile.id;
+
+//         let user = null;
+
+//         if (email) {
+//             user = await accounts.findOne({ email });
+//         } else {
+//             user = await accounts.findOne({ 'userData.facebookId': facebookId });
+//         }
+
+//         if (user) {
+//             // Existing user
+//             if (!user.userData) {
+//                 return done(null, false, { msgCode: 30011 });
+//             }
+
+//             // Already FB user
+//             if (user.userData.isFacebookAccount) {
+//                 return done(null, user);
+//             }
+
+//             // Convert normal user → FB user
+//             user.userData.facebookId = facebookId;
+//             user.userData.facebookToken = token;
+//             user.userData.isFacebookAccount = true;
+
+//             await user.save();
+//             return done(null, user);
+//         }
+
+//         // New user
+//         const newUser = await accounts.create({
+//             email: email || `${randomstring.generate(7)}@dummy.com`,
+//             isUser: true,
+//             userData: {
+//                 facebookId,
+//                 facebookToken: token,
+//                 firstName: profile.name?.givenName,
+//                 lastName: profile.name?.familyName,
+//                 profileImage: profile.photos?.[0]?.value,
+//                 isFacebookAccount: true,
+//                 deviceType: req.body.deviceType,
+//                 deviceToken: req.body.deviceToken,
+//             }
+//         });
+
+//         return done(null, newUser);
+
+//     } catch (err) {
+//         logController.createLog(
+//             'error',
+//             'high',
+//             'Error in Facebook login',
+//             'user',
+//             '',
+//             { err },
+//             req.clientIp
+//         );
+
+//         return done(err); // REAL server error
+//     }
+// }));
+
+
 
 passport.serializeUser((user, done) => {
     done(null, user._id);

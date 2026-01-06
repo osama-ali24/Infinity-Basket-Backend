@@ -18,7 +18,7 @@ let validationResponse = (message, req, next) => {
 };
 
 let loginValidate = (req, res, next) => {
-
+console.log("loginvaildate")
     req.assert('email', 2000).notEmpty();
     req.assert('password', 2001).notEmpty();
 

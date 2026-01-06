@@ -570,12 +570,12 @@ function getMerchantTime(merchant) {
     }
 
     let endTime = {
-            hour: (merchant.merchantData && merchant.merchantData.endHours) ? merchant.merchantData.endHours : 00,
-            minutes: (merchant.merchantData && merchant.merchantData.endHours) ? merchant.merchantData.endMinutes : 00,
+            hour: (merchant.merchantData && merchant.merchantData.endHours) ? merchant.merchantData.endHours : "00",
+            minutes: (merchant.merchantData && merchant.merchantData.endHours) ? merchant.merchantData.endMinutes : "00",
         },
         startTime = {
-            hour: (merchant.merchantData && merchant.merchantData.startHours) ? merchant.merchantData.startHours : 00,
-            minutes: (merchant.merchantData && merchant.merchantData.startMinutes) ? merchant.merchantData.startMinutes : 00,
+            hour: (merchant.merchantData && merchant.merchantData.startHours) ? merchant.merchantData.startHours : "00",
+            minutes: (merchant.merchantData && merchant.merchantData.startMinutes) ? merchant.merchantData.startMinutes : "00",
         },
         weekDayName = '',
         isMerchantClose = false;
@@ -588,11 +588,11 @@ function getMerchantTime(merchant) {
                     return (dayTime.day === weekDay && dayTime.enabled === true);
                 });
                 if (weekTime) {
-                    endTime.hour = (weekTime.timings && weekTime.timings.closingHour) ? weekTime.timings.closingHour : 00;
-                    endTime.minutes = (weekTime.timings && weekTime.timings.closingMin) ? weekTime.timings.closingMin : 00;
+                    endTime.hour = (weekTime.timings && weekTime.timings.closingHour) ? weekTime.timings.closingHour : "00";
+                    endTime.minutes = (weekTime.timings && weekTime.timings.closingMin) ? weekTime.timings.closingMin : "00";
 
-                    startTime.hour = (weekTime.timings && weekTime.timings.openingHour) ? weekTime.timings.openingHour : 00;
-                    startTime.minutes = (weekTime.timings && weekTime.timings.openingMin) ? weekTime.timings.openingMin : 00;
+                    startTime.hour = (weekTime.timings && weekTime.timings.openingHour) ? weekTime.timings.openingHour : "00";
+                    startTime.minutes = (weekTime.timings && weekTime.timings.openingMin) ? weekTime.timings.openingMin : "00";
                     let currentDate = moment.utc().tz(timeZone);
 
                     if (moment.utc({
@@ -764,11 +764,11 @@ function getMerchantTime(merchant) {
                 }
             }
         } else {
-            endTime.hour = (timings.defaultTimings && timings.defaultTimings.closingHour) ? timings.defaultTimings.closingHour : 00;
-            endTime.minutes = (timings.defaultTimings && timings.defaultTimings.closingMin) ? timings.defaultTimings.closingMin : 00;
+            endTime.hour = (timings.defaultTimings && timings.defaultTimings.closingHour) ? timings.defaultTimings.closingHour : "00";
+            endTime.minutes = (timings.defaultTimings && timings.defaultTimings.closingMin) ? timings.defaultTimings.closingMin : "00";
 
-            startTime.hour = (timings.defaultTimings && timings.defaultTimings.openingHour) ? timings.defaultTimings.openingHour : 00;
-            startTime.minutes = (timings.defaultTimings && timings.defaultTimings.openingMin) ? timings.defaultTimings.openingMin : 00;
+            startTime.hour = (timings.defaultTimings && timings.defaultTimings.openingHour) ? timings.defaultTimings.openingHour : "00";
+            startTime.minutes = (timings.defaultTimings && timings.defaultTimings.openingMin) ? timings.defaultTimings.openingMin : "00";
 
             let currentDate = moment.utc().tz(timeZone),
                 weekDayIndex = 0,
