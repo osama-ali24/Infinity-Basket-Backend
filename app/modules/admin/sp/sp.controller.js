@@ -386,7 +386,7 @@ let getSPCSV = (req, res, next) => {
                 const parser = new Json2csvParser(opts);
                 const csv = parser.parse(orderFound);
 
-                multer.uploadCSVFile(config.aws.s3.CSVFiles, 'driverList.csv', csv).then(file => {
+                multer.uploadCSVFile('csv-files', 'driverList.csv', csv).then(file => {
                     return responseModule.successResponse(res, {
                         success: 1,
                         message: 'Drivers fetched successfully.',

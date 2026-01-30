@@ -1,66 +1,70 @@
-const aws = require('aws-sdk'),
-    multer = require('multer'),
-    multerS3 = require('multer-s3'),
+const multer = require('multer'),
     request = require('request'),
     fs = require('fs'),
+    path = require('path'),
     jimp = require('jimp'),
-    winston = require('winston'),
-    AWS = require('aws-sdk');
+    winston = require('winston');
 
 let upload = dirName => {
-    const s3 = new aws.S3(config.aws.s3);
+    // Create upload directory if it doesn't exist
+    const uploadDir = path.join(__dirname, '../uploads', dirName);
+    if (!fs.existsSync(uploadDir)) {
+        fs.mkdirSync(uploadDir, { recursive: true });
+    }
+
+    const storage = multer.diskStorage({
+        destination: function (req, file, cb) {
+            cb(null, uploadDir);
+        },
+        filename: function (req, file, cb) {
+            let fileName = file.originalname.replace(/[^0-9a-zA-Z.]/g, '');
+            let newFileName = Date.now() + '-' + fileName;
+            cb(null, newFileName);
+        }
+    });
+
     return multer({
-        storage: multerS3({
-            s3: s3,
-            bucket: config.aws.s3.bucket,
-            contentType: multerS3.AUTO_CONTENT_TYPE,
-            ACL: 'public-read',
-            CacheControl: 'max-age=604800',
-            cacheControl: 'max-age=604800',
-            expiry: '604800',
-            metadata: function (req, file, cb) {
-                if (file.mimetype !== 'image/jpg' && file.mimetype !== 'image/jpeg' && file.mimetype !== 'image/png' && file.mimetype !== 'application/pdf') {
-                    cb({msgCode: 20039});
-                }
-                cb(null, {fieldName: file.fieldname});
-            },
-            key: function (req, file, cb) {
-                let fileName = file.originalname.replace(/[^0-9a-zA-Z.]/g, '');
-                let newFileName = dirName + Date.now() + '-' + fileName;
-                cb(null, newFileName);
-            }
-        }),
+        storage: storage,
         limits: {
-            files: 5, // allow up to 5 files per request,
+            files: 5, // allow up to 5 files per request
             fieldSize: 5 * 1024 * 1024 // 5 MB (max file size)
         },
+        fileFilter: function (req, file, cb) {
+            // Validate file types (images and PDFs only)
+            if (file.mimetype !== 'image/jpg' && file.mimetype !== 'image/jpeg' && file.mimetype !== 'image/png' && file.mimetype !== 'application/pdf') {
+                return cb({msgCode: 20039});
+            }
+            cb(null, true);
+        }
     });
 };
 
 let uploadProductsInCatalouge = dirName => {
-    const s3 = new aws.S3(config.aws.s3);
+    // Create upload directory if it doesn't exist
+    const uploadDir = path.join(__dirname, '../uploads', dirName);
+    if (!fs.existsSync(uploadDir)) {
+        fs.mkdirSync(uploadDir, { recursive: true });
+    }
+
+    const storage = multer.diskStorage({
+        destination: function (req, file, cb) {
+            cb(null, uploadDir);
+        },
+        filename: function (req, file, cb) {
+            var newFileName = Date.now() + '-' + file.originalname;
+            cb(null, newFileName);
+        }
+    });
+
     return multer({
-        storage: multerS3({
-            s3: s3,
-            bucket: config.aws.s3.bucket,
-            contentType: multerS3.AUTO_CONTENT_TYPE,
-            ACL: 'public-read',
-            CacheControl: 'max-age=604800',
-            metadata: function (req, file, cb) {
-                if (file.mimetype !== 'image/jpg' && file.mimetype !== 'image/jpeg' && file.mimetype !== 'image/png' && file.mimetype !== 'application/pdf') {
-                    cb({msgCode: 20039});
-                }
-                cb(null, {fieldName: file.fieldname});
-            },
-            key: function (req, file, cb) {
-                var newFileName = dirName + Date.now() + '-' + file.originalname;
-                cb(null, newFileName);
+        storage: storage,
+        fileFilter: function (req, file, cb) {
+            // Validate file types (images and PDFs only)
+            if (file.mimetype !== 'image/jpg' && file.mimetype !== 'image/jpeg' && file.mimetype !== 'image/png' && file.mimetype !== 'application/pdf') {
+                return cb({msgCode: 20039});
             }
-        }),
-        // limits: {
-        //     files: 5, // allow up to 5 files per request,
-        //     fieldSize: 5 * 1024 * 1024 // 2 MB (max file size)
-        // },
+            cb(null, true);
+        }
     });
 };
 
@@ -157,18 +161,25 @@ let compressLargeImages = (imageUrl, imageName, compressImages) => {
 
 let uploadCSVFile = (path, fileName, data) => {
     return new Promise(function (resolve, reject) {
-        const s3 = new aws.S3(config.aws.s3);
-        s3.upload({
-            Bucket: config.aws.s3.bucket,
-            Key: path + '/' + fileName,
-            Body: data,
-            ContentType: 'text/csv',
-            ACL: 'public-read'
-        }, function (err, response) {
+        const uploadDir = global.uploadDir || __dirname + '/../uploads';
+        const filePath = uploadDir + '/' + path + '/' + fileName;
+        
+        // Create directory structure if it doesn't exist
+        const dir = filePath.substring(0, filePath.lastIndexOf('/'));
+        if (!fs.existsSync(dir)) {
+            fs.mkdirSync(dir, { recursive: true });
+        }
+
+        fs.writeFile(filePath, data, (err) => {
             if (err) {
-                reject('Error while uploading CSV file to s3.');
+                winston.error('Error while uploading CSV file to disk:', err);
+                reject('Error while uploading CSV file.');
             } else {
-                resolve(response);
+                const fileUrl = `/uploads/${path}/${fileName}`;
+                resolve({
+                    Location: fileUrl,
+                    Key: `${path}/${fileName}`
+                });
             }
         });
     });
@@ -185,60 +196,69 @@ var download = function (uri, filename, callback) {
 };
 
 let uploadCSV = dirName => {
-    const s3 = new aws.S3(config.aws.s3);
+    // Create upload directory if it doesn't exist
+    const uploadDir = path.join(__dirname, '../uploads', dirName);
+    if (!fs.existsSync(uploadDir)) {
+        fs.mkdirSync(uploadDir, { recursive: true });
+    }
+
+    const storage = multer.diskStorage({
+        destination: function (req, file, cb) {
+            cb(null, uploadDir);
+        },
+        filename: function (req, file, cb) {
+            let fileName = file.originalname.replace(/[^\w\s]/gi, '').replace(/\s/g, '');
+            let newFileName = Date.now() + '-' + fileName;
+            cb(null, newFileName);
+        }
+    });
+
     return multer({
-        storage: multerS3({
-            s3: s3,
-            bucket: config.aws.s3.bucket,
-            contentType: multerS3.AUTO_CONTENT_TYPE,
-            ACL: 'public-read',
-            metadata: function (req, file, cb) {
-                if (file.mimetype === 'text/csv' || file.mimetype === 'application/vnd.ms-excel') {
-                    cb(null, {fieldName: file.fieldname});
-                } else {
-                    cb({msgCode: 20055});
-                }
-            },
-            key: function (req, file, cb) {
-                let fileName = file.originalname.replace(/[^\w\s]/gi, '').replace(/\s/g, '');
-                let newFileName = dirName + '/' + Date.now() + '-' + fileName;
-                cb(null, newFileName);
-            }
-        }),
+        storage: storage,
         limits: {
-            files: 1, // allow up to 5 files per request,
+            files: 1, // allow up to 1 file per request
             fieldSize: 50 * 1024 * 1024 // 50 MB (max file size)
         },
+        fileFilter: function (req, file, cb) {
+            if (file.mimetype === 'text/csv' || file.mimetype === 'application/vnd.ms-excel') {
+                cb(null, true);
+            } else {
+                cb({msgCode: 20055});
+            }
+        }
     });
 };
 
 let uploadVideo = dirName => {
-    const s3 = new aws.S3(config.aws.s3);
+    // Create upload directory if it doesn't exist
+    const uploadDir = path.join(__dirname, '../uploads', dirName);
+    if (!fs.existsSync(uploadDir)) {
+        fs.mkdirSync(uploadDir, { recursive: true });
+    }
+
+    const storage = multer.diskStorage({
+        destination: function (req, file, cb) {
+            cb(null, uploadDir);
+        },
+        filename: function (req, file, cb) {
+            let fileName = file.originalname.replace(/[^\w\s]/gi, '').replace(/\s/g, '');
+            let newFileName = Date.now() + '-' + fileName;
+            cb(null, newFileName);
+        }
+    });
+
     return multer({
-        storage: multerS3({
-            s3: s3,
-            bucket: config.aws.s3.bucket,
-            contentType: multerS3.AUTO_CONTENT_TYPE,
-            ACL: 'public-read',
-            CacheControl: 'max-age=604800',
-            cacheControl: 'max-age=604800',
-            expiry: '604800',
-            metadata: function (req, file, cb) {
-                if (file.mimetype.indexOf('video/') === -1) {
-                    cb({msgCode: 20056});
-                }
-                cb(null, {fieldName: file.fieldname});
-            },
-            key: function (req, file, cb) {
-                let fileName = file.originalname.replace(/[^\w\s]/gi, '').replace(/\s/g, '');
-                let newFileName = dirName + '/' + Date.now() + '-' + fileName;
-                cb(null, newFileName);
-            }
-        }),
+        storage: storage,
         limits: {
-            files: 1, // allow up to 5 files per request,
+            files: 1, // allow up to 1 file per request
             fieldSize: 50 * 1024 * 1024 // 50 MB (max file size)
         },
+        fileFilter: function (req, file, cb) {
+            if (file.mimetype.indexOf('video/') === -1) {
+                return cb({msgCode: 20056});
+            }
+            cb(null, true);
+        }
     });
 };
 
@@ -285,33 +305,26 @@ function uploadResizedImage(resizedFilePath, path, fileName) {
                 console.log(err);
                 reject('Error in resizing images.');
             } else {
-                AWS.config.update({
-                    accessKeyId: config.aws.s3.accessKeyId,
-                    secretAccessKey: config.aws.s3.secretAccessKey,
-                    region: config.aws.s3.region
-                });
+                const uploadDir = global.uploadDir || __dirname + '/../uploads';
+                const filePath = uploadDir + '/' + path + fileName;
+                
+                // Create directory structure if it doesn't exist
+                const dir = filePath.substring(0, filePath.lastIndexOf('/'));
+                if (!fs.existsSync(dir)) {
+                    fs.mkdirSync(dir, { recursive: true });
+                }
 
-                var s3 = new AWS.S3({params: {Bucket: config.aws.s3.bucket}});
-
-                var params = {
-                    Key: path + fileName,
-                    Body: data,
-                    ACL: 'public-read',
-                    ContentEncoding: 'base64',
-                    ContentType: 'image/jpeg',
-                    CacheControl: 'max-age=604800'
-                };
-
-                // var s3Data = s3.putObject(params).promise();
-
-                s3.putObject(params, function (err) {
-                    if (err) {
-                        console.log(err);
-                        winston.log('info', 'error uploading resisezed image to s3');
+                fs.writeFile(filePath, data, (writeErr) => {
+                    if (writeErr) {
+                        console.log(writeErr);
+                        winston.log('info', 'error uploading resized image to disk');
                         reject('Error in uploading resized images.');
                     } else {
-                        winston.log('info', 'resized image upload to s3');
-                        resolve();
+                        winston.log('info', 'resized image uploaded to disk');
+                        resolve({
+                            Location: `/uploads/${path}${fileName}`,
+                            Key: `${path}${fileName}`
+                        });
                     }
                 });
             }
@@ -321,37 +334,32 @@ function uploadResizedImage(resizedFilePath, path, fileName) {
 
 function uploadCompresedImage(resizedFilePath, path, fileName) {
     return new Promise(function (resolve, reject) {
-        console.log('Resized filre===', resizedFilePath, fileName);
+        console.log('Resized file===', resizedFilePath, fileName);
         fs.readFile(resizedFilePath, function (err, data) {
             if (err) {
                 console.log(err);
                 reject('Error in resizing images.');
             } else {
-                AWS.config.update({
-                    accessKeyId: config.aws.s3.accessKeyId,
-                    secretAccessKey: config.aws.s3.secretAccessKey,
-                    region: config.aws.s3.region
-                });
+                const uploadDir = global.uploadDir || __dirname + '/../uploads';
+                const filePath = uploadDir + '/' + path + fileName;
+                
+                // Create directory structure if it doesn't exist
+                const dir = filePath.substring(0, filePath.lastIndexOf('/'));
+                if (!fs.existsSync(dir)) {
+                    fs.mkdirSync(dir, { recursive: true });
+                }
 
-                var s3 = new AWS.S3({params: {Bucket: config.aws.s3.bucket}});
-
-                var params = {
-                    Key: fileName,
-                    Body: data,
-                    ACL: 'public-read',
-                    ContentEncoding: 'base64',
-                    ContentType: 'image/jpeg',
-                    CacheControl: 'max-age=604800'
-                };
-
-                s3.putObject(params, function (err) {
-                    if (err) {
-                        console.log(err);
-                        winston.log('info', 'error uploading resisezed image to s3');
-                        reject('Error in uploading resized images.');
+                fs.writeFile(filePath, data, (writeErr) => {
+                    if (writeErr) {
+                        console.log(writeErr);
+                        winston.log('info', 'error uploading compressed image to disk');
+                        reject('Error in uploading compressed images.');
                     } else {
-                        winston.log('info', 'resized image upload to s3');
-                        resolve();
+                        winston.log('info', 'compressed image uploaded to disk');
+                        resolve({
+                            Location: `/uploads/${path}${fileName}`,
+                            Key: `${path}${fileName}`
+                        });
                     }
                 });
             }

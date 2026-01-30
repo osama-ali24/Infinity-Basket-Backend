@@ -8,7 +8,7 @@ const spMiddleWare = require('../middlewares/sp.middleware'),
     passport = require('../../../../config/passport'),
     multer = require('../../../../config/multer'),
     stripeInfo = require('../../stripe/mover/stripeMover.validation'),
-    verificationDocumentsImageUpload = multer.upload(config.aws.s3.verificationDocumentsLargeResizeDirectory);
+    verificationDocumentsImageUpload = multer.upload('verification-documents');
 
 let spModule = '/sp';
 

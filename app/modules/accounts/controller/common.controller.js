@@ -1098,9 +1098,9 @@ let uploadProfileImage = (req, res, next) => {
         multer.resizeAndUpload(
             req.files[0].location,
             req.files[0].key.split('1000X1000/')[1],
-            config.aws.s3.profileImageMediumResizeDirectory,
-            config.aws.s3.profileImageSmallResizeDirectory,
-            config.aws.s3.productLargeResizeDirectory
+            'profiles-300',
+            'profiles-100',
+            'profiles-1000'
         );
 
         return responseModule.successResponse(res, {
@@ -1124,9 +1124,9 @@ let uploadImage = (req, res, next) => {
         multer.resizeAndUpload(
             req.files[0].location,
             req.files[0].key.split('1000X1000/')[1],
-            config.aws.s3.generalMediumResizeDirectory,
-            config.aws.s3.generalSmallResizeDirectory,
-            config.aws.s3.generalLargeResizeDirectory
+            'general-300',
+            'general-100',
+            'general-1000'
         );
 
         return responseModule.successResponse(res, {
@@ -1151,9 +1151,9 @@ let uploadImageMethod = (req, res, next) => {
         multer.resizeAndUpload(
             req.files.location,
             req.files.key.split('1000X1000/')[1],
-            config.aws.s3.generalMediumResizeDirectory,
-            config.aws.s3.generalSmallResizeDirectory,
-            config.aws.s3.generalLargeResizeDirectory
+            'general-300',
+            'general-100',
+            'general-1000'
         );
 
         return responseModule.successResponse(res, {

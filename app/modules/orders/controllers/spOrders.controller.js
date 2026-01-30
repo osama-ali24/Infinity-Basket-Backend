@@ -818,9 +818,9 @@ let uploadReceipt = (req, res, next) => {
         multer.resizeAndUpload(
             req.files[0].location,
             req.files[0].key.split('1000X1000/')[1],
-            config.aws.s3.receiptMediumResizeDirectory,
-            config.aws.s3.receiptSmallResizeDirectory,
-            config.aws.s3.receiptLargeResizeDirectory
+            'receipts-300',
+            'receipts-100',
+            'receipts-1000'
         );
 
         return responseModule.successResponse(res, {

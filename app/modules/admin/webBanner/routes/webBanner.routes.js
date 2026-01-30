@@ -5,7 +5,7 @@ const webBannerController = require('../controllers/webBanner.controller'),
     webBannerMiddleware = require('../middlewares/webBanner'),
     passport = require('../../../../../config/passport'),
     multer = require('../../../../../config/multer'),
-    bannerDirectory = multer.uploadVideo(config.aws.s3.bannerDirectory);
+    bannerDirectory = multer.uploadVideo('banners');
 
 module.exports = (app, version) => {
 

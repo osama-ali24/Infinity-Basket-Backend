@@ -17,9 +17,9 @@ let uploadMerchantTypeImage = (req, res, next) => {
         multer.resizeAndUpload(
             req.files[0].location,
             req.files[0].key.split('1000X1000/')[1],
-            config.aws.s3.merchantTypeMediumResizeDirectory,
-            config.aws.s3.merchantTypeSmallResizeDirectory,
-            config.aws.s3.merchantTypeLargeResizeDirectory
+            'merchant-types-300',
+            'merchant-types-100',
+            'merchant-types-1000'
         );
 
         return responseModule.successResponse(res, {
@@ -27,8 +27,7 @@ let uploadMerchantTypeImage = (req, res, next) => {
             message: 'Image uploaded successfully.',
             data: { url: req.files[0].location }
         });
-    }
-    catch (err) {
+    } catch (err) {
         winston.error(err);
         return next({ msgCode: 3001 });
     }

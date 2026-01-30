@@ -10,7 +10,7 @@ const userMiddleWare = require('../middlewares/merchant.middleware'),
     globalLib = require('../../globals/global.library'),
     passport = require('../../../../config/passport'),
     multer = require('../../../../config/multer'),
-    merchantImageUpload = multer.upload(config.aws.s3.merchantLargeResizeDirectory);
+    merchantImageUpload = multer.upload('merchant-images');
 
 let merchantModule = '/merchant';
 

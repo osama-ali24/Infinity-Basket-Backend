@@ -4,8 +4,8 @@ const promoCodesMiddleWare = require('../middlewares/promoCodes.middleware'),
     passport = require('../../../../../config/passport'),
     multer = require('../../../../../config/multer'),
     commonLib = require('../../../globals/global.library'),
-    promoImageUpload = multer.upload(config.aws.s3.promoImageDirectory),
-    productImageUpload = multer.uploadProductsInCatalouge(config.aws.s3.productCatalougeDirectory);
+    promoImageUpload = multer.upload('promo-images'),
+    productImageUpload = multer.uploadProductsInCatalouge('product-catalogue');
 
 module.exports = (app, version) => {
     let moduleName = '/admin';

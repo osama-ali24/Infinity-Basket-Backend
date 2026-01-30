@@ -283,9 +283,9 @@ let promoImageMediaUploaded = (req, res, next) => {
             multer.resizeAndUpload(
                 req.files[0].location,
                 req.files[0].key.split('1000X1000/')[1],
-                config.aws.s3.promoImageResizeDirectory,
-                config.aws.s3.promoImageMediumResizeDirectory,
-                config.aws.s3.promoImageDirectory
+                'promos-1000',
+                'promos-300',
+                'promos-1000'
             );
 
             return responseModule.successResponse(res, {
@@ -309,7 +309,7 @@ let promoMobileImageMediaUploaded = (req, res, next) => {
             multer.resizeForMobileAndUpload(
                 req.files[0].location,
                 req.files[0].key.split('1000X1000/')[1],
-                config.aws.s3.promoMobileImageDirectory,
+                'promos-mobile',
             );
 
             return responseModule.successResponse(res, {
@@ -335,7 +335,7 @@ let uploadMultipleFiles = (req, res, next) => {
                 multer.compressImages(
                     element.location,
                     element.key,
-                    config.aws.s3.productCatalougeDirectory,
+                    'product-catalogue',
                 );
                 fileArrayUrl.push({
                     url: element.location

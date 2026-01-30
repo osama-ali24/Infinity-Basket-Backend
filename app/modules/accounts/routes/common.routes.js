@@ -10,8 +10,8 @@ const multer = require('../../../../config/multer'),
     commonLib = require('../../globals/global.library'),
     userHelper = require('../controller/helpers/user_accounts.helper'),
     commonController = require('../controller/common.controller'),
-    profileImageUpload = multer.upload(config.aws.s3.profileImageLargeResizeDirectory),
-    generalImageUpload = multer.upload(config.aws.s3.generalLargeResizeDirectory);
+    profileImageUpload = multer.upload('profile-images'),
+    generalImageUpload = multer.upload('general-images');
 
 
 module.exports = (app, version) => {

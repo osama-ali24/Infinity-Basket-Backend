@@ -29,44 +29,10 @@
     "forgetPassCodeExpiryMinutes": 4320,
     "confirmAcctCodeExpiryMinutes": 4320,
     "postedJobApplicantsIntervalInMinutes": 5,
-    "aws": {
-        "s3": {
-            "secretAccessKey": "Gm0lhChiP+pKOm+sof9yIylQZpNjb5JLZadjrbSZ",
-            "accessKeyId": "AKIASR7NDU3XHAKSK2IX",
-            "region": "me-south-1",
-            "bucket": "infinitystaging",
-            "merchantTypeSmallResizeDirectory": "merchantTypeImages/100X100/",
-            "merchantTypeMediumResizeDirectory": "merchantTypeImages/300X300/",
-            "merchantTypeLargeResizeDirectory": "merchantTypeImages/1000X1000/",
-            "merchantSmallResizeDirectory": "merchantImages/100X100/",
-            "merchantMediumResizeDirectory": "merchantImages/300X300/",
-            "merchantLargeResizeDirectory": "merchantImages/1000X1000/",
-            "productSmallResizeDirectory": "productImages/100X100/",
-            "productMediumResizeDirectory": "productImages/300X300/",
-            "productLargeResizeDirectory": "productImages/1000X1000/",
-            "profileImageSmallResizeDirectory": "profileImages/100X100/",
-            "profileImageMediumResizeDirectory": "profileImages/300X300/",
-            "profileImageLargeResizeDirectory": "profileImages/1000X1000/",
-            "verificationDocumentsSmallResizeDirectory": "verificationDocuments/100X100/",
-            "verificationDocumentsMediumResizeDirectory": "verificationDocuments/300X300/",
-            "verificationDocumentsLargeResizeDirectory": "verificationDocuments/1000X1000/",
-            "generalSmallResizeDirectory": "general/100X100/",
-            "generalMediumResizeDirectory": "general/300X300/",
-            "generalLargeResizeDirectory": "general/1000X1000/",
-            "receiptSmallResizeDirectory": "receipt/100X100/",
-            "receiptMediumResizeDirectory": "receipt/300X300/",
-            "receiptLargeResizeDirectory": "receipt/1000X1000/",
-            "CSVFiles": "CSVFiles",
-            "productCatalougeDirectory": "productCatalouge/",
-            "testBucket": "productimages2/1000X1000/",
-            "testBucket2": "productimages2/100X100/",
-            "testBucket1": "productimages2/300X300/",
-            "promoImageDirectory": "promoImages/1000X1000/",
-            "promoImageResizeDirectory": "promoImages/100X100/",
-            "promoImageMediumResizeDirectory": "promoImages/300X300/",
-            "promoMobileImageDirectory": "promoImages/370X140/",
-            "bannerDirectory": "bannerDirectory/"
-        }
+    "storage": {
+        "type": "local",
+        "uploadDir": "/uploads",
+        "baseUrl": "https://yourdomain.com/uploads"
     },
     "sns": {
         "access": {

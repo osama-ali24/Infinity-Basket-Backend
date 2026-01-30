@@ -225,9 +225,9 @@ let uploadProductImage = (req, res, next) => {
     multer.resizeAndUpload(
         req.files[0].location,
         req.files[0].key.split('1000X1000/')[1],
-        config.aws.s3.productMediumResizeDirectory,
-        config.aws.s3.productSmallResizeDirectory,
-        config.aws.s3.productLargeResizeDirectory
+        'products-300',
+        'products-100',
+        'products-1000'
     );
 
     return responseModule.successResponse(res, {
@@ -1238,9 +1238,9 @@ let addProductsBulk = (req, res, next) => {
                     multer.resizeAndUpload(
                         product.image,
                         product.image.split('1000X1000/')[1],
-                        config.aws.s3.productMediumResizeDirectory,
-                        config.aws.s3.productSmallResizeDirectory,
-                        config.aws.s3.productLargeResizeDirectory
+                        'products-300',
+                        'products-100',
+                        'products-1000'
                     );
                     // product.image = imagePath;
 
@@ -1302,9 +1302,9 @@ let uploadVerificationDocumentImage = (req, res, next) => {
         multer.resizeAndUpload(
             req.files[0].location,
             req.files[0].key.split('1000X1000/')[1],
-            config.aws.s3.verificationDocumentsMediumResizeDirectory,
-            config.aws.s3.verificationDocumentsSmallResizeDirectory,
-            config.aws.s3.verificationDocumentsLargeResizeDirectory
+            'verification-docs-300',
+            'verification-docs-100',
+            'verification-docs-1000'
         );
 
         return responseModule.successResponse(res, {

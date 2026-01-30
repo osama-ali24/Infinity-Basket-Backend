@@ -28,32 +28,11 @@
     "forgetPassCodeExpiryMinutes": 4320,
     "confirmAcctCodeExpiryMinutes": 4320,
     "postedJobApplicantsIntervalInMinutes": 5,
-    "aws": {
-    "s3": {
-    "secretAccessKey": "test",
-    "accessKeyId": "test",
-    "region": "us-east-1",
-    "bucket": "local-test-bucket",
-    "s3ForcePathStyle": true,
-    "endpoint": "http://localhost:4566",
-    "merchantTypeSmallResizeDirectory": "merchantTypeImages/100X100/",
-    "merchantTypeMediumResizeDirectory": "merchantTypeImages/300X300/",
-    "merchantTypeLargeResizeDirectory": "merchantTypeImages/1000X1000/",
-    "merchantSmallResizeDirectory": "merchantImages/100X100/",
-    "merchantMediumResizeDirectory": "merchantImages/300X300/",
-    "merchantLargeResizeDirectory": "merchantImages/1000X1000/",
-    "productSmallResizeDirectory": "productImages/100X100/",
-    "productMediumResizeDirectory": "productImages/300X300/",
-    "productLargeResizeDirectory": "productImages/1000X1000/",
-    "profileImageSmallResizeDirectory": "profileImages/100X100/",
-    "profileImageMediumResizeDirectory": "profileImages/300X300/",
-    "profileImageLargeResizeDirectory": "profileImages/1000X1000/",
-    "generalSmallResizeDirectory": "general/100X100/",
-    "generalMediumResizeDirectory": "general/300X300/",
-    "generalLargeResizeDirectory": "general/1000X1000/"
-}
-
-},
+    "storage": {
+        "type": "local",
+        "uploadDir": "/uploads",
+        "baseUrl": "http://localhost:3930/uploads"
+    },
 
     "sns": {
         "access": {

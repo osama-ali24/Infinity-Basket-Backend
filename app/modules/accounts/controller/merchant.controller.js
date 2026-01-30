@@ -113,17 +113,18 @@ let addMailChimpContact = async(req, res, next) => {
 
 let uploadMerchantImage = (req, res, next) => {
     try {
+        const fileName = req.files[0].filename || req.files[0].originalname;
         multer.resizeAndUpload(
-            req.files[0].location,
-            req.files[0].key.split('1000X1000/')[1],
-            config.aws.s3.merchantMediumResizeDirectory,
-            config.aws.s3.merchantSmallResizeDirectory,
-            config.aws.s3.merchantLargeResizeDirectory
+            req.files[0].path,
+            fileName,
+            'merchants-300',
+            'merchants-100',
+            'merchants-1000'
         );
         return responseModule.successResponse(res, {
             success: 1,
             message: 'Image uploaded successfully.',
-            data: { url: req.files[0].location }
+            data: { url: req.files[0].path }
         });
     } catch (err) {
         winston.error(err);

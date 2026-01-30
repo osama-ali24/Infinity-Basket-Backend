@@ -7,8 +7,8 @@ const merchantController = require('../controllers/merchant.controller'),
     globalLib = require('../../globals/global.library'),
     multer = require('../../../../config/multer'),
     stripeMoverController = require('../../stripe/mover/stripeMover.controller'),
-    merchantTypeImageUpload = multer.upload(config.aws.s3.productLargeResizeDirectory),
-    verificationDocumentsImageUpload = multer.upload(config.aws.s3.verificationDocumentsLargeResizeDirectory);
+    merchantTypeImageUpload = multer.upload('products'),
+    verificationDocumentsImageUpload = multer.upload('verification-documents');
 
 let categoriesModule = '/merchant/categories',
     productsModule = '/merchant/products',

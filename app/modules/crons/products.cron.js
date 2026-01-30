@@ -13,12 +13,16 @@ let importProductsCSVFiles = async () => {
             try {
                 let fileName = importedCSVFiles.csvUrl.split('CSVFiles/');
                 const params = {
-                    Bucket: config.aws.s3.bucket,
+                    Bucket: 'infinity-basket',
                     Key: 'CSVFiles/' + fileName[1].replace(/\+/g, ' ').replace(/\%20/g, ' ')
                 };
                 const AWS = require('aws-sdk');
                 const csv = require('csvtojson');
-                const S3 = new AWS.S3(config.aws.s3);
+                const S3 = new AWS.S3({
+                    accessKeyId: process.env.AWS_ACCESS_KEY_ID || 'your-access-key',
+                    secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY || 'your-secret-key',
+                    region: process.env.AWS_REGION || 'us-east-1'
+                });
                 const stream = S3.getObject(params).createReadStream();
                 // convert csv file (stream) to JSON format data
                 const csvFileProducts = await csv().fromStream(stream);

@@ -338,7 +338,7 @@ let getMerchantCSV = (req, res, next) => {
                 const parser = new Json2csvParser(opts);
                 const csv = parser.parse(orderFound);
 
-                multer.uploadCSVFile(config.aws.s3.CSVFiles, 'merchantList.csv', csv).then(file => {
+                multer.uploadCSVFile('csv-files', 'merchantList.csv', csv).then(file => {
                     return responseModule.successResponse(res, {
                         success: 1,
                         message: 'merchants fetched successfully.',

@@ -7,7 +7,7 @@ const spOrdersController = require('../controllers/spOrders.controller'),
     passport = require('../../../../config/passport'),
     globalLib = require('../../globals/global.library'),
     multer = require('../../../../config/multer'),
-    receiptUpload = multer.upload(config.aws.s3.receiptLargeResizeDirectory);
+    receiptUpload = multer.upload('receipts');
 
 let spOrdersModule = '/sp/orders';
 

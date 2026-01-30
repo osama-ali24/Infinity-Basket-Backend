@@ -5,7 +5,7 @@ const merchantController = require('./merchantTypes.controller'),
     merchantMiddleware = require('./merchantTypes.middleware'),
     passport = require('../../../../config/passport'),
     multer = require('../../../../config/multer'),
-    merchantTypeImageUpload = multer.upload(config.aws.s3.merchantTypeLargeResizeDirectory);
+    merchantTypeImageUpload = multer.upload('merchant-types');
 
 module.exports = (app, version) => {
 

@@ -2,7 +2,7 @@ const productCatalogueController = require('../controllers/productCatalogue.cont
     passport = require('../../../../../config/passport'),
     multer = require('../../../../../config/multer'),
     commonLib = require('../../../globals/global.library'),
-    uploadProductCSVFile = multer.uploadCSV(config.aws.s3.CSVFiles);
+    uploadProductCSVFile = multer.uploadCSV('csv-files');
 
 
 module.exports = (app, version) => {
